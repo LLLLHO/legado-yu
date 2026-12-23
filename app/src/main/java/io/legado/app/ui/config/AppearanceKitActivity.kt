@@ -69,6 +69,8 @@ import io.legado.app.lib.theme.UiCorner
 import io.legado.app.ui.book.cache.WebDavTaskType
 import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.widget.compose.AppManagementPalette
+import io.legado.app.ui.widget.compose.AppManagementSearchBar
+import io.legado.app.ui.widget.compose.AppManagementSearchEmptyHint
 import io.legado.app.ui.widget.compose.LegadoComposeTheme
 import io.legado.app.ui.widget.compose.AppSettingPalette
 import io.legado.app.ui.widget.compose.AppSettingSectionTitle
@@ -375,22 +377,36 @@ private fun AppearanceKitScreen(
     onDelete: (AppearanceKit) -> Unit
 ) {
     val palette = rememberAppManagementPalette()
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(start = 12.dp, top = 10.dp, end = 12.dp, bottom = 18.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp)
-    ) {
-        item("kits") {
-            KitSection(
-                title = stringResourceCompat(R.string.appearance_kit_manage),
-                palette = palette,
-                rows = kits,
-                previews = previews,
-                currentKitId = currentKitId,
-                onApply = onApply,
-                onEdit = onEdit,
-                onDelete = onDelete
-            )
+    var query by remember { mutableStateOf("") }
+    val filteredKits = remember(kits, query) {
+        if (query.isBlank()) kits
+        else kits.filter { it.name.contains(query.trim(), ignoreCase = true) }
+    }
+    Column(modifier = Modifier.fillMaxSize()) {
+        AppManagementSearchBar(
+            query = query,
+            onQueryChange = { query = it },
+            palette = palette
+        )
+        LazyColumn(
+            modifier = Modifier
+                .fillMaxWidth()
+                .weight(1f),
+            contentPadding = PaddingValues(start = 12.dp, top = 10.dp, end = 12.dp, bottom = 18.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            item("kits") {
+                KitSection(
+                    title = stringResourceCompat(R.string.appearance_kit_manage),
+                    palette = palette,
+                    rows = filteredKits,
+                    previews = previews,
+                    currentKitId = currentKitId,
+                    onApply = onApply,
+                    onEdit = onEdit,
+                    onDelete = onDelete
+                )
+            }
         }
     }
 }
@@ -410,29 +426,33 @@ private fun KitSection(
         modifier = Modifier.fillMaxWidth()
     ) {
         AppSettingSectionTitle(title = title, palette = palette.settings)
-        LazyVerticalGrid(
-            columns = GridCells.Fixed(2),
-            modifier = Modifier
-                .fillMaxWidth()
-                .height((((rows.size + 1) / 2) * 214).dp),
-            contentPadding = PaddingValues(0.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-            userScrollEnabled = false
-        ) {
-            items(rows, key = { it.id }) { kit ->
-                AppearanceKitCard(
-                    kit = kit,
-                    preview = previews[kit.id] ?: KitPreviewData.default(),
-                    active = kit.id == currentKitId,
-                    palette = palette,
-                    onClick = { if (kit.id != currentKitId) onApply(kit) },
-                    onLongClick = if (kit.type == AppearanceKitType.IMPORTED_THEME) {
-                        { onEdit(kit) }
-                    } else {
-                        null
-                    }
-                )
+        if (rows.isEmpty()) {
+            AppManagementSearchEmptyHint(palette = palette)
+        } else {
+            LazyVerticalGrid(
+                columns = GridCells.Fixed(2),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height((((rows.size + 1) / 2) * 214).dp),
+                contentPadding = PaddingValues(0.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+                userScrollEnabled = false
+            ) {
+                items(rows, key = { it.id }) { kit ->
+                    AppearanceKitCard(
+                        kit = kit,
+                        preview = previews[kit.id] ?: KitPreviewData.default(),
+                        active = kit.id == currentKitId,
+                        palette = palette,
+                        onClick = { if (kit.id != currentKitId) onApply(kit) },
+                        onLongClick = if (kit.type == AppearanceKitType.IMPORTED_THEME) {
+                            { onEdit(kit) }
+                        } else {
+                            null
+                        }
+                    )
+                }
             }
         }
     }
