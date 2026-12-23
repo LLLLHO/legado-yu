@@ -16,6 +16,7 @@ import io.legado.app.base.BaseFragment
 import io.legado.app.constant.EventBus
 import io.legado.app.constant.PreferKey
 import io.legado.app.databinding.FragmentMyConfigBinding
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.help.config.ThemeConfig
 import io.legado.app.lib.theme.TopBarSearchStyle
 import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
@@ -341,8 +342,10 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
 
             "appearanceKit" -> startActivity<AppearanceKitActivity>()
 
-            "ai_setting" -> startActivity<ConfigActivity> {
-                putExtra("configTag", ConfigTag.AI_CONFIG)
+            "ai_setting" -> if (AiFeatureGate.enabled) {
+                startActivity<ConfigActivity> {
+                    putExtra("configTag", ConfigTag.AI_CONFIG)
+                }
             }
 
             "fileManage" -> startActivity<FileManageActivity>()
@@ -378,9 +381,12 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
                         title = getString(R.string.appearance_kit_manage),
                         summary = getString(R.string.appearance_kit_summary)
                     ),
-                    actionRow("theme_setting", R.string.theme_setting, R.string.theme_setting_s),
-                    actionRow("ai_setting", R.string.ai_setting, R.string.ai_setting_summary)
-                )
+                    actionRow("theme_setting", R.string.theme_setting, R.string.theme_setting_s)
+                ) + if (AiFeatureGate.enabled) {
+                    listOf(actionRow("ai_setting", R.string.ai_setting, R.string.ai_setting_summary))
+                } else {
+                    emptyList()
+                }
             ),
             MySettingsSectionModel(
                 title = getString(R.string.config_category_sync),
@@ -458,12 +464,11 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
     }
 
     private fun buildSubSearchItems(): List<MySettingsSubSearchItem> {
-        return listOf(
+        val xmlTargets = mutableListOf(
             Triple("theme_setting", R.xml.pref_config_theme, ConfigTag.THEME_CONFIG),
             Triple("theme_setting", R.xml.pref_config_cover, ConfigTag.COVER_CONFIG),
             Triple("theme_setting", R.xml.pref_config_welcome, ConfigTag.WELCOME_CONFIG),
             Triple("web_dav_setting", R.xml.pref_config_backup, ConfigTag.BACKUP_CONFIG),
-            Triple("ai_setting", R.xml.pref_config_ai, ConfigTag.AI_CONFIG),
             Triple("setting", R.xml.pref_config_other, ConfigTag.OTHER_CONFIG),
             Triple("setting", R.xml.pref_config_network_dns, ConfigTag.NETWORK_DNS_CONFIG),
             Triple(
@@ -471,8 +476,17 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
                 R.xml.pref_config_discovery_subscription,
                 ConfigTag.DISCOVERY_SUBSCRIPTION_CONFIG
             )
-        ).flatMap { (ownerKey, xmlRes, ownerConfigTag) ->
+        )
+        if (AiFeatureGate.enabled) {
+            xmlTargets += Triple("ai_setting", R.xml.pref_config_ai, ConfigTag.AI_CONFIG)
+        }
+        return xmlTargets.flatMap { (ownerKey, xmlRes, ownerConfigTag) ->
             buildPreferenceXmlSearchItems(ownerKey, xmlRes, ownerConfigTag)
+        }.filter {
+            AiFeatureGate.enabled ||
+                (!it.title.contains("AI", ignoreCase = true) &&
+                    !it.key.startsWith("ai", ignoreCase = true) &&
+                    it.key != "dns_scope_ai")
         } + listOf(
             MySettingsSubSearchItem(
                 ownerKey = "theme_setting",

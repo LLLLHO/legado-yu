@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.sp
 import io.legado.app.R
 import io.legado.app.constant.EventBus
 import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.ui.book.read.ContentSelectConfig
 import io.legado.app.ui.widget.compose.AppDialogFrame
 import io.legado.app.ui.widget.compose.AppDialogStyle
@@ -295,18 +296,26 @@ class ContentSelectMenuConfigDialog : ComposeDialogFragment() {
             ActionItem(ContentSelectConfig.ACTION_BOOKMARK, R.string.bookmark),
             ActionItem(ContentSelectConfig.ACTION_ALOUD, R.string.read_aloud),
             ActionItem(ContentSelectConfig.ACTION_DICT, R.string.dict),
-            ActionItem(ContentSelectConfig.ACTION_ASK_AI, R.string.ask_ai),
-            ActionItem(ContentSelectConfig.ACTION_GENERATE_IMAGE, R.string.ai_image_generate),
             ActionItem(ContentSelectConfig.ACTION_SHARE_IMAGE, R.string.share)
-        )
+        ) + if (AiFeatureGate.enabled) {
+            listOf(
+                ActionItem(ContentSelectConfig.ACTION_ASK_AI, R.string.ask_ai),
+                ActionItem(ContentSelectConfig.ACTION_GENERATE_IMAGE, R.string.ai_image_generate)
+            )
+        } else {
+            emptyList()
+        }
         private val knownActionIds = actionItems.map { it.id }.toSet()
 
         private val defaultOpenItems = listOf(
             DefaultOpenItem("", R.string.default_none),
             DefaultOpenItem(ContentSelectConfig.ACTION_WEB_SEARCH, R.string.default_search),
-            DefaultOpenItem(ContentSelectConfig.ACTION_DICT, R.string.default_dict),
-            DefaultOpenItem(ContentSelectConfig.ACTION_ASK_AI, R.string.default_ask_ai)
-        )
+            DefaultOpenItem(ContentSelectConfig.ACTION_DICT, R.string.default_dict)
+        ) + if (AiFeatureGate.enabled) {
+            listOf(DefaultOpenItem(ContentSelectConfig.ACTION_ASK_AI, R.string.default_ask_ai))
+        } else {
+            emptyList()
+        }
 
         private fun sanitizeActionIds(ids: Iterable<String>): Set<String> {
             return ids.filterTo(linkedSetOf()) { it in knownActionIds }

@@ -40,6 +40,7 @@ import io.legado.app.help.DispatchersMonitor
 import io.legado.app.help.LifecycleHelp
 import io.legado.app.help.RuleBigDataHelp
 import io.legado.app.help.book.BookHelp
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.help.config.AppConfig
 import io.legado.app.help.config.AppearanceKitManager
 import io.legado.app.help.config.ReadBookConfig
@@ -90,6 +91,7 @@ class App : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        AiFeatureGate.init(this)
         CrashHandler(this)
         if (isDebuggable) {
             ThreadUtils.setThreadAssertsDisabledForTesting(true)

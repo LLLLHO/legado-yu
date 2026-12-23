@@ -63,6 +63,7 @@ import io.legado.app.databinding.ActivityMainBinding
 import io.legado.app.databinding.DialogEditTextBinding
 import io.legado.app.help.AppCloudStorage
 import io.legado.app.help.book.BookHelp
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.help.config.AppConfig
 import io.legado.app.help.config.MainBottomNavConfig
 import io.legado.app.help.config.NavigationBarIconConfig
@@ -519,22 +520,27 @@ class MainActivity : VMBaseActivity<ActivityMainBinding, MainViewModel>(),
             closeSideNavigation()
             startActivity(Intent(this@MainActivity, SearchActivity::class.java))
         }
-        sideSearchButton.setOnLongClickListener {
-            closeSideNavigation()
-            if (AppConfig.aiAssistantEnabled) {
-                startActivity(Intent(this@MainActivity, AiChatActivity::class.java))
-            } else {
-                toastOnUi(R.string.ai_enable_summary)
+        if (AiFeatureGate.enabled) {
+            sideSearchButton.setOnLongClickListener {
+                closeSideNavigation()
+                if (AppConfig.aiAssistantEnabled) {
+                    startActivity(Intent(this@MainActivity, AiChatActivity::class.java))
+                } else {
+                    toastOnUi(R.string.ai_enable_summary)
+                }
+                true
             }
-            true
-        }
-        searchButton.setOnLongClickListener {
-            if (AppConfig.aiAssistantEnabled) {
-                startActivity(Intent(this@MainActivity, AiChatActivity::class.java))
-            } else {
-                toastOnUi(R.string.ai_enable_summary)
+            searchButton.setOnLongClickListener {
+                if (AppConfig.aiAssistantEnabled) {
+                    startActivity(Intent(this@MainActivity, AiChatActivity::class.java))
+                } else {
+                    toastOnUi(R.string.ai_enable_summary)
+                }
+                true
             }
-            true
+        } else {
+            sideSearchButton.setOnLongClickListener(null)
+            searchButton.setOnLongClickListener(null)
         }
         syncLiquidGlassSampleBackground()
         scheduleLiquidGlassWarmup()

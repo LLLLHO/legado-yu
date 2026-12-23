@@ -5,6 +5,7 @@ import android.view.View
 import androidx.lifecycle.lifecycleScope
 import io.legado.app.R
 import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.help.http.dns.DnsBenchmark
 import io.legado.app.help.http.dns.DnsDomainRule
 import io.legado.app.help.http.dns.DnsHosts
@@ -78,7 +79,9 @@ class NetworkDnsConfigFragment : ComposeSettingFragment() {
                     showComposeConfirmDialog("重启应用", "已保存的网络设置将在重启后生效。", onPositive = ::restartWithSavedSettings)
                 }
             )),
-            SettingSectionSpec(title = "按功能选择", items = DnsScope.entries.map { scope ->
+            SettingSectionSpec(title = "按功能选择", items = DnsScope.entries
+                .filter { AiFeatureGate.enabled || it != DnsScope.AI }
+                .map { scope ->
                 SettingSwitchSpec("dns_scope_${scope.key}", scope.title, scope in config.scopes,
                     { checked -> save(config.copy(scopes = if (checked) config.scopes + scope else config.scopes - scope)) },
                     if (scope in config.scopes) "DoH 开启后使用 DoH" else "使用系统 DNS")

@@ -8,6 +8,7 @@ import io.legado.app.R
 import io.legado.app.constant.AppConst.appInfo
 import io.legado.app.constant.AppLog
 import io.legado.app.help.CrashHandler
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.help.config.AppConfig
 import io.legado.app.help.coroutine.Coroutine
 import io.legado.app.help.update.AppUpdate
@@ -16,6 +17,7 @@ import io.legado.app.ui.config.compose.ComposeSettingFragment
 import io.legado.app.ui.config.compose.SettingActionSpec
 import io.legado.app.ui.config.compose.SettingPageSpec
 import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.config.compose.SettingSwitchSpec
 import io.legado.app.ui.widget.dialog.TextDialog
 import io.legado.app.ui.widget.dialog.WaitDialog
 import io.legado.app.ui.widget.compose.showComposeTextFormDialogWithChecks
@@ -127,6 +129,22 @@ class AboutFragment : ComposeSettingFragment() {
                         ) {
                             showMdFile(getString(R.string.disclaimer), "disclaimer.md")
                         }
+                    )
+                ),
+                SettingSectionSpec(
+                    title = "阅读YU",
+                    items = listOf(
+                        SettingSwitchSpec(
+                            key = KEY_SHOW_AI_FEATURES,
+                            title = "显示 AI 功能",
+                            summary = "开启并重启应用后恢复全部 AI 设置与入口；关闭并重启后再次隐藏",
+                            checked = AiFeatureGate.enabled,
+                            onCheckedChange = { checked ->
+                                AiFeatureGate.setEnabled(requireContext(), checked)
+                                toastOnUi("已保存，重启应用后生效")
+                                refreshSettings()
+                            }
+                        )
                     )
                 )
             )
@@ -356,6 +374,7 @@ class AboutFragment : ComposeSettingFragment() {
         private const val KEY_CRASH_LOG = "crashLog"
         private const val KEY_SAVE_LOG = "saveLog"
         private const val KEY_CREATE_HEAP_DUMP = "createHeapDump"
+        private const val KEY_SHOW_AI_FEATURES = "read_yu_show_ai_features"
     }
 
 }
