@@ -78,9 +78,7 @@ class NetworkDnsConfigFragment : ComposeSettingFragment() {
                     showComposeConfirmDialog("重启应用", "已保存的网络设置将在重启后生效。", onPositive = ::restartWithSavedSettings)
                 }
             )),
-            SettingSectionSpec(title = "按功能选择", items = DnsScope.entries
-                .filter { it != DnsScope.AI } // 阅读YU：隐藏 AI DNS 分流设置
-                .map { scope ->
+            SettingSectionSpec(title = "按功能选择", items = DnsScope.entries.map { scope ->
                 SettingSwitchSpec("dns_scope_${scope.key}", scope.title, scope in config.scopes,
                     { checked -> save(config.copy(scopes = if (checked) config.scopes + scope else config.scopes - scope)) },
                     if (scope in config.scopes) "DoH 开启后使用 DoH" else "使用系统 DNS")

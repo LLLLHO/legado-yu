@@ -544,10 +544,9 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
         }
 
     var aiAssistantEnabled: Boolean
-        // 阅读YU：全局关闭并隐藏 AI 相关入口
-        get() = false
+        get() = appCtx.getPrefBoolean(PreferKey.aiAssistantEnabled, false) && aiCurrentModelConfig != null
         set(value) {
-            appCtx.putPrefBoolean(PreferKey.aiAssistantEnabled, false && value)
+            appCtx.putPrefBoolean(PreferKey.aiAssistantEnabled, value && aiCurrentModelConfig != null)
         }
 
     var aiProviderList: List<AiProviderConfig>
@@ -1139,10 +1138,10 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
     """.trimIndent()
 
     var aiReadAloudRoleEnabled: Boolean
-        // 阅读YU：全局关闭 AI 多角色朗读
-        get() = false
+        get() = appCtx.getPrefBoolean(PreferKey.aiReadAloudRoleEnabled, false) &&
+                aiReadAloudRoleModelConfig != null
         set(value) {
-            appCtx.putPrefBoolean(PreferKey.aiReadAloudRoleEnabled, false && value)
+            appCtx.putPrefBoolean(PreferKey.aiReadAloudRoleEnabled, value && aiReadAloudRoleModelConfig != null)
         }
 
     var aiReadAloudRoleThreadCount: Int
@@ -1224,9 +1223,8 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
         set(value) = appCtx.putPrefBoolean(PreferKey.aiReadAloudAutoCreateAvatar, value)
 
     var aiReadAloudBgmEnabled: Boolean
-        // 阅读YU：全局关闭 AI 智能配乐
-        get() = false
-        set(value) = appCtx.putPrefBoolean(PreferKey.aiReadAloudBgmEnabled, false && value)
+        get() = appCtx.getPrefBoolean(PreferKey.aiReadAloudBgmEnabled, false)
+        set(value) = appCtx.putPrefBoolean(PreferKey.aiReadAloudBgmEnabled, value)
 
     var aiReadAloudBgmPrompt: String
         get() = appCtx.getPrefString(PreferKey.aiReadAloudBgmPrompt)

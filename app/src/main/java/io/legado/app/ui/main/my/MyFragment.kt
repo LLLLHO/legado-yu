@@ -341,6 +341,10 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
 
             "appearanceKit" -> startActivity<AppearanceKitActivity>()
 
+            "ai_setting" -> startActivity<ConfigActivity> {
+                putExtra("configTag", ConfigTag.AI_CONFIG)
+            }
+
             "fileManage" -> startActivity<FileManageActivity>()
             "readRecord" -> startActivity<ReadRecordActivity>()
             "about" -> startActivity<AboutActivity>()
@@ -374,7 +378,8 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
                         title = getString(R.string.appearance_kit_manage),
                         summary = getString(R.string.appearance_kit_summary)
                     ),
-                    actionRow("theme_setting", R.string.theme_setting, R.string.theme_setting_s)
+                    actionRow("theme_setting", R.string.theme_setting, R.string.theme_setting_s),
+                    actionRow("ai_setting", R.string.ai_setting, R.string.ai_setting_summary)
                 )
             ),
             MySettingsSectionModel(
@@ -458,6 +463,7 @@ class MyFragment() : BaseFragment(R.layout.fragment_my_config),
             Triple("theme_setting", R.xml.pref_config_cover, ConfigTag.COVER_CONFIG),
             Triple("theme_setting", R.xml.pref_config_welcome, ConfigTag.WELCOME_CONFIG),
             Triple("web_dav_setting", R.xml.pref_config_backup, ConfigTag.BACKUP_CONFIG),
+            Triple("ai_setting", R.xml.pref_config_ai, ConfigTag.AI_CONFIG),
             Triple("setting", R.xml.pref_config_other, ConfigTag.OTHER_CONFIG),
             Triple("setting", R.xml.pref_config_network_dns, ConfigTag.NETWORK_DNS_CONFIG),
             Triple(

@@ -7,6 +7,7 @@
     <Preference android:key="dns_restart" android:title="重启并应用网络设置" />
     <Preference android:key="dns_scope_reading" android:title="书源、搜索与正文 DNS" />
     <Preference android:key="dns_scope_image" android:title="封面、漫画与正文图片 DNS" />
+    <Preference android:key="dns_scope_ai" android:title="AI、MCP 与 AI 工具 DNS" />
     <Preference android:key="dns_scope_media" android:title="HTTP 朗读与音视频 DNS" />
     <Preference android:key="dns_scope_websocket" android:title="脚本 WebSocket DNS" />
     <Preference android:key="dns_scope_sync" android:title="WebDAV 与云同步 DNS" />

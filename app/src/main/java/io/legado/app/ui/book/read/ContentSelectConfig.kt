@@ -48,12 +48,13 @@ object ContentSelectConfig {
         ACTION_BOOKMARK,
         ACTION_ALOUD,
         ACTION_DICT,
+        ACTION_ASK_AI,
+        ACTION_GENERATE_IMAGE,
         ACTION_SHARE_IMAGE
     )
 
-    val defaultOpenValues = listOf("", ACTION_WEB_SEARCH, ACTION_DICT)
-    // 阅读YU：隐藏选中文字菜单里的 AI 动作
-    private val removedActionIds = setOf(ACTION_ASK_AI, ACTION_GENERATE_IMAGE)
+    val defaultOpenValues = listOf("", ACTION_WEB_SEARCH, ACTION_DICT, ACTION_ASK_AI)
+    private val removedActionIds = emptySet<String>()
 
     data class SearchEngine(
         val id: String = "",

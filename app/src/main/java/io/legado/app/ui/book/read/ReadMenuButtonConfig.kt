@@ -35,6 +35,8 @@ object ReadMenuButtonConfig {
             READ_ALOUD,
             READ_STYLE,
             SETTING,
+            READ_ASSISTANT,
+            AI_SUMMARY,
             PARAGRAPH_RULES,
             CHARACTERS,
             BUBBLE
@@ -137,9 +139,7 @@ object ReadMenuButtonConfig {
     private fun sanitizeRow(row: List<ButtonRef>): List<ButtonRef> {
         return row.filter { ref ->
             when (ref.type) {
-                TYPE_BUILTIN -> ref.id in Builtin.ids &&
-                    ref.id != Builtin.READ_ASSISTANT &&
-                    ref.id != Builtin.AI_SUMMARY // 阅读YU：隐藏 AI 按钮
+                TYPE_BUILTIN -> ref.id in Builtin.ids
                 TYPE_CUSTOM -> ref.id.toLongOrNull() != null
                 else -> false
             }
