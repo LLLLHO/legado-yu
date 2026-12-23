@@ -33,7 +33,7 @@ try {
 def gitCommits = gitCommitsText?.isInteger() ? Integer.parseInt(gitCommitsText) : 0
 def buildVersionCode = project.hasProperty("VERSION_CODE")
         ? project.property("VERSION_CODE").toString().toInteger()
-        : 10000 + gitCommits
+        : 326122400 + gitCommits
 
 android {
     compileSdk = compile_sdk_version
