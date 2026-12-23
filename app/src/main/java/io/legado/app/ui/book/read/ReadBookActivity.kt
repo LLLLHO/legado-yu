@@ -1646,14 +1646,6 @@ class ReadBookActivity : BaseReadBookActivity(),
                 showDialogFragment(DictDialog(selectedText))
                 return true
             }
-            R.id.menu_ask_ai -> {
-                askAiBySelection()
-                return true
-            }
-            R.id.menu_generate_image -> {
-                generateImageBySelection()
-                return true
-            }
             R.id.menu_share_image -> {
                 showShareNotePreviewOverlay(selectedText)
                 return true

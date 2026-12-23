@@ -172,7 +172,8 @@ class ReadAloudConfigDialog : BasePrefDialogFragment() {
             setPadding(4.dpToPx(), 4.dpToPx(), 4.dpToPx(), 4.dpToPx())
             setBackgroundResource(R.drawable.bg_bookshelf_tag_track)
         }
-        ReadAloudConfigGroup.values().forEach { group ->
+        // 阅读YU：隐藏 AI 多角色设置页
+        ReadAloudConfigGroup.values().filter { it != ReadAloudConfigGroup.AiRole }.forEach { group ->
             val tab = TextView(requireContext()).apply {
                 text = group.title
                 gravity = Gravity.CENTER
