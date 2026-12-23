@@ -1,66 +1,62 @@
-# 阅读 Archive
+<div align="center">
 
-[中文](README.md) · [English](English.md)
+<img src="docs/yu_icon.svg" width="128" height="128" alt="阅读YU 图标">
 
-<p align="center"><img width="125" height="125" src="docs/archive_icon.svg" alt="阅读 Archive"></p>
+# 阅读 YU
 
-阅读 Archive 继承自 Lyc 维护的 Legado 分支，在 [Legado](https://github.com/gedoor/legado) 的基础上继续完善正文与 EPUB 阅读、界面主题、听书、AI 和自动任务。
+**雨落书页，安静阅读。**
 
-应用不内置书籍内容。你可以自行添加书源，也可以导入本地 TXT、EPUB 书籍。
+[![版本](https://img.shields.io/badge/version-3.26.122400-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
+[![平台](https://img.shields.io/badge/platform-Android%208%2B-34A853?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
+[![许可证](https://img.shields.io/badge/license-GPL--3.0-orange?style=flat-square)](LICENSE)
+[![上游](https://img.shields.io/badge/forked%20from-rimvoid%2Flegado-blue?style=flat-square)](https://github.com/rimvoid/legado)
 
-## 下载与更新
+</div>
 
-- [GitHub Releases](https://github.com/Rimchars/legado/releases)：公开版本、安装包和更新说明。
-- [Gitee Releases](https://gitee.com/zziji/legado/releases)：国内下载镜像。
-- [Gitee 更新通道](https://gitee.com/zziji/legado/releases/tag/latest-arm64-release)：应用更新使用的固定入口。
+阅读 YU 是基于 [阅读 Archive](https://github.com/rimvoid/legado)（源自 [Legado](https://github.com/gedoor/legado)）的个人定制分支，去掉了干扰阅读的 AI 入口，为外观管理补上搜索能力，并换上「雨落书页」新图标。
 
-当前公开版本为第十五版 `3.26.09242230`，提供 arm64-v8a 安装包。安装包和完整更新说明见上方 Release 页面。
+应用不内置任何书籍内容。你可以自行添加书源，也可以导入本地 TXT、EPUB 书籍。
 
-## 本轮更新
+---
 
-第十五版新增阅读主题与加载模板，并改善分页、翻页和详情页体验：
+## ✨ 本分支改动
 
-- 新增 Minecraft、明日香、诡秘之主、哆啦 A 梦四套内置阅读主题。
-- 新增固定画框的滚动模板，四周装饰保持固定，正文在中央阅读框连续滚动；分页模板可单独设置翻页方式。
-- 新增独立 EPUB 加载模板，默认「山茶花」，支持预览、复制编辑和导入导出，背景延伸至状态栏并适配日夜模式。
-- 页面模板统一管理字体、配色、页眉页脚和布局，隐藏不适用的原生排版设置。
-- 修复引号、反引号及段评图片提前跳页引起的大片留白，优化前后页快照、连续翻页与跨章衔接。
-- 优化详情页加载、刷新和网页简介，定时任务入口统一放到「更多」菜单。
-
-[查看第十五版完整更新文案](docs/releases/2026-09-24-v15.md) · [更新日志](CHANGELOG.md)
-
-## 功能总览
-
-| 方向 | 主要能力 |
+| 类别 | 说明 |
 | --- | --- |
-| 阅读 | 书源与本地书籍、原生与 EPUB 排版、翻页动画、阅读样式、书签与进度 |
-| 书架与详情 | 列表和网格、分组、标签、批量管理、沉浸详情、目录与定时更新 |
-| 高亮与模板 | 本地 RED 规则、图案高亮、字体选择、页面 HTML/CSS/JavaScript、横排与竖排 |
-| 素材与主题 | 共用图片字体库、日夜主题、背景、高级标题、页眉页脚与气泡 |
-| 听书与多媒体 | 系统和网络 TTS、原文跟随、跨应用悬浮控件、漫画与视频入口 |
-| AI | 可配置 AI 服务、书源搜索、书籍与章节读取、阅读记录查询及联网工具 |
-| 自动化与数据 | 定时任务、缓存、备份恢复、WebDAV、对象存储与容器管理 |
-| 网络 | DNS/DoH 选择、按功能分流、域名例外、服务配置与测速 |
+| 🔍 **五处主题搜索** | 顶栏、底栏、封面图集、界面主题、应用主题各自拥有独立搜索框，按名称实时过滤、不区分大小写，支持一键清空与「没有匹配的项目」提示；白天/夜间标签各自记住关键词 |
+| 🚫 **默认隐藏 AI** | 设置页 AI 配置、底部导航 AI 标签、AI 聊天/图片/世界书、阅读页 AI 按钮与 AI 朗读多角色/智能配乐等入口默认全部隐藏；「外观与 AI」改名为「外观」 |
+| 🔁 **AI 一键开关** | 想用回 AI？在「关于 → 其他 → 显示 AI 功能」打开开关并重启应用，所有 AI 入口即恢复；关闭并重启再次隐藏 |
+| 🎨 **雨落书页图标** | 蓝色圆角底 + 白色展开书页 + 三滴雨，呼应「YU = 雨」，适配圆形与圆角图标遮罩 |
+| 🆕 **独立更新源** | 「检查更新」指向本仓库的 Release，不再误报上游 9.24 旧包 |
 
-[查看详细功能及模式差异](docs/features.md)
+---
 
-## 使用文档
+## 📥 下载与更新
 
-- [页面模板：应用、分享与编写](docs/reader-templates.md)
-- [网络与 DNS](docs/doh-network.md)
-- [高级标题等视觉资源包](docs/visual-resource-packages.md)
-- [段落规则和气泡包导入](docs/online-package-import.md)
-- [Web 与 Content Provider API](api.md)
-- [上游帮助文档](https://www.yuque.com/legado/wiki)
+- **[GitHub Releases](https://github.com/LLLLHO/legado-yu/releases)** — 安装包与更新说明（应用内「检查更新」也读取这里）
+- **[上游阅读 Archive](https://github.com/rimvoid/legado)** — 原版项目，源码与功能来源
 
-高亮规则使用本地 `.red` 文件导入。完整图片图案与复杂 CSS 效果使用 EPUB 渲染；普通正文的 EPUB 模式当前不启用段落规则与 `pclick`，原始图片 `click` 和替换净化继续支持。页面模板库提供独立备份。
+当前版本：`3.26.122400`，提供 arm64-v8a 安装包。
 
-本版已完成自动化与浏览器检查，尚未完成 Android 真机显示、触控和整机帧率验收。问题反馈请提供版本、渲染模式和复现步骤。
+> ⚠️ **安装前必读**：本分支签名与原版不同，**无法直接覆盖安装**。请先在原版 App 内导出一次完整备份（书架、书源、阅读进度），卸载原版后安装阅读 YU，再导入备份即可无缝衔接。
 
-## 开源与致谢
+---
 
-感谢 [gedoor/legado](https://github.com/gedoor/legado)、[Luoyacheng/legado](https://github.com/Luoyacheng/legado) 及上游贡献者。定时任务功能感谢明月的贡献与支持。
+## 🔧 跟随上游更新
 
-项目使用了 Rhino、Jsoup、OkHttp、Glide、Miuix、Paged.js 等开源组件；各组件保留各自许可。项目许可见 [LICENSE](LICENSE)，应用内使用的组件说明见 [开源许可](app/src/main/assets/LICENSE.md)。
+本仓库保留了上游完整提交历史，并额外配置 `upstream` 指向 `rimvoid/legado`：
 
-历史说明保存在 [2026 年 7 月更新记录](docs/changelog/2026-07.md) 和 [上游历史日志](docs/changelog/upstream-2022.md)。
+```bash
+git fetch upstream
+git rebase upstream/main
+# 如出现冲突，只改对应文件后 git add <文件> && git rebase --continue
+```
+
+本分支改动以「新增组件 + 界面隐藏」为主，冲突面很小；每个功能独立成 commit，便于精准合并。
+
+---
+
+## 🙏 致谢与许可
+
+- 上游：[rimvoid/legado](https://github.com/rimvoid/legado) · [gedoor/legado](https://github.com/gedoor/legado)
+- 本项目沿用上游 **GPL-3.0** 协议，详见 [LICENSE](LICENSE)。

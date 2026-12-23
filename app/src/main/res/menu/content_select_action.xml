@@ -27,6 +27,14 @@
         android:title="@string/dict" />
 
     <item
+        android:id="@+id/menu_ask_ai"
+        android:title="@string/ask_ai" />
+
+    <item
+        android:id="@+id/menu_generate_image"
+        android:title="@string/ai_image_generate" />
+
+    <item
         android:id="@+id/menu_share_image"
         android:title="@string/share" />
 

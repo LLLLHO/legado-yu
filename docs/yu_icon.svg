@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>阅读YU 图标 A · 雨落书页</title>
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="#3E8FD6"/>
+  <path d="M368,236c0,0 42,64 42,92a42,42 0,0 1,-84 0c0,-28 42,-92 42,-92z" fill="#D6EEFF"/>
+  <path d="M512,190c0,0 54,78 54,114a54,54 0,0 1,-108 0c0,-36 54,-114 54,-114z" fill="#FFFFFF"/>
+  <path d="M656,236c0,0 42,64 42,92a42,42 0,0 1,-84 0c0,-28 42,-92 42,-92z" fill="#D6EEFF"/>
+  <path d="M190,540q160,-50 322,8v256q-162,-58 -322,-8z" fill="#FFFFFF"/>
+  <path d="M512,548q162,-58 322,-8v256q-160,-50 -322,8z" fill="#E8F4FF"/>
+  <path d="M505,548h14v256h-14z" fill="#3E8FD6"/>
+</svg>
