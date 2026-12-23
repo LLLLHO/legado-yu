@@ -20,10 +20,11 @@ object AppUpdateGitHub : AppUpdate.AppUpdateInterface {
         get() = AppVariant.OFFICIAL
 
     private suspend fun getLatestRelease(): List<AppReleaseInfo> {
+        val repo = "${AppUpdateConfig.UPDATE_GITHUB_OWNER}/${AppUpdateConfig.UPDATE_GITHUB_REPO}"
         val lastReleaseUrl = if (checkVariant.isBeta()) {
-            "https://api.github.com/repos/Rimchars/legado/releases/tags/latest-arm64-debug"
+            "https://api.github.com/repos/$repo/releases/tags/latest-arm64-debug"
         } else {
-            "https://api.github.com/repos/Rimchars/legado/releases?per_page=10"
+            "https://api.github.com/repos/$repo/releases?per_page=10"
         }
         val res = okHttpClient.newCallResponse {
             url(AppUpdateConfig.applyGithubProxy(lastReleaseUrl))

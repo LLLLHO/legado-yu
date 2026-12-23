@@ -20,10 +20,14 @@ object AppUpdateConfig {
     const val STRATEGY_GITHUB_ONLY = "github_only"
     const val INTERNAL_BETA_KEY_HEADER = "X-Download-Key"
 
+    // 阅读YU 自己的更新仓库，发布 Release 时 APK 附件需保持 legado_app_<版本名>_<版本码>.apk 命名
+    const val UPDATE_GITHUB_OWNER = "LLLLHO"
+    const val UPDATE_GITHUB_REPO = "legado-yu"
+
     private const val URL_PLACEHOLDER = "\${url}"
 
     var strategy: String
-        get() = when (appCtx.getPrefString(PreferKey.updateSourceStrategy, STRATEGY_GITEE_THEN_GITHUB)) {
+        get() = when (appCtx.getPrefString(PreferKey.updateSourceStrategy, STRATEGY_GITHUB_ONLY)) {
             STRATEGY_GITEE_ONLY -> STRATEGY_GITEE_ONLY
             STRATEGY_GITHUB_ONLY -> STRATEGY_GITHUB_ONLY
             else -> STRATEGY_GITEE_THEN_GITHUB

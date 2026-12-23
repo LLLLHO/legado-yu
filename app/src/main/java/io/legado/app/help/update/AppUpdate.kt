@@ -17,7 +17,7 @@ object AppUpdate {
         AppUpdateGitHub
     }
     val preferredUpdate: AppUpdateInterface by lazy {
-        PreferredAppUpdate
+        AppUpdateGitHub
     }
 
     data class UpdateInfo(
