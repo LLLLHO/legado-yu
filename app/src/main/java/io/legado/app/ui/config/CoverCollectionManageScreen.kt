@@ -22,6 +22,10 @@ import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -44,6 +48,8 @@ import io.legado.app.ui.widget.compose.AppListSpacing
 import io.legado.app.ui.widget.compose.AppManagementMenuAction
 import io.legado.app.ui.widget.compose.AppManagementMoreActionButton
 import io.legado.app.ui.widget.compose.AppManagementPalette
+import io.legado.app.ui.widget.compose.AppManagementSearchBar
+import io.legado.app.ui.widget.compose.AppManagementSearchEmptyHint
 import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
 import io.legado.app.ui.widget.compose.rememberAppManagementPalette
 
@@ -59,6 +65,15 @@ internal fun CoverCollectionManageScreen(
     val context = LocalContext.current
     val palette = rememberAppManagementPalette()
     val actionRadius = palette.miuix.actionRadius ?: context.composeActionRadius()
+    var dayQuery by rememberSaveable { mutableStateOf("") }
+    var nightQuery by rememberSaveable { mutableStateOf("") }
+    val query = if (isNight) nightQuery else dayQuery
+    val onQueryChange: (String) -> Unit = { value ->
+        if (isNight) nightQuery = value else dayQuery = value
+    }
+    val filteredEntries = entries.filter {
+        it.collection.name.contains(query.trim(), ignoreCase = true)
+    }
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -71,6 +86,7 @@ internal fun CoverCollectionManageScreen(
             palette = palette,
             onTabChanged = onTabChanged
         )
+        AppManagementSearchBar(query, onQueryChange, palette)
         Spacer(modifier = Modifier.height(8.dp))
         // List
         LazyColumn(
@@ -80,7 +96,12 @@ internal fun CoverCollectionManageScreen(
             contentPadding = PaddingValues(vertical = 4.dp),
             verticalArrangement = Arrangement.spacedBy(AppListSpacing.Normal)
         ) {
-            itemsIndexed(entries, key = { _, entry -> "${entry.collection.id}_${entry.source}" }) { _, entry ->
+            if (filteredEntries.isEmpty() && query.isNotBlank()) {
+                item(key = "cover_collection_search_empty") {
+                    AppManagementSearchEmptyHint(palette)
+                }
+            }
+            itemsIndexed(filteredEntries, key = { _, entry -> "${entry.collection.id}_${entry.source}" }) { _, entry ->
                 CoverCollectionItemRow(
                     entry = entry,
                     palette = palette,

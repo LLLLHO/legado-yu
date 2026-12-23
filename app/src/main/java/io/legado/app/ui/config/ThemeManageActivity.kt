@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
@@ -43,6 +44,7 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -106,6 +108,8 @@ import io.legado.app.ui.widget.ModernActionPopup
 import io.legado.app.ui.widget.compose.AppManagementCard
 import io.legado.app.ui.widget.compose.AppManagementMenuAction
 import io.legado.app.ui.widget.compose.AppManagementPalette
+import io.legado.app.ui.widget.compose.AppManagementSearchBar
+import io.legado.app.ui.widget.compose.AppManagementSearchEmptyHint
 import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
 import io.legado.app.ui.widget.compose.rememberAppManagementPalette
 import io.legado.app.ui.widget.compose.showComposeActionListDialog
@@ -2205,6 +2209,15 @@ private fun ThemePackageManageScreen(
     previewData: (ThemePackageManager.Entry) -> ThemePreviewData
 ) {
     val palette = rememberAppManagementPalette()
+    var dayQuery by rememberSaveable { mutableStateOf("") }
+    var nightQuery by rememberSaveable { mutableStateOf("") }
+    val query = if (isNightTheme) nightQuery else dayQuery
+    val onQueryChange: (String) -> Unit = { value ->
+        if (isNightTheme) nightQuery = value else dayQuery = value
+    }
+    val filteredEntries = entries.filter {
+        it.packageInfo.name.contains(query.trim(), ignoreCase = true)
+    }
     CompositionLocalProvider(
         LocalTextStyle provides LocalTextStyle.current.copy(fontFamily = palette.settings.bodyFontFamily)
     ) {
@@ -2223,6 +2236,7 @@ private fun ThemePackageManageScreen(
                     palette = palette,
                     onSwitchDayNight = onSwitchDayNight
                 )
+                AppManagementSearchBar(query, onQueryChange, palette)
                 Text(
                     text = summaryText,
                     color = palette.settings.secondaryText,
@@ -2241,8 +2255,16 @@ private fun ThemePackageManageScreen(
                     horizontalArrangement = Arrangement.spacedBy(2.dp),
                     verticalArrangement = Arrangement.spacedBy(4.dp)
                 ) {
+                    if (filteredEntries.isEmpty() && query.isNotBlank()) {
+                        item(
+                            key = "theme_search_empty",
+                            span = { GridItemSpan(2) }
+                        ) {
+                            AppManagementSearchEmptyHint(palette)
+                        }
+                    }
                     items(
-                        entries,
+                        filteredEntries,
                         key = { "${it.packageInfo.isNightTheme}_${it.dirName}" }
                     ) { entry ->
                         val active = isApplied(entry)

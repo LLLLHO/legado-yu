@@ -55,6 +55,7 @@ fun AppPackageManageScreen(
     onAdd: () -> Unit,
     modifier: Modifier = Modifier,
     showDayNightTabs: Boolean = true,
+    searchContent: @Composable (AppManagementPalette) -> Unit = {},
     headerContent: LazyListScope.(AppManagementPalette) -> Unit = {},
     listContent: LazyListScope.(AppManagementPalette) -> Unit
 ) {
@@ -79,6 +80,7 @@ fun AppPackageManageScreen(
                         onSwitch = onSwitchDayNight
                     )
                 }
+                searchContent(palette)
                 if (summaryText.isNotBlank()) {
                     Text(
                         text = summaryText,

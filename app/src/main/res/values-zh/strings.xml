@@ -1,7 +1,7 @@
 <resources>
     <!--App-->
-    <string name="app_name">阅读Archive</string>
-    <string name="app_launcher_name">阅读</string>
+    <string name="app_name">阅读YU</string>
+    <string name="app_launcher_name">阅读YU</string>
     <string name="app_name_a">阅读Archive·A</string>
     <string name="app_name_s">阅读ArchivePlus</string>
     <string name="receiving_shared_label">阅读Archive·搜索</string>
@@ -85,6 +85,7 @@
     <string name="version">版本</string>
     <string name="local">本地</string>
     <string name="search">搜索</string>
+    <string name="search_no_result">没有匹配的项目</string>
     <string name="origin_format">来源：%s</string>
     <string name="read_dur_progress">最近：%s</string>
     <string name="book_name">书名</string>
