@@ -1606,7 +1606,7 @@
     <string name="expand">展开</string>
     <string name="collapse">收起</string>
     <string name="config_category_content">内容与规则</string>
-    <string name="config_category_appearance">外观与 AI</string>
+    <string name="config_category_appearance">外观</string>
     <string name="config_category_sync">同步与服务</string>
     <string name="config_category_tools">工具与关于</string>
     <string name="ai_chat_cancelled">已停止生成</string>

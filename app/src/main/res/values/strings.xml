@@ -805,7 +805,7 @@
     <string name="expand">Expand</string>
     <string name="collapse">Collapse</string>
     <string name="config_category_content">Content and rules</string>
-    <string name="config_category_appearance">Appearance and AI</string>
+    <string name="config_category_appearance">Appearance</string>
     <string name="config_category_sync">Sync and services</string>
     <string name="config_category_tools">Tools and about</string>
     <string name="ai_chat_cancelled">Generation stopped</string>
