@@ -65,12 +65,6 @@
             android:title="@string/theme_setting"
             app:iconSpaceReserved="false" />
 
-        <io.legado.app.lib.prefs.Preference
-            android:key="ai_setting"
-            android:summary="@string/ai_setting_summary"
-            android:title="@string/ai_setting"
-            app:iconSpaceReserved="false" />
-
     </io.legado.app.lib.prefs.PreferenceCategory>
 
     <io.legado.app.lib.prefs.PreferenceCategory

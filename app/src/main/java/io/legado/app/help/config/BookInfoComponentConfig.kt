@@ -48,8 +48,7 @@ object BookInfoComponentConfig {
         BookInfoComponentType.HEADER,
         BookInfoComponentType.META,
         BookInfoComponentType.DETAIL,
-        BookInfoComponentType.CATALOG,
-        BookInfoComponentType.AI_IMAGES
+        BookInfoComponentType.CATALOG // 阅读YU：移除 AI 图片组件
     )
 
     private val manageableTypes = defaultOrder.toSet()

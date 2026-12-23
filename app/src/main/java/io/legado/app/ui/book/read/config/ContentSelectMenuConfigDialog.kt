@@ -295,8 +295,6 @@ class ContentSelectMenuConfigDialog : ComposeDialogFragment() {
             ActionItem(ContentSelectConfig.ACTION_BOOKMARK, R.string.bookmark),
             ActionItem(ContentSelectConfig.ACTION_ALOUD, R.string.read_aloud),
             ActionItem(ContentSelectConfig.ACTION_DICT, R.string.dict),
-            ActionItem(ContentSelectConfig.ACTION_ASK_AI, R.string.ask_ai),
-            ActionItem(ContentSelectConfig.ACTION_GENERATE_IMAGE, R.string.ai_image_generate),
             ActionItem(ContentSelectConfig.ACTION_SHARE_IMAGE, R.string.share)
         )
         private val knownActionIds = actionItems.map { it.id }.toSet()
@@ -304,8 +302,7 @@ class ContentSelectMenuConfigDialog : ComposeDialogFragment() {
         private val defaultOpenItems = listOf(
             DefaultOpenItem("", R.string.default_none),
             DefaultOpenItem(ContentSelectConfig.ACTION_WEB_SEARCH, R.string.default_search),
-            DefaultOpenItem(ContentSelectConfig.ACTION_DICT, R.string.default_dict),
-            DefaultOpenItem(ContentSelectConfig.ACTION_ASK_AI, R.string.default_ask_ai)
+            DefaultOpenItem(ContentSelectConfig.ACTION_DICT, R.string.default_dict)
         )
 
         private fun sanitizeActionIds(ids: Iterable<String>): Set<String> {

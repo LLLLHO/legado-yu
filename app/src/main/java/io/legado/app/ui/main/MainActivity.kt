@@ -519,23 +519,6 @@ class MainActivity : VMBaseActivity<ActivityMainBinding, MainViewModel>(),
             closeSideNavigation()
             startActivity(Intent(this@MainActivity, SearchActivity::class.java))
         }
-        sideSearchButton.setOnLongClickListener {
-            closeSideNavigation()
-            if (AppConfig.aiAssistantEnabled) {
-                startActivity(Intent(this@MainActivity, AiChatActivity::class.java))
-            } else {
-                toastOnUi(R.string.ai_enable_summary)
-            }
-            true
-        }
-        searchButton.setOnLongClickListener {
-            if (AppConfig.aiAssistantEnabled) {
-                startActivity(Intent(this@MainActivity, AiChatActivity::class.java))
-            } else {
-                toastOnUi(R.string.ai_enable_summary)
-            }
-            true
-        }
         syncLiquidGlassSampleBackground()
         scheduleLiquidGlassWarmup()
         contentContainer.doOnPreDraw {
@@ -905,9 +888,8 @@ class MainActivity : VMBaseActivity<ActivityMainBinding, MainViewModel>(),
     }
 
     private fun shouldShowAiFloatingBall(): Boolean {
-        return (isStandardBottomMode() || isFloatingSearchHidden()) &&
-                AppConfig.aiAssistantEnabled &&
-                !isSidebarMode()
+        // 阅读YU：隐藏全部 AI 入口
+        return false
     }
 
     private fun createAiFloatingBall(): FrameLayout {
@@ -1133,7 +1115,7 @@ class MainActivity : VMBaseActivity<ActivityMainBinding, MainViewModel>(),
         }
         sideNavBookshelfGroups.isVisible = sideBookshelfGroupsExpanded &&
                 bottomNavigationView.menu.findItem(R.id.menu_bookshelf)?.isVisible == true
-        sideNavAiRow.isVisible = AppConfig.aiAssistantEnabled
+        sideNavAiRow.isVisible = false // 阅读YU：隐藏 AI 侧栏入口
         sideNavAi.setImageDrawable(NavigationBarIconConfig.currentDrawable(this@MainActivity, "ai", false))
         sideNavAi.imageTintList = bottomNavigationView.createThemeColorStateList()
         sideNavAi.contentDescription = getString(R.string.side_nav_assistant)
