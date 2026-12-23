@@ -327,17 +327,17 @@ object AppearanceKitManager {
         )
     }
 
-    suspend fun importPackage(file: File): ImportResult = withContext(IO) {
+    suspend fun importPackage(file: File, sourceName: String? = null): ImportResult = withContext(IO) {
         val kitZip = appearanceKitZipPayload(file)
         if (kitZip != null) {
             try {
-                importAppearanceKit(kitZip)
+                importAppearanceKit(kitZip, sourceName)
             } finally {
                 if (kitZip != file) kitZip.delete()
             }
         } else {
             val result = ThemePackageManager.importPackageDetailed(file)
-            val kit = createKitFromImportResult(result)
+            val kit = createKitFromImportResult(result, sourceName)
             ImportResult(
                 themeCount = result.themes.size,
                 navigationBarCount = result.navigationBars.size,
@@ -358,9 +358,14 @@ object AppearanceKitManager {
             exportTopBars(context, packageDir, components)
             exportNavigationBars(packageDir, components)
             exportCoverCollections(packageDir, components)
+            val current = currentBinding(context)
+            val kitName = loadIndex().firstOrNull { it.id == currentKitId() }?.name
+                ?: current.dayTheme?.name
+                ?: current.nightTheme?.name
+                ?: "应用主题"
             val manifest = AppearanceKitPackage(
                 id = UUID.randomUUID().toString(),
-                name = "应用主题",
+                name = kitName,
                 version = kitVersion,
                 exportedAt = System.currentTimeMillis(),
                 binding = currentBinding(context),
@@ -385,7 +390,7 @@ object AppearanceKitManager {
         return true
     }
 
-    private suspend fun importAppearanceKit(file: File): ImportResult {
+    private suspend fun importAppearanceKit(file: File, sourceName: String? = null): ImportResult {
         val unzipDir = tempDir.getFile("import_${System.currentTimeMillis()}").apply {
             if (exists()) FileUtils.delete(this, deleteRootDir = true)
             mkdirs()
@@ -426,10 +431,16 @@ object AppearanceKitManager {
                 }
             }
             val finalBinding = manifest.binding.mergeImported(importedBinding)
+            val componentName = importedBinding.dayTheme?.name
+                ?: importedBinding.nightTheme?.name
+                ?: importedBinding.dayTopBar?.name
+                ?: importedBinding.dayNavigationBar?.name
+                ?: importedBinding.dayCoverCollection?.name
+            val finalName = resolveImportedKitName(manifest.name, componentName, sourceName)
             saveOrReplaceKit(
                 StoredAppearanceKit(
-                    id = manifest.id.ifBlank { "kit_${manifest.name.normalizeFileName()}_${System.currentTimeMillis()}" },
-                    name = manifest.name.ifBlank { "应用主题" },
+                    id = manifest.id.ifBlank { "kit_${finalName.normalizeFileName()}" },
+                    name = finalName,
                     previewPath = manifest.previewPath,
                     binding = finalBinding,
                     importedAt = System.currentTimeMillis(),
@@ -552,11 +563,16 @@ object AppearanceKitManager {
         }
     }
 
-    private fun createKitFromImportResult(result: ThemePackageManager.ThemeImportResult): StoredAppearanceKit? {
+    private fun createKitFromImportResult(
+        result: ThemePackageManager.ThemeImportResult,
+        sourceName: String? = null
+    ): StoredAppearanceKit? {
         if (result.themes.isEmpty()) return null
-        val name = result.sourceName.ifBlank {
-            result.themes.first().packageInfo.name.ifBlank { "应用主题" }
-        }
+        val name = resolveImportedKitName(
+            result.sourceName,
+            result.themes.first().packageInfo.name,
+            sourceName
+        )
         val binding = KitBinding()
         result.themes.forEach {
             binding.setTheme(it.packageInfo.isNightTheme, ComponentRef(it.dirName, it.packageInfo.name))
@@ -694,10 +710,50 @@ object AppearanceKitManager {
         indexFile.writeText(GSON.toJson(kits.sortedBy { it.name }))
     }
 
+    /**
+     * 阅读YU：导入主题时不再用固定名「应用主题」覆盖已有主题；
+     * 依次从包名、组件名、导入文件名中取一个有效名字，重名时自动加序号。
+     */
+    private fun resolveImportedKitName(
+        packageName: String?,
+        componentName: String?,
+        sourceName: String?
+    ): String {
+        val generic = setOf("应用主题", "Appearance Kit", "Appearance")
+        fun usable(value: String?): String? {
+            val trimmed = value?.trim()?.ifBlank { null } ?: return null
+            return trimmed.takeIf { it !in generic }
+        }
+        val fileName = sourceName?.substringAfterLast('/')?.substringAfterLast('\\')
+            ?.substringBeforeLast('.')
+        val base = usable(packageName)
+            ?: usable(componentName)
+            ?: usable(fileName)
+            ?: "应用主题"
+        val existing = loadIndex().map { it.name }.toSet()
+        if (base !in existing) return base
+        var suffix = 2
+        while ("$base ($suffix)" in existing) suffix++
+        return "$base ($suffix)"
+    }
+
     private fun saveOrReplaceKit(kit: StoredAppearanceKit): StoredAppearanceKit {
-        val list = loadIndex().filterNot { it.id == kit.id || it.name == kit.name } + kit
-        saveIndex(list)
-        return kit
+        val existing = loadIndex()
+        val usedIds = existing.map { it.id }.toSet()
+        val usedNames = existing.map { it.name }.toSet()
+        var finalId = kit.id.ifBlank { "kit_${kit.name.normalizeFileName()}" }
+        if (finalId in usedIds) {
+            finalId = "${finalId}_${System.currentTimeMillis()}"
+        }
+        var finalName = kit.name
+        if (finalName in usedNames) {
+            var suffix = 2
+            while ("$finalName ($suffix)" in usedNames) suffix++
+            finalName = "$finalName ($suffix)"
+        }
+        val finalKit = kit.copy(id = finalId, name = finalName)
+        saveIndex(existing + finalKit)
+        return finalKit
     }
 
     private fun unzipSecure(zipFile: File, targetDir: File) {

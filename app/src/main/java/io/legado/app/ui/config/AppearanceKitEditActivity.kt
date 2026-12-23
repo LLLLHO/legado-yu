@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.view.View
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.text.selection.TextSelectionColors
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
@@ -15,6 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -23,6 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
 import androidx.compose.ui.text.style.TextAlign
@@ -219,7 +222,23 @@ private fun AppearanceKitEditScreen(
                         .fillMaxWidth()
                         .padding(14.dp),
                     label = { Text("名称") },
-                    singleLine = true
+                    singleLine = true,
+                    colors = OutlinedTextFieldDefaults.colors(
+                        focusedTextColor = palette.primaryText,
+                        unfocusedTextColor = palette.primaryText,
+                        disabledTextColor = palette.disabledText,
+                        focusedLabelColor = palette.accent,
+                        unfocusedLabelColor = palette.secondaryText,
+                        focusedBorderColor = palette.accent,
+                        unfocusedBorderColor = palette.secondaryText.copy(alpha = 0.45f),
+                        focusedContainerColor = Color(palette.row),
+                        unfocusedContainerColor = Color(palette.row),
+                        cursorColor = palette.accent,
+                        selectionColors = TextSelectionColors(
+                            handleColor = palette.accent,
+                            backgroundColor = palette.accent.copy(alpha = 0.25f)
+                        )
+                    )
                 )
                 PresetRow(kit.binding.preset, palette) {
                     onSelectPreset(kit.binding.preset) { preset ->

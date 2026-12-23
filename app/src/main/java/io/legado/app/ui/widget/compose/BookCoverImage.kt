@@ -214,34 +214,42 @@ fun BookCoverImage(
         ).joinToString("|")
     }
     var bitmap by remember(loadKey, defaultBitmap) { mutableStateOf(defaultBitmap) }
+    // 阅读YU：Glide 会在回收/复用 target 时把 Bitmap 放回池并可能标记为 recycled，
+    // 若 Compose 仍持有同一实例，偶发出现封面只显示一半或空白。这里持有一份独立副本。
+    val ownedBitmap = remember { CoverBitmapOwner() }
 
     DisposableEffect(loadKey, context, fragment, lifecycle) {
         var active = true
+        ownedBitmap.clear(defaultBitmap)
         bitmap = defaultBitmap
         if (!(AppConfig.useDefaultCover && !forcePath)) {
             val thumbFile = if (useThumb) CoverThumbnailCache.existing(context, thumbKey) else null
             val target = object : CustomTarget<Bitmap>() {
                 override fun onLoadStarted(placeholder: Drawable?) {
                     if (active) {
-                        bitmap = placeholder.toCoverBitmap(defaultBitmap)
+                        ownedBitmap.set(placeholder.toCoverBitmap(defaultBitmap), defaultBitmap)
+                        bitmap = ownedBitmap.current
                     }
                 }
 
                 override fun onResourceReady(resource: Bitmap, transition: Transition<in Bitmap>?) {
                     if (active && !resource.isRecycled) {
-                        bitmap = resource
+                        ownedBitmap.set(resource, defaultBitmap)
+                        bitmap = ownedBitmap.current
                     }
                 }
 
                 override fun onLoadFailed(errorDrawable: Drawable?) {
                     if (active) {
-                        bitmap = errorDrawable.toCoverBitmap(defaultBitmap)
+                        ownedBitmap.set(errorDrawable.toCoverBitmap(defaultBitmap), defaultBitmap)
+                        bitmap = ownedBitmap.current
                     }
                 }
 
                 override fun onLoadCleared(placeholder: Drawable?) {
                     if (active) {
-                        bitmap = placeholder.toCoverBitmap(defaultBitmap)
+                        ownedBitmap.set(placeholder.toCoverBitmap(defaultBitmap), defaultBitmap)
+                        bitmap = ownedBitmap.current
                     }
                 }
             }
@@ -302,10 +310,12 @@ fun BookCoverImage(
             onDispose {
                 active = false
                 runCatching { Glide.with(context.applicationContext).clear(target) }
+                ownedBitmap.clear(defaultBitmap)
             }
         } else {
             onDispose {
                 active = false
+                ownedBitmap.clear(defaultBitmap)
             }
         }
     }
@@ -328,9 +338,10 @@ fun BookCoverImage(
         .coverOuterShadow(style, coverShadowEnabled)
         .clip(shape)
 
+    val safeBitmap = bitmap.takeIf { !it.isRecycled } ?: defaultBitmap
     Box(modifier = frameModifier) {
         Image(
-            bitmap = bitmap.asImageBitmap(),
+            bitmap = safeBitmap.asImageBitmap(),
             contentDescription = null,
             modifier = Modifier.fillMaxSize(),
             contentScale = ContentScale.Crop
@@ -479,4 +490,36 @@ private fun Drawable?.toCoverBitmap(fallback: Bitmap): Bitmap {
         ?: runCatching {
             drawable.toBitmap(width = COVER_THUMB_WIDTH, height = COVER_THUMB_HEIGHT)
         }.getOrDefault(fallback)
+}
+
+/** 阅读YU：保存 Glide 返回位图的独立副本，避免 Bitmap 被回收后绘制残缺。 */
+private class CoverBitmapOwner {
+    var current: Bitmap = BLANK
+        private set
+
+    fun set(source: Bitmap, fallback: Bitmap) {
+        val safe = if (source.isRecycled) fallback else source
+        val next = if (safe === fallback) {
+            fallback
+        } else {
+            runCatching { safe.copy(Bitmap.Config.ARGB_8888, false) }.getOrDefault(fallback)
+        }
+        val previous = current
+        current = next
+        if (previous !== BLANK && previous !== fallback && previous !== next && !previous.isRecycled) {
+            runCatching { previous.recycle() }
+        }
+    }
+
+    fun clear(fallback: Bitmap) {
+        val previous = current
+        current = fallback
+        if (previous !== BLANK && previous !== fallback && !previous.isRecycled) {
+            runCatching { previous.recycle() }
+        }
+    }
+
+    companion object {
+        private val BLANK: Bitmap = Bitmap.createBitmap(1, 1, Bitmap.Config.ARGB_8888)
+    }
 }

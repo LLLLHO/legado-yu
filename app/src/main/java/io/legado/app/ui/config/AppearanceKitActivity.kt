@@ -326,7 +326,9 @@ class AppearanceKitActivity : BaseActivity<ActivityThemeManageBinding>() {
                 contentResolver.openInputStream(uri)?.use { input ->
                     FileOutputStream(file).use { output -> input.copyTo(output) }
                 } ?: throw IllegalArgumentException(getString(R.string.theme_zip_read_failed))
-                AppearanceKitManager.importPackage(file)
+                val displayName = androidx.documentfile.provider.DocumentFile.fromSingleUri(this@AppearanceKitActivity, uri)?.name
+                    ?: uri.lastPathSegment
+                AppearanceKitManager.importPackage(file, displayName)
             }.onSuccess { result ->
                 toastOnUi(getString(R.string.appearance_kit_imported, result.total))
                 refreshKits()
