@@ -20,6 +20,7 @@ import androidx.annotation.RequiresApi
 import androidx.appcompat.view.SupportMenuInflater
 import androidx.appcompat.view.menu.MenuBuilder
 import androidx.appcompat.view.menu.MenuItemImpl
+import io.legado.app.help.config.AiFeatureGate
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -115,6 +116,10 @@ class TextActionMenu(private val context: Context, private val callBack: CallBac
         val myMenu = MenuBuilder(context)
         val otherMenu = MenuBuilder(context)
         SupportMenuInflater(context).inflate(R.menu.content_select_action, myMenu)
+        if (!AiFeatureGate.enabled) {
+            myMenu.removeItem(R.id.menu_ask_ai)
+            myMenu.removeItem(R.id.menu_generate_image)
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
             onInitializeMenu(otherMenu)
         }

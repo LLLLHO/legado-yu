@@ -2,6 +2,7 @@ package io.legado.app.ui.book.read
 
 import android.content.Context
 import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.utils.GSON
 import io.legado.app.utils.getPrefString
 import io.legado.app.utils.getPrefStringSet
@@ -48,13 +49,17 @@ object ContentSelectConfig {
         ACTION_BOOKMARK,
         ACTION_ALOUD,
         ACTION_DICT,
-        ACTION_ASK_AI,
-        ACTION_GENERATE_IMAGE,
         ACTION_SHARE_IMAGE
-    )
+    ) + if (AiFeatureGate.enabled) listOf(ACTION_ASK_AI, ACTION_GENERATE_IMAGE) else emptyList()
 
-    val defaultOpenValues = listOf("", ACTION_WEB_SEARCH, ACTION_DICT, ACTION_ASK_AI)
-    private val removedActionIds = emptySet<String>()
+    val defaultOpenValues = listOf("", ACTION_WEB_SEARCH, ACTION_DICT) +
+        if (AiFeatureGate.enabled) listOf(ACTION_ASK_AI) else emptyList()
+    // 阅读YU：AI 开关关闭时隐藏选中文字菜单里的 AI 动作
+    private val removedActionIds = if (AiFeatureGate.enabled) {
+        emptySet()
+    } else {
+        setOf(ACTION_ASK_AI, ACTION_GENERATE_IMAGE)
+    }
 
     data class SearchEngine(
         val id: String = "",

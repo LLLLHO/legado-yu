@@ -544,7 +544,8 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
         }
 
     var aiAssistantEnabled: Boolean
-        get() = appCtx.getPrefBoolean(PreferKey.aiAssistantEnabled, false) && aiCurrentModelConfig != null
+        get() = AiFeatureGate.enabled &&
+                appCtx.getPrefBoolean(PreferKey.aiAssistantEnabled, false) && aiCurrentModelConfig != null
         set(value) {
             appCtx.putPrefBoolean(PreferKey.aiAssistantEnabled, value && aiCurrentModelConfig != null)
         }
@@ -1138,7 +1139,8 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
     """.trimIndent()
 
     var aiReadAloudRoleEnabled: Boolean
-        get() = appCtx.getPrefBoolean(PreferKey.aiReadAloudRoleEnabled, false) &&
+        get() = AiFeatureGate.enabled &&
+                appCtx.getPrefBoolean(PreferKey.aiReadAloudRoleEnabled, false) &&
                 aiReadAloudRoleModelConfig != null
         set(value) {
             appCtx.putPrefBoolean(PreferKey.aiReadAloudRoleEnabled, value && aiReadAloudRoleModelConfig != null)
@@ -1223,7 +1225,8 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
         set(value) = appCtx.putPrefBoolean(PreferKey.aiReadAloudAutoCreateAvatar, value)
 
     var aiReadAloudBgmEnabled: Boolean
-        get() = appCtx.getPrefBoolean(PreferKey.aiReadAloudBgmEnabled, false)
+        get() = AiFeatureGate.enabled &&
+                appCtx.getPrefBoolean(PreferKey.aiReadAloudBgmEnabled, false)
         set(value) = appCtx.putPrefBoolean(PreferKey.aiReadAloudBgmEnabled, value)
 
     var aiReadAloudBgmPrompt: String

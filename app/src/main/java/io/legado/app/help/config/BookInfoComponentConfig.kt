@@ -48,9 +48,8 @@ object BookInfoComponentConfig {
         BookInfoComponentType.HEADER,
         BookInfoComponentType.META,
         BookInfoComponentType.DETAIL,
-        BookInfoComponentType.CATALOG,
-        BookInfoComponentType.AI_IMAGES
-    )
+        BookInfoComponentType.CATALOG
+    ) + if (AiFeatureGate.enabled) listOf(BookInfoComponentType.AI_IMAGES) else emptyList()
 
     private val manageableTypes = defaultOrder.toSet()
     fun load(): MutableList<BookInfoComponentItem> {

@@ -15,6 +15,7 @@ import io.legado.app.constant.EventBus
 import io.legado.app.constant.PreferKey
 import io.legado.app.data.appDb
 import io.legado.app.help.IntentHelp
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.help.config.AppConfig
 import io.legado.app.help.readaloud.ReadAloudConfigChangeNotifier
 import io.legado.app.help.readaloud.ReadAloudSpeakerLoudnessManager
@@ -172,7 +173,9 @@ class ReadAloudConfigDialog : BasePrefDialogFragment() {
             setPadding(4.dpToPx(), 4.dpToPx(), 4.dpToPx(), 4.dpToPx())
             setBackgroundResource(R.drawable.bg_bookshelf_tag_track)
         }
-        ReadAloudConfigGroup.values().forEach { group ->
+        ReadAloudConfigGroup.values()
+            .filter { AiFeatureGate.enabled || it != ReadAloudConfigGroup.AiRole }
+            .forEach { group ->
             val tab = TextView(requireContext()).apply {
                 text = group.title
                 gravity = Gravity.CENTER

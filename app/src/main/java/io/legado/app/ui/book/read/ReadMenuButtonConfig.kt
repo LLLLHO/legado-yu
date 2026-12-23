@@ -2,6 +2,7 @@ package io.legado.app.ui.book.read
 
 import android.content.Context
 import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.utils.GSON
 import io.legado.app.utils.getPrefString
 import io.legado.app.utils.putPrefString
@@ -139,7 +140,9 @@ object ReadMenuButtonConfig {
     private fun sanitizeRow(row: List<ButtonRef>): List<ButtonRef> {
         return row.filter { ref ->
             when (ref.type) {
-                TYPE_BUILTIN -> ref.id in Builtin.ids
+                TYPE_BUILTIN -> ref.id in Builtin.ids &&
+                    (AiFeatureGate.enabled ||
+                        (ref.id != Builtin.READ_ASSISTANT && ref.id != Builtin.AI_SUMMARY))
                 TYPE_CUSTOM -> ref.id.toLongOrNull() != null
                 else -> false
             }
