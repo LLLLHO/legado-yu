@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--App-->
-    <string name="app_name">阅读Archive</string>
-    <string name="app_launcher_name">阅读</string>
+    <string name="app_name">阅读YU</string>
+    <string name="app_launcher_name">阅读YU</string>
     <string name="app_name_a">阅读Archive·A</string>
     <string name="app_name_s" translatable="false">阅读ArchivePlus</string>
     <string name="receiving_shared_label">阅读Archive·搜索</string>
@@ -86,6 +86,7 @@
     <string name="version">Version</string>
     <string name="local">Local</string>
     <string name="search">Search</string>
+    <string name="search_no_result">No matching items</string>
     <string name="origin_format">Origin: %s</string>
     <string name="read_dur_progress">Origin: %s</string>
     <string name="book_name">Title</string>

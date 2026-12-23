@@ -13,6 +13,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.platform.ViewCompositionStrategy
@@ -36,6 +37,8 @@ import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.image.ImageCropContract
 import io.legado.app.ui.widget.ModernActionPopup
 import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.AppManagementSearchBar
+import io.legado.app.ui.widget.compose.AppManagementSearchEmptyHint
 import io.legado.app.ui.widget.compose.AppPackageManageItemCard
 import io.legado.app.ui.widget.compose.AppPackageManageScreen
 import io.legado.app.ui.widget.compose.showComposeActionListDialog
@@ -866,15 +869,32 @@ private fun TopBarManageScreen(
     val applyText = stringResource(R.string.theme_apply)
     val appliedText = stringResource(R.string.theme_applied_state)
     val editText = stringResource(R.string.edit)
+    var dayQuery by rememberSaveable { mutableStateOf("") }
+    var nightQuery by rememberSaveable { mutableStateOf("") }
+    val query = if (isNightMode) nightQuery else dayQuery
+    val onQueryChange: (String) -> Unit = { value ->
+        if (isNightMode) nightQuery = value else dayQuery = value
+    }
+    val filteredEntries = entries.filter {
+        it.config.name.contains(query.trim(), ignoreCase = true)
+    }
     AppPackageManageScreen(
         isNightMode = isNightMode,
         summaryText = summaryText,
         addText = stringResource(R.string.theme_add),
         onSwitchDayNight = onSwitchDayNight,
         onAdd = onAdd,
+        searchContent = { palette ->
+            AppManagementSearchBar(query, onQueryChange, palette)
+        }
     ) { palette ->
+        if (filteredEntries.isEmpty() && query.isNotBlank()) {
+            item(key = "top_bar_search_empty") {
+                AppManagementSearchEmptyHint(palette)
+            }
+        }
         items(
-            entries,
+            filteredEntries,
             key = { "${it.dirName}_${it.config.isNightMode}" }
         ) { entry ->
             val isActive = entry.dirName == activeDirName
