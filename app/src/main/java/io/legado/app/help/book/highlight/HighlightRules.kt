@@ -29,16 +29,23 @@ object HighlightRules {
         host: String,
         config: EpubCoreLayoutConfig,
         templateId: String = config.readerTemplate?.id.orEmpty()
-    ): String = HighlightDocument.apply(
-        html, store.active(bookUrl, styled, templateId), palette(config)
-    ) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
+    ): String {
+        val colors = palette(config)
+        return HighlightDocument.apply(
+            html, store.active(bookUrl, styled, templateId, colors.night), colors
+        ) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
+    }
 
-    fun decorateTemplate(html: String, bookUrl: String, host: String, templateId: String = ""): String =
-        HighlightDocument.apply(html, store.active(bookUrl, false, templateId), HighlightStyle.Palette(
+    fun decorateTemplate(html: String, bookUrl: String, host: String, templateId: String = ""): String {
+        val colors = HighlightStyle.Palette(
             text = "var(--reader-text-color,#222)", accent = "var(--reader-accent,#555)",
             background = "var(--reader-page-background,#fff)",
             night = AppConfig.isNightTheme
-        )) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
+        )
+        return HighlightDocument.apply(
+            html, store.active(bookUrl, false, templateId, colors.night), colors
+        ) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
+    }
 
     fun resource(path: String, headOnly: Boolean = false): EpubDirectResource? {
         if (!path.startsWith("highlight-asset/")) return null

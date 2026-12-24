@@ -183,7 +183,7 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
         importFile.launch {
             mode = HandleFileContract.FILE
             title = getString(R.string.highlight_rule_manage)
-            allowExtensions = arrayOf("red")
+            allowExtensions = arrayOf("red", "json")
         }
     }
 
@@ -219,12 +219,21 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
 
     private fun actions(rule: HighlightRule) {
         if (!canInteract) return
-        val labels = listOf(getString(R.string.edit), getString(R.string.highlight_rule_scope),
-            getString(R.string.export_str), getString(R.string.highlight_rule_notice), getString(R.string.delete))
+        val labels = listOf(getString(R.string.edit), getString(R.string.highlight_rule_day_night),
+            getString(R.string.highlight_rule_scope), getString(R.string.export_str),
+            getString(R.string.highlight_rule_notice), getString(R.string.delete))
         showComposeChoiceListDialog(rule.displayName(), labels) { index ->
             when (index) {
                 0 -> edit(rule)
-                1 -> showComposeChoiceListDialog(getString(R.string.highlight_rule_scope),
+                1 -> showComposeChoiceListDialog(getString(R.string.highlight_rule_day_night),
+                    listOf("日间 + 夜间", "仅日间", "仅夜间", "日夜均不启用")) { mode ->
+                    work { withContext(Dispatchers.IO) {
+                        HighlightRules.store.update(rule.id) { current ->
+                            current.copy(dayEnabled = mode == 0 || mode == 1, nightEnabled = mode == 0 || mode == 2)
+                        }
+                    } }
+                }
+                2 -> showComposeChoiceListDialog(getString(R.string.highlight_rule_scope),
                     listOf(getString(R.string.highlight_rule_global), getString(R.string.highlight_rule_this_book))) {
                     if (it == 1 && bookUrl == null) toastOnUi(R.string.highlight_rule_bind_hint)
                     else work { withContext(Dispatchers.IO) {
@@ -234,12 +243,12 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                         }
                     } }
                 }
-                2 -> exportRules(listOf(rule))
-                3 -> showComposeConfirmDialog(rule.displayName(),
+                3 -> exportRules(listOf(rule))
+                4 -> showComposeConfirmDialog(rule.displayName(),
                     listOfNotNull(rule.importWarning.takeIf { it.isNotBlank() }, HighlightMatcher.validationError(rule),
                         getString(R.string.highlight_rule_render_hint)).joinToString("\n\n"),
                     positiveText = getString(R.string.ok), showNegative = false, onPositive = {})
-                4 -> showComposeConfirmDialog(getString(R.string.delete), getString(R.string.sure_del) + "\n" + rule.displayName(),
+                5 -> showComposeConfirmDialog(getString(R.string.delete), getString(R.string.sure_del) + "\n" + rule.displayName(),
                     onPositive = { work { withContext(Dispatchers.IO) { HighlightRules.store.delete(rule.id) } } })
             }
         }
@@ -422,7 +431,7 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                     getString(R.string.highlight_rule_template) + "：" +
                         ids.joinToString("、") { EpubReaderTemplateStore.resolve(it)?.name ?: it }
                 } ?: ""
-                tvInfo.text = listOf(rule.groupName, scope, templateLabel,
+                tvInfo.text = listOf(rule.groupName, rule.dayNightLabel(), scope, templateLabel,
                     if (rule.titleOnly) getString(R.string.highlight_rule_title) else "",
                     if (rule.importWarning.isNotBlank()) getString(R.string.highlight_rule_has_notice) else "")
                     .filter { it.isNotBlank() }.joinToString(" · ")
