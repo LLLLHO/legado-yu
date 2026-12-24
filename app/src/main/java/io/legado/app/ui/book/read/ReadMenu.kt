@@ -397,7 +397,7 @@ class ReadMenu @JvmOverloads constructor(
                             onBackClick = { callBack.returnToBookshelf() },
                             onBookClick = { callBack.openBookInfoActivity() },
                             onChangeSourceClick = { callBack.changeSource() },
-                            onChangeSourceLongClick = { callBack.changeSourceSingle() },
+                            onChangeSourceLongClick = { callBack.showChangeSourceOptions() },
                             onRefreshClick = { callBack.refreshContent() },
                             onRefreshLongClick = { callBack.showRefreshOptions() },
                             onCacheClick = { callBack.showCacheDialog() },
@@ -839,6 +839,7 @@ class ReadMenu @JvmOverloads constructor(
         fun refreshContent()
         fun changeSource()
         fun changeSourceSingle()
+        fun showChangeSourceOptions() = Unit
         fun showRefreshOptions()
         fun showCacheDialog()
         fun addBookmark()

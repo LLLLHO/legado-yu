@@ -1397,6 +1397,7 @@
     <string name="menu_refresh_after">Refresh the chapter after</string>
     <string name="menu_refresh_all">Refresh all chapters</string>
     <string name="edit_content">Edit Content</string>
+    <string name="change_source">Change source</string>
     <string name="chapter_change_source">Single chapter source switching</string>
     <string name="book_change_source">Change the source of the whole book</string>
     <string name="sort_by_time">Sort by time</string>
@@ -2581,4 +2582,15 @@ Selected text or question:
     <string name="auto_task_import_duplicate_id">Task IDs must be unique</string>
     <string name="auto_task_import_done">Tasks imported</string>
     <string name="auto_task_import_select_none">Select at least one task</string>
+    <string name="highlight_rule_day_color_hint">Day color (#RRGGBB or name, blank follows theme)</string>
+    <string name="highlight_rule_night_color_hint">Night color (blank follows day)</string>
+    <string name="highlight_rule_day_preset">Day preset</string>
+    <string name="highlight_rule_night_preset">Night preset</string>
+    <string name="highlight_rule_stretch">Image stretch mode</string>
+    <string name="highlight_rule_nine_slice_hint">Nine-slice caps (x1,y1,x2,y2; blank uses rule default)</string>
+    <string name="highlight_rule_template">Bind to template</string>
+    <string name="highlight_rule_advanced">Advanced (CSS / font / image / scope)</string>
+    <string name="highlight_rule_night_css">Night-only CSS (blank follows day)</string>
+    <string name="highlight_rule_night_image">Night-only background image</string>
+    <string name="highlight_rule_preview_night">Toggle day/night preview</string>
 </resources>

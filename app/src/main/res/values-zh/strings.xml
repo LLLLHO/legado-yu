@@ -1162,6 +1162,7 @@
     <string name="menu_refresh_after">刷新之后章节</string>
     <string name="menu_refresh_all">刷新全部章节</string>
     <string name="edit_content">编辑内容</string>
+    <string name="change_source">换源</string>
     <string name="chapter_change_source">单章换源</string>
     <string name="book_change_source">整书换源</string>
     <string name="sort_by_time">时间排序</string>
@@ -2395,4 +2396,15 @@ bookUrl：%7$s
     <string name="auto_task_debug_missing">未找到任务</string>
     <string name="auto_task_debug_duration">耗时：%1$d 毫秒</string>
     <string name="auto_task_debug_result">结果：%1$s</string>
+    <string name="highlight_rule_day_color_hint">日间颜色（#RRGGBB 或颜色名，留空跟随主题）</string>
+    <string name="highlight_rule_night_color_hint">夜间颜色（留空跟随日间）</string>
+    <string name="highlight_rule_day_preset">日间预设色</string>
+    <string name="highlight_rule_night_preset">夜间预设色</string>
+    <string name="highlight_rule_stretch">图片拉伸方式</string>
+    <string name="highlight_rule_nine_slice_hint">九宫格切角（x1,y1,x2,y2，留空用规则自带）</string>
+    <string name="highlight_rule_template">随模板</string>
+    <string name="highlight_rule_advanced">高级选项（CSS / 字体 / 图片 / 适用范围）</string>
+    <string name="highlight_rule_night_css">夜间专用 CSS（留空沿用日间）</string>
+    <string name="highlight_rule_night_image">夜间专用背景图</string>
+    <string name="highlight_rule_preview_night">切换日夜预览</string>
 </resources>

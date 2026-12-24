@@ -123,27 +123,31 @@ object HighlightPackageParser {
                 val keyword = obj.string("keyword")
                 val css = obj.string("styleCssText")
                 require(keyword.length <= 16384 && css.length <= 32768) { "表达式或样式过长" }
-                var warning = ""
-                val encodedImage = obj.string("backgroundImageData")
-                val image = if (encodedImage.isNotBlank()) runCatching {
-                    require(encodedImage.length <= MAX_IMAGE_BYTES * 2) { "背景图片过大" }
-                    val compressed = Base64.getMimeDecoder().decode(encodedImage)
-                    val decoded = if (compressed.size > 2 && compressed[0] == 31.toByte() &&
-                        compressed[1] == 139.toByte()) {
-                        GZIPInputStream(ByteArrayInputStream(compressed)).use { readLimited(it, MAX_IMAGE_BYTES) }
-                    } else compressed
-                    require(decoded.size <= MAX_IMAGE_BYTES && imageMime(decoded) != null) { "不支持的背景图片" }
-                    decoded
-                }.getOrElse {
-                    warning = "背景图片未导入：" + (it.message ?: "格式错误")
-                    null
-                } else null
+                fun decodeEmbedded(encoded: String): Pair<ByteArray?, String> {
+                    if (encoded.isBlank()) return null to ""
+                    return runCatching {
+                        require(encoded.length <= MAX_IMAGE_BYTES * 2) { "背景图片过大" }
+                        val compressed = Base64.getMimeDecoder().decode(encoded)
+                        val decoded = if (compressed.size > 2 && compressed[0] == 31.toByte() &&
+                            compressed[1] == 139.toByte()) {
+                            GZIPInputStream(ByteArrayInputStream(compressed)).use { readLimited(it, MAX_IMAGE_BYTES) }
+                        } else compressed
+                        require(decoded.size <= MAX_IMAGE_BYTES && imageMime(decoded) != null) { "不支持的背景图片" }
+                        decoded to ""
+                    }.getOrElse { null to ("背景图片未导入：" + (it.message ?: "格式错误")) }
+                }
+                val (image, warning) = decodeEmbedded(obj.string("backgroundImageData"))
+                val (nightImage, nightWarning) = decodeEmbedded(obj.string("nightBackgroundImageData"))
                 val asset = image?.let(::sha256)
-                if (image != null && asset != null && !assets.containsKey(asset)) {
-                    require(assets.values.sumOf { it.size.toLong() } + image.size <= 32L * 1024 * 1024) {
-                        "背景图片总量过大"
+                val nightAsset = nightImage?.let(::sha256)
+                listOfNotNull(image, nightImage).forEach { data ->
+                    val id = sha256(data)
+                    if (!assets.containsKey(id)) {
+                        require(assets.values.sumOf { it.size.toLong() } + data.size <= 32L * 1024 * 1024) {
+                            "背景图片总量过大"
+                        }
+                        assets[id] = data
                     }
-                    assets[asset] = image
                 }
                 val dimensions = image?.let(::imageDimensions) ?: (0 to 0)
                 val rule = HighlightRule(
@@ -165,10 +169,20 @@ object HighlightPackageParser {
                     styleCssText = css,
                     asset = asset,
                     imageWidth = dimensions.first,
-                    imageHeight = dimensions.second
+                    imageHeight = dimensions.second,
+                    dayColor = obj.string("dayColor").ifBlank { null },
+                    nightColor = obj.string("nightColor").ifBlank { null },
+                    nightStyleCssText = obj.string("nightStyleCssText").ifBlank { null },
+                    nightAsset = nightAsset,
+                    templateIds = (obj.get("templateIds")?.takeIf { it.isJsonArray }?.asJsonArray)
+                        ?.mapNotNull { runCatching { it.asString }.getOrNull() }
+                        ?.filter { it.isNotBlank() }?.takeIf { it.isNotEmpty() },
+                    stretchMode = obj.string("stretchMode").ifBlank { null },
+                    nineSliceSpec = obj.string("nineSliceSpec").ifBlank { null }
                 )
                 val issues = listOfNotNull(
                     warning.takeIf { it.isNotBlank() },
+                    nightWarning.takeIf { it.isNotBlank() },
                     HighlightMatcher.validationError(rule)?.let { "表达式不可用：" + it },
                     if (css.contains("reeden-font:", true)) "未附带 Reeden 字体，使用当前阅读字体" else null,
                     if (!rule.global && bookUrl == null) "仅限单书，需在管理页绑定书籍" else null
@@ -209,7 +223,8 @@ object HighlightPackageParser {
                 listOf("id", "bookUrl", "sourceBookId", "asset", "imageWidth", "imageHeight", "importWarning")
                     .forEach(obj::remove)
                 rule.sourceBookId?.let { obj.addProperty("bookId", it) }
-                rule.asset?.let { id ->
+                fun embed(id: String?, field: String) {
+                    if (id == null) return
                     val bytes = requireNotNull(asset(id)) {
                         "${rule.displayName()}：背景图片缺失，请重新导入原规则后再导出"
                     }
@@ -221,8 +236,10 @@ object HighlightPackageParser {
                     require(assetBytes <= 32L * 1024 * 1024) { "背景图片总量过大，请搜索后分批导出" }
                     val compressed = ByteArrayOutputStream()
                     GZIPOutputStream(compressed).use { it.write(bytes) }
-                    obj.addProperty("backgroundImageData", Base64.getEncoder().encodeToString(compressed.toByteArray()))
+                    obj.addProperty(field, Base64.getEncoder().encodeToString(compressed.toByteArray()))
                 }
+                embed(rule.asset, "backgroundImageData")
+                embed(rule.nightAsset, "nightBackgroundImageData")
                 gson.toJson(obj, writer)
             }
             writer.endArray()
