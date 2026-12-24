@@ -40,6 +40,8 @@ import io.legado.app.constant.EventBus
 import io.legado.app.constant.PageAnim
 import io.legado.app.help.CacheManager
 import io.legado.app.help.book.isEpub
+import io.legado.app.help.book.highlight.HighlightRule
+import io.legado.app.help.book.highlight.HighlightRules
 import io.legado.app.help.config.ReadBookConfig
 import io.legado.app.help.reader.ReaderAssets
 import io.legado.app.help.reader.ReaderTemplateAssetStyle
@@ -48,6 +50,7 @@ import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
 import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplatePackages
 import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplateStore
 import io.legado.app.model.localBook.epubcore.template.ReaderTemplateOperationQueue
+import io.legado.app.model.localBook.epubcore.template.TemplateHighlightBundle
 import io.legado.app.ui.code.CodeEditActivity
 import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.book.read.ReadBookActivity
@@ -61,6 +64,7 @@ import io.legado.app.ui.widget.compose.AppPackageManageItemCard
 import io.legado.app.ui.widget.compose.AppRuleTextField
 import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
 import io.legado.app.ui.widget.compose.rememberAppManagementPalette
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
 import io.legado.app.ui.widget.compose.showComposeConfirmDialog
 import io.legado.app.ui.widget.compose.toMiuixPalette
 import io.legado.app.utils.inputStream
@@ -109,12 +113,15 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
             // Complete the commit and notify the reader together, even if this sheet is dismissed.
             withContext(NonCancellable) {
                 val previousId = ReadBookConfig.config.readerTemplateId
-                withContext(Dispatchers.IO) {
+                val result = withContext(Dispatchers.IO) {
                     uri.inputStream(context).getOrThrow().use(EpubReaderTemplatePackages::importPackage)
                 }
                 notifySelectionChange(previousId)
                 model.refresh()
-                model.message = importedMessage
+                model.message = if (result.importedHighlightRules > 0)
+                    importedMessage + "\n" + getString(R.string.highlight_rule_imported_with_highlights,
+                        result.importedHighlightRules)
+                else importedMessage
             }
         }
     }
@@ -413,6 +420,36 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
 
     private fun exportPackage(template: EpubReaderTemplate?) {
         if (model.busy) return
+        if (template == null) {
+            exportPackageNow(null, null)
+            return
+        }
+        val rules = runCatching {
+            HighlightRules.store.all().filter { it.templateIds.isNullOrEmpty() || template.id in it.templateIds }
+        }.getOrDefault(emptyList())
+        showComposeChoiceListDialog(
+            title = getString(R.string.reader_template_export),
+            labels = listOf(
+                getString(R.string.highlight_rule_export_with_highlights, rules.size),
+                getString(R.string.highlight_rule_export_without_highlights)
+            )
+        ) { index ->
+            val bundle = if (index == 0 && rules.isNotEmpty()) buildHighlightBundle(template.id, rules) else null
+            exportPackageNow(template, bundle)
+        }
+    }
+
+    private fun buildHighlightBundle(templateId: String, rules: List<HighlightRule>): TemplateHighlightBundle {
+        val assets = linkedMapOf<String, ByteArray>()
+        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
+            val bytes = HighlightRules.store.assetFile(id)?.readBytes()
+                ?: runCatching { ReaderAssets.store.verifiedBytes(id) }.getOrNull()
+            if (bytes != null) assets[id] = bytes
+        }
+        return TemplateHighlightBundle(templateId, rules, assets)
+    }
+
+    private fun exportPackageNow(template: EpubReaderTemplate?, highlights: TemplateHighlightBundle?) {
         val cacheDir = requireContext().cacheDir
         val name = if (template == null) getString(R.string.reader_template_backup_file_name) else {
             template.name.trim().ifBlank { "reader-template" }
@@ -426,7 +463,7 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
                         prepared = it
                         it.outputStream().use { output ->
                             if (template == null) EpubReaderTemplatePackages.exportBackup(output)
-                            else EpubReaderTemplatePackages.exportTemplate(template.id, output)
+                            else EpubReaderTemplatePackages.exportTemplate(template.id, output, highlights)
                         }
                     }
                 }

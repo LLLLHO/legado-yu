@@ -91,28 +91,45 @@ object HighlightPackageParser {
             val root = json(bytes)
             when {
                 root.isJsonObject -> root.asJsonObject.string("type").ifBlank {
-                    if (isRule(root)) "highlightRule" else ""
+                    if (normalizeRule(root) != null) "highlightRule" else ""
                 }
                 root.isJsonArray && root.asJsonArray.size() > 0 &&
-                    root.asJsonArray.all(::isRule) -> "highlightRule"
+                    root.asJsonArray.all { normalizeRule(it) != null } -> "highlightRule"
                 else -> null
             }
         }
     }.getOrNull()
 
+    /** Accept Orange/Reeden rule aliases (pattern, ink, nightInk, mode, off) alongside native .red fields. */
+    private fun normalizeRule(value: JsonElement): JsonObject? {
+        if (!value.isJsonObject) return null
+        val obj = value.asJsonObject.deepCopy()
+        if (!obj.has("keyword") && obj.has("pattern")) {
+            obj.add("keyword", obj.get("pattern"))
+            if (!obj.has("isRegex")) obj.addProperty("isRegex", true)
+        }
+        if (!obj.has("dayColor") && obj.has("ink")) obj.add("dayColor", obj.get("ink"))
+        if (!obj.has("nightColor") && obj.has("nightInk")) obj.add("nightColor", obj.get("nightInk"))
+        if (!obj.has("titleOnly") && (obj.string("scope") == "1" || obj.string("titleOnly") == "title")) {
+            obj.addProperty("titleOnly", true)
+        }
+        if (!obj.has("styleType") && !obj.has("styleCssText")) obj.addProperty("styleType", "textColor")
+        return obj.takeIf(::isRule)
+    }
+
     fun parse(bytes: ByteArray, bookUrl: String? = null): HighlightPackage {
         val root = json(bytes)
         val resources = ReaderAssetJsonCodec.read(if (root.isJsonObject) root.asJsonObject.get("readerAssets") else null)
         val entries = when {
-            root.isJsonArray -> root.asJsonArray.toList()
+            root.isJsonArray -> root.asJsonArray.mapNotNull(::normalizeRule)
             root.isJsonObject && root.asJsonObject.string("type") == "highlightRule" -> {
                 val data = root.asJsonObject.get("data")
                 require(data != null && data.isJsonArray) { "高亮规则缺少 data 列表" }
-                data.asJsonArray.toList()
+                data.asJsonArray.mapNotNull(::normalizeRule)
             }
-            isRule(root) -> listOf(root)
-            else -> error("不是高亮规则包（替换规则、主题和书籍请从对应入口导入）")
+            else -> listOfNotNull(normalizeRule(root))
         }
+        require(entries.isNotEmpty()) { "不是高亮规则包（替换规则、主题和书籍请从对应入口导入）" }
         require(entries.size in 1..MAX_RULES) { "高亮规则为空或数量超过上限" }
         val assets = linkedMapOf<String, ByteArray>()
         val warnings = arrayListOf<String>()
@@ -156,6 +173,9 @@ object HighlightPackageParser {
                     isRegex = obj.bool("isRegex"),
                     isMultiline = obj.bool("isMultiline"),
                     enabled = obj.bool("enabled", true),
+                    // Orange encodes day/night selection as mode ('light'/'dark') and off.
+                    dayEnabled = obj.bool("dayEnabled", true) && obj.string("mode") != "dark" && !obj.bool("off"),
+                    nightEnabled = obj.bool("nightEnabled", true) && obj.string("mode") != "light" && !obj.bool("off"),
                     sortOrder = obj.integer("sortOrder", index),
                     global = obj.bool("global", true),
                     bookUrl = if (obj.bool("global", true)) null else bookUrl,

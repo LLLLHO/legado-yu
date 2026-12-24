@@ -2,6 +2,7 @@ package io.legado.app.help.book.highlight
 
 import androidx.annotation.Keep
 import com.google.gson.Gson
+import io.legado.app.help.config.AppConfig
 import io.legado.app.help.reader.ReaderAssetReferences
 import io.legado.app.help.reader.ReaderAssetStore
 import java.io.File
@@ -10,7 +11,7 @@ import java.io.FileOutputStream
 /** Small atomic JSON index plus deduplicated assets; independent of Room's CursorWindow limit. */
 class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAssetStore? = null) {
     @Keep
-    private data class Index(val version: Int = 1, val rules: List<HighlightRule> = emptyList())
+    private data class Index(val version: Int = 2, val rules: List<HighlightRule> = emptyList())
     data class ImportResult(val added: Int, val duplicates: Int, val warnings: List<String>)
     private val gson = Gson()
     private var cached: List<HighlightRule>? = null
@@ -25,8 +26,18 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         val rules = if (file == null) emptyList() else file.inputStream().use { input ->
             val json = HighlightPackageParser.readLimited(input, 8 * 1024 * 1024).toString(Charsets.UTF_8)
             val data = requireNotNull(gson.fromJson(json, Index::class.java)) { "高亮规则索引为空" }
-            require(data.version == 1) { "高亮规则索引格式不支持" }
-            validate(data.rules).sortedBy { it.sortOrder }
+            require(data.version in 1..2) { "高亮规则索引格式不支持" }
+            // Gson bypasses Kotlin defaults, so pre-2.0 rules need explicit migration.
+            val tree = gson.toJsonTree(data.rules).asJsonArray
+            val migrated = data.rules.mapIndexed { position, rule ->
+                val obj = tree.takeIf { it.size() > position }?.get(position)?.asJsonObject
+                var result = rule
+                if (obj?.has("dayEnabled") != true) result = result.copy(dayEnabled = true)
+                if (obj?.has("nightEnabled") != true) result = result.copy(nightEnabled = true)
+                result
+            }
+            if (migrated != data.rules) save(validate(migrated).sortedBy { it.sortOrder })
+            validate(migrated).sortedBy { it.sortOrder }
         }
         cached = rules
         return rules
@@ -39,8 +50,9 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
     }
 
     @Synchronized
-    fun active(bookUrl: String, styled: Boolean, templateId: String = ""): List<HighlightRule> =
-        all().filter { it.appliesTo(bookUrl, styled, templateId) }
+    fun active(bookUrl: String, styled: Boolean, templateId: String = "",
+               night: Boolean = AppConfig.isNightTheme): List<HighlightRule> =
+        all().filter { it.appliesTo(bookUrl, styled, templateId, night) }
 
     @Synchronized
     fun importPackage(pack: HighlightPackage): ImportResult {
@@ -62,12 +74,42 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         encodedIndex(current)
         if (pack.resources.isNotEmpty()) requireNotNull(sharedAssets) { "无法保存此规则附带的阅读素材" }.importAll(pack.resources)
         var assetsChanged = false
-        pack.rules.mapNotNull { it.asset }.distinct().forEach { id ->
+        (pack.rules.mapNotNull { it.asset } + pack.rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
             pack.assets[id]?.let { if (saveAsset(id, it)) assetsChanged = true }
         }
         if (added > 0) save(current)
         else if (assetsChanged) generation++
         return ImportResult(added, duplicates, pack.warnings)
+    }
+
+    /** Import rules bundled with a template, merging template bindings instead of duplicating rules. */
+    @Synchronized
+    fun importTemplateRules(rules: List<HighlightRule>, assets: Map<String, ByteArray>): Int {
+        validate(rules)
+        val current = all().toMutableList()
+        fun baseIdentity(rule: HighlightRule): String = gson.toJson(rule.copy(
+            id = "", enabled = true, sortOrder = 0, importWarning = "", sourceBookId = null, templateIds = null
+        ))
+        var added = 0
+        for (rule in rules) {
+            val identity = baseIdentity(rule)
+            val index = current.indexOfFirst { baseIdentity(it) == identity }
+            if (index >= 0) {
+                val existing = current[index]
+                val merged = (existing.templateIds.orEmpty() + rule.templateIds.orEmpty()).distinct().ifEmpty { null }
+                current[index] = existing.copy(templateIds = merged, enabled = existing.enabled || rule.enabled)
+            } else {
+                require(current.size < HighlightPackageParser.MAX_RULES) { "高亮规则数量超过上限" }
+                current.add(rule.copy(sortOrder = current.size))
+                added++
+            }
+        }
+        encodedIndex(current)
+        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
+            assets[id]?.let { saveAsset(id, it) }
+        }
+        save(current)
+        return added
     }
 
     @Synchronized
@@ -131,7 +173,7 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         val rules = all()
         target.mkdirs()
         File(target, "rules.json").writeText(gson.toJson(Index(rules = rules)), Charsets.UTF_8)
-        rules.mapNotNull { it.asset }.distinct().forEach { id ->
+        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
             assetFile(id)?.let { source ->
                 val output = File(File(target, "assets"), id)
                 output.parentFile?.mkdirs()
@@ -145,7 +187,7 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         if (!File(source, "rules.json").isFile) return
         val restored = HighlightRuleStore(source)
         val rules = restored.all()
-        rules.mapNotNull { it.asset }.distinct().forEach { id ->
+        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
             restored.assetFile(id)?.let { saveAsset(id, it.readBytes()) }
         }
         save(rules)

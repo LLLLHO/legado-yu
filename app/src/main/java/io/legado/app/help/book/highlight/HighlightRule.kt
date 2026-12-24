@@ -12,6 +12,9 @@ data class HighlightRule(
     val isRegex: Boolean = false,
     val isMultiline: Boolean = false,
     val enabled: Boolean = true,
+    /** Orange-style day/night switches. Both default on for rules created before this feature. */
+    val dayEnabled: Boolean = true,
+    val nightEnabled: Boolean = true,
     val sortOrder: Int = 0,
     val global: Boolean = true,
     val bookUrl: String? = null,
@@ -41,9 +44,17 @@ data class HighlightRule(
     val nineSliceSpec: String? = null
 ) {
     fun displayName(): String = name.ifBlank { keyword.take(60).ifBlank { "标题高亮" } }
-    fun appliesTo(url: String, styled: Boolean, templateId: String = ""): Boolean =
-        enabled && (global || bookUrl == url) && (!styled || applyToStyledBooks) &&
+    fun appliesTo(url: String, styled: Boolean, templateId: String = "", night: Boolean = false): Boolean =
+        enabled && (nightEnabled || !night) && (dayEnabled || night) &&
+        (global || bookUrl == url) && (!styled || applyToStyledBooks) &&
         (templateIds.isNullOrEmpty() || templateId.isEmpty() || templateId in templateIds)
+    fun dayNightLabel(): String = when {
+        !enabled -> "已停用"
+        dayEnabled && nightEnabled -> "日间 + 夜间"
+        dayEnabled -> "仅日间"
+        nightEnabled -> "仅夜间"
+        else -> "日夜均未启用"
+    }
 }
 
 data class HighlightPackage(

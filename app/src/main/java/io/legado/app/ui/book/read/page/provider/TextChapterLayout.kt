@@ -136,7 +136,8 @@ class TextChapterLayout(
     private val stringBuilder = StringBuilder()
 
     private val nativeHighlights by lazy {
-        NativeHighlights(HighlightRules.store.active(book.bookUrl, book.isEpub), HighlightRules.palette())
+        val colors = HighlightRules.palette()
+        NativeHighlights(HighlightRules.store.active(book.bookUrl, book.isEpub, night = colors.night), colors)
     }
     private val directText = !book.isEpub && book.usesDirectReader
     private val paragraphIndent = if (directText) "" else ReadBookConfig.paragraphIndent

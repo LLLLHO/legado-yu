@@ -32,6 +32,7 @@ import io.legado.app.lib.theme.themeMutedColorOrDefault
 import io.legado.app.lib.theme.uiTypeface
 import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplateStore
 import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.ui.widget.compose.showComposeMultiChoiceDialog
 import io.legado.app.utils.toastOnUi
 import io.legado.app.utils.viewbindingdelegate.viewBinding
 import kotlinx.coroutines.Dispatchers
@@ -154,6 +155,9 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
                 preview(showError = false)
             } }
         }
+        listOf(binding.cbDayEnabled, binding.cbNightEnabled).forEach { box ->
+            box.setOnCheckedChangeListener { _, _ -> if (loaded) preview(showError = false) }
+        }
         binding.preview.settings.apply {
             javaScriptEnabled = false
             allowFileAccess = false
@@ -202,6 +206,8 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
                     cbMultiline.isChecked = rule.isMultiline
                     cbTitle.isChecked = rule.titleOnly
                     cbStyled.isChecked = rule.applyToStyledBooks
+                    cbDayEnabled.isChecked = rule.dayEnabled
+                    cbNightEnabled.isChecked = rule.nightEnabled
                     etSample.setText(savedInstanceState?.getString("sample") ?: getString(R.string.highlight_rule_sample_text))
                 }
                 loaded = true
@@ -221,9 +227,9 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
         if (isDestroyed) return
         binding.run {
             listOf(etName, etGroup, etKeyword, etCss, etNightCss, etDayColor, etNightColor, etNineSlice,
-                etSample, cbEnabled, cbGlobal, cbRegex, cbMultiline, cbTitle, cbStyled, btnType,
-                btnColor, btnNightColorPreset, btnStretch, btnTemplate, btnAdvanced, btnFont,
-                btnImage, btnNightImage, btnPreview, btnPreviewNight)
+                etSample, cbEnabled, cbDayEnabled, cbNightEnabled, cbGlobal, cbRegex, cbMultiline,
+                cbTitle, cbStyled, btnType, btnColor, btnNightColorPreset, btnStretch, btnTemplate,
+                btnAdvanced, btnFont, btnImage, btnNightImage, btnPreview, btnPreviewNight)
                 .forEach { it.isEnabled = loaded && !saving && !selectingAsset }
         }
     }
@@ -235,18 +241,22 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
     }
 
     private fun showTemplatePicker() {
-        val currentId = currentTemplateId()
         val templates = runCatching { EpubReaderTemplateStore.list() }.getOrDefault(emptyList())
-        val labels = listOf("全部模板（全局）", "仅当前模板") + templates.map { it.name }
-        val ids = listOf("", currentId) + templates.map { it.id }
-        showComposeChoiceListDialog(getString(R.string.highlight_rule_template), labels) { index ->
-            templateIds = when (index) {
-                0 -> emptyList()
-                1 -> listOf(currentId)
-                else -> listOf(ids[index])
+        val labels = listOf(getString(R.string.highlight_rule_template_all)) + templates.map { it.name }
+        val ids = listOf("") + templates.map { it.id }
+        val checked = if (templateIds.isEmpty()) setOf(0)
+        else templateIds.mapNotNull { id -> ids.indexOf(id).takeIf { it > 0 } }.toSet()
+        showComposeMultiChoiceDialog(
+            title = getString(R.string.highlight_rule_template),
+            labels = labels,
+            checkedIndices = checked,
+            onPositive = { selected ->
+                templateIds = if (selected.firstOrNull() == true || selected.drop(1).none { it }) emptyList()
+                else selected.indices.filter { it > 0 && selected[it] }.mapNotNull { ids.getOrNull(it) }
+                updateButtons()
+                preview(showError = false)
             }
-            updateButtons()
-        }
+        )
     }
 
     private fun updateButtons() {
@@ -344,7 +354,9 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
             stretchMode = selectedStretchMode.ifBlank { null },
             nineSliceSpec = etNineSlice.text.toString().trim().ifBlank { null },
             styleMode = if (css.isBlank() && nightCss.isBlank()) "simple" else "advanced",
-            enabled = cbEnabled.isChecked, global = cbGlobal.isChecked,
+            enabled = cbEnabled.isChecked,
+            dayEnabled = cbDayEnabled.isChecked, nightEnabled = cbNightEnabled.isChecked,
+            global = cbGlobal.isChecked,
             bookUrl = if (cbGlobal.isChecked) null else rule.bookUrl ?: intent.getStringExtra("bookUrl"),
             isRegex = cbRegex.isChecked, isMultiline = cbMultiline.isChecked,
             titleOnly = cbTitle.isChecked, applyToStyledBooks = cbStyled.isChecked)
@@ -402,14 +414,21 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
         if (!loaded || saving || selectingAsset) return
         previewJob?.cancel()
         val value = draft().copy(enabled = true)
-        HighlightMatcher.validationError(value)?.let {
-            if (showError) toastOnUi(it)
+        val error = HighlightMatcher.validationError(value)
+        if (error != null) {
+            binding.tvMatchHint.text = error
+            if (showError) toastOnUi(error)
             return
         }
+        val activeInMode = if (previewNight) value.nightEnabled else value.dayEnabled
+        val modeLabel = getString(if (previewNight) R.string.highlight_rule_night_enabled else R.string.highlight_rule_day_enabled)
         val palette = HighlightRules.palette().copy(night = previewNight)
         val alignment = if (ReadBookConfig.textFullJustify) "justify" else "start"
         val title = getString(R.string.highlight_rule_sample_title)
         val sample = binding.etSample.text.toString()
+        val hits = runCatching { HighlightMatcher(listOf(value)).matches(sample) }.getOrDefault(emptyList()).size
+        binding.tvMatchHint.text = if (activeInMode) getString(R.string.highlight_rule_match_hint, hits)
+        else getString(R.string.highlight_rule_preview_disabled, modeLabel.removeSuffix("启用"))
         previewJob = lifecycleScope.launch {
             try {
                 val html = withContext(Dispatchers.Default) {
@@ -422,7 +441,7 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
                             "color:${palette.text};background:${palette.background}}h2{font-size:1.15em}p{margin:.8em 0}")
                     document.body().appendElement("h2").text(title)
                     sample.lineSequence().forEach { document.body().appendElement("p").text(it) }
-                    HighlightDocument.apply(document.outerHtml(), listOf(value), palette) {
+                    HighlightDocument.apply(document.outerHtml(), if (activeInMode) listOf(value) else emptyList(), palette) {
                         "https://highlight-preview.epub.local/highlight-asset/" + it
                     }
                 }
