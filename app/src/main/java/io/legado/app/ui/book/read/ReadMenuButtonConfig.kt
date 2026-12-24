@@ -117,7 +117,7 @@ object ReadMenuButtonConfig {
         ref.type != TYPE_BUILTIN || when (ref.id) {
             Builtin.REPLACE_RULE -> allowReplaceRules
             Builtin.NIGHT_THEME -> !templateOnly
-            Builtin.SEARCH, Builtin.PARAGRAPH_RULES, Builtin.BUBBLE -> false
+            Builtin.PARAGRAPH_RULES, Builtin.BUBBLE -> false
             else -> true
         }
 
