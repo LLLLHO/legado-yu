@@ -37,6 +37,7 @@ import io.legado.app.lib.theme.themeCardColorOrDefault
 import io.legado.app.lib.theme.themeMutedColorOrDefault
 import io.legado.app.lib.theme.uiTypeface
 import io.legado.app.model.ReadBook
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplateStore
 import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
 import io.legado.app.ui.widget.compose.showComposeConfirmDialog
@@ -417,7 +418,11 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                     rule.bookUrl == null -> getString(R.string.highlight_rule_unbound)
                     else -> getString(R.string.highlight_rule_other_book)
                 }
-                tvInfo.text = listOf(rule.groupName, scope,
+                val templateLabel = rule.templateIds?.takeIf { it.isNotEmpty() }?.let { ids ->
+                    getString(R.string.highlight_rule_template) + "：" +
+                        ids.joinToString("、") { EpubReaderTemplateStore.resolve(it)?.name ?: it }
+                } ?: ""
+                tvInfo.text = listOf(rule.groupName, scope, templateLabel,
                     if (rule.titleOnly) getString(R.string.highlight_rule_title) else "",
                     if (rule.importWarning.isNotBlank()) getString(R.string.highlight_rule_has_notice) else "")
                     .filter { it.isNotBlank() }.joinToString(" · ")

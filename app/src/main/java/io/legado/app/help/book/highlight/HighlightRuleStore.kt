@@ -39,8 +39,8 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
     }
 
     @Synchronized
-    fun active(bookUrl: String, styled: Boolean): List<HighlightRule> =
-        all().filter { it.appliesTo(bookUrl, styled) }
+    fun active(bookUrl: String, styled: Boolean, templateId: String = ""): List<HighlightRule> =
+        all().filter { it.appliesTo(bookUrl, styled, templateId) }
 
     @Synchronized
     fun importPackage(pack: HighlightPackage): ImportResult {
@@ -193,7 +193,18 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
             text(rule.styleMode, 512)
             text(rule.styleCssText, 32768)
             text(rule.importWarning, 32768)
+            listOfNotNull(rule.dayColor, rule.nightColor).forEach { require(it.length <= 64) { "高亮颜色值过长" } }
+            rule.nightStyleCssText?.let { require(it.length <= 32768) { "夜间高亮样式过长" } }
             require(rule.asset == null || ReaderAssetReferences.validId(rule.asset)) { "高亮背景图片标识无效" }
+            require(rule.nightAsset == null || ReaderAssetReferences.validId(rule.nightAsset)) { "夜间高亮背景图片标识无效" }
+            rule.templateIds?.let { ids ->
+                require(ids.size <= 128) { "高亮规则绑定模板过多" }
+                ids.forEach { require(it.length <= 512) { "高亮规则模板标识过长" } }
+            }
+            require(rule.stretchMode == null || rule.stretchMode in setOf("", "stretch", "nineSlice", "tile", "original")) {
+                "高亮图片拉伸方式无效"
+            }
+            rule.nineSliceSpec?.let { require(it.length <= 128) { "九宫格切角参数过长" } }
             require(rule.imageWidth in 0..16384 && rule.imageHeight in 0..16384 &&
                 rule.imageWidth.toLong() * rule.imageHeight <= 32_000_000) { "高亮背景图片尺寸无效" }
             rule

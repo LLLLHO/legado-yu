@@ -26,11 +26,24 @@ data class HighlightRule(
     val asset: String? = null,
     val imageWidth: Int = 0,
     val imageHeight: Int = 0,
-    val importWarning: String = ""
+    val importWarning: String = "",
+    /** Simple day/night colors, independent of any raw CSS. Empty means follow the theme. */
+    val dayColor: String? = null,
+    val nightColor: String? = null,
+    /** Optional night-only CSS and background image overrides; empty means reuse day settings. */
+    val nightStyleCssText: String? = null,
+    val nightAsset: String? = null,
+    /** Empty means the rule applies to every template; otherwise only these template IDs. */
+    val templateIds: List<String>? = null,
+    /** "", "stretch", "nineSlice", "tile", "original". Empty keeps legacy auto geometry. */
+    val stretchMode: String? = null,
+    /** Explicit nine-slice source pixels: x1,y1,x2,y2 (optionally followed by width,height). */
+    val nineSliceSpec: String? = null
 ) {
     fun displayName(): String = name.ifBlank { keyword.take(60).ifBlank { "标题高亮" } }
-    fun appliesTo(url: String, styled: Boolean): Boolean =
-        enabled && (global || bookUrl == url) && (!styled || applyToStyledBooks)
+    fun appliesTo(url: String, styled: Boolean, templateId: String = ""): Boolean =
+        enabled && (global || bookUrl == url) && (!styled || applyToStyledBooks) &&
+        (templateIds.isNullOrEmpty() || templateId.isEmpty() || templateId in templateIds)
 }
 
 data class HighlightPackage(

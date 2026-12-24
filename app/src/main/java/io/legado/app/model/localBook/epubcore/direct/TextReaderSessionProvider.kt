@@ -124,7 +124,7 @@ object TextReaderSessionProvider {
                             chapterIndex = index, href = href, title = content.title, sourceHtml = sourceHtml,
                             plainText = content.plainText(includeTitle = true), sourceChapterUrl = chapter.url,
                             resourceHost = host, template = template,
-                            decorate = { HighlightRules.decorateTemplate(it, book.bookUrl, host) }
+                            decorate = { HighlightRules.decorateTemplate(it, book.bookUrl, host, template.id) }
                         ) else EpubDirectDocumentBuilder.build(
                             chapterIndex = index,
                             href = href,

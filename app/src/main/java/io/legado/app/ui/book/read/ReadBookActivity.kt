@@ -371,7 +371,7 @@ class ReadBookActivity : BaseReadBookActivity(),
                 binding.searchMenu.updateSearchResultIndex(index)
                 binding.searchMenu.selectedSearchResult?.let { currentResult ->
                     ReadBook.saveCurrentBookProgress() //退出全文搜索恢复此时进度
-                    skipToSearch(currentResult)
+                    navigateToSearch(currentResult, index)
                     showActionMenu()
                 }
             }
@@ -512,6 +512,12 @@ class ReadBookActivity : BaseReadBookActivity(),
     private var epubCoreCommittedChapterIndex: Int? = null
     private var pendingDirectReadAloudProgress: ReadAloudProgressState? = null
     private var directReadAloudTargetChapterIndex: Int? = null
+    private data class PendingDirectSearchTarget(
+        val chapterIndex: Int,
+        val cueText: String,
+        val approximateProgress: Float
+    )
+    private var pendingDirectSearchTarget: PendingDirectSearchTarget? = null
     private var epubDirectSession: EpubDirectSession? = null
     private var directSourceImageJob: Job? = null
     private var epubDirectOnFinish: (() -> Unit)? = null
@@ -3906,6 +3912,8 @@ class ReadBookActivity : BaseReadBookActivity(),
     }
 
     private fun consumePendingDirectReadAloudProgress(chapterIndex: Int) {
+        // 全文搜索复用同一章节就绪时机，在 EPUB 渲染模式下定位命中词所在页
+        consumePendingDirectSearchTarget(chapterIndex)
         val pending = pendingDirectReadAloudProgress ?: return
         if (pending.chapterIndex != chapterIndex) return
         if (ReadBook.isReadAloudUserNavigationActive() ||
@@ -4145,10 +4153,6 @@ class ReadBookActivity : BaseReadBookActivity(),
      * 打开搜索界面
      */
     override fun openSearchActivity(searchWord: String?) {
-        if (isEpubCoreMode()) {
-            toastOnUi(R.string.native_reader_feature_only)
-            return
-        }
         val book = ReadBook.book ?: return
         searchContentActivity.launch {
             putExtra("bookUrl", book.bookUrl)
@@ -5526,6 +5530,7 @@ class ReadBookActivity : BaseReadBookActivity(),
             }
             ReadBook.markReadAloudUserNavigation()
             pendingDirectReadAloudProgress = null
+            pendingDirectSearchTarget = null
             directReadAloudTargetChapterIndex = null
             // An explicit bookmark/cloud/TOC selection replaces an older pending target.
             // Commit the new progress only after the selected document is ready.
@@ -5571,12 +5576,51 @@ class ReadBookActivity : BaseReadBookActivity(),
 
     /* 全文搜索跳转 */
     override fun navigateToSearch(searchResult: SearchResult, index: Int) {
+        viewModel.searchResultIndex = index
         if (isEpubCoreMode()) {
-            skipToChapter(searchResult.chapterIndex)
+            val cueText = if (searchResult.isRegex && searchResult.query.isNotBlank()) {
+                runCatching {
+                    Regex(searchResult.query).find(searchResult.resultText)?.value
+                }.getOrNull()?.takeIf { it.isNotBlank() } ?: searchResult.query
+            } else {
+                searchResult.query
+            }
+            val chapterWordCount = ReadBook.book?.let {
+                appDb.bookChapterDao.getChapter(it.bookUrl, searchResult.chapterIndex)
+                    ?.wordCount?.toIntOrNull()
+            } ?: 0
+            val approximateProgress = if (chapterWordCount > 0) {
+                searchResult.queryIndexInChapter.toFloat() / chapterWordCount
+            } else {
+                0f
+            }
+            pendingDirectSearchTarget = PendingDirectSearchTarget(
+                chapterIndex = searchResult.chapterIndex,
+                cueText = cueText,
+                approximateProgress = approximateProgress
+            )
+            if (binding.epubReadView.currentPage()?.chapterIndex == searchResult.chapterIndex &&
+                !epubCoreLoading
+            ) {
+                consumePendingDirectSearchTarget(searchResult.chapterIndex)
+            } else {
+                skipToChapter(searchResult.chapterIndex)
+            }
             return
         }
-        viewModel.searchResultIndex = index
         skipToSearch(searchResult)
+    }
+
+    private fun consumePendingDirectSearchTarget(chapterIndex: Int) {
+        val target = pendingDirectSearchTarget ?: return
+        if (target.chapterIndex != chapterIndex) return
+        pendingDirectSearchTarget = null
+        if (target.cueText.isBlank()) return
+        binding.epubReadView.followReadAloud(
+            cueText = target.cueText,
+            cueOffset = 0,
+            approximateProgress = target.approximateProgress
+        )
     }
 
     override fun onMenuShow() {
@@ -5829,6 +5873,20 @@ class ReadBookActivity : BaseReadBookActivity(),
             showDialogFragment(
                 ChangeChapterSourceDialog(book.name, book.author, chapter.index, chapter.title)
             )
+        }
+    }
+
+    override fun showChangeSourceOptions() {
+        val labels = listOf(
+            getString(R.string.chapter_change_source),
+            getString(R.string.book_change_source)
+        )
+        binding.readMenu.runMenuOut()
+        selector(getString(R.string.change_source), labels) { _, index ->
+            when (index) {
+                0 -> changeSourceSingle()
+                1 -> changeSource()
+            }
         }
     }
 

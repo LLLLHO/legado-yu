@@ -72,7 +72,9 @@ object HighlightDocument {
             // One background for a complete paragraph/title, including its nested emphasis.
             val entireParent = block.nodes == block.parent.childNodes()
             val inlineStyle = matches.any {
-                Regex("\\bdisplay\\s*:\\s*inline\\b", RegexOption.IGNORE_CASE).containsMatchIn(it.rule.styleCssText)
+                Regex("\\bdisplay\\s*:\\s*inline\\b", RegexOption.IGNORE_CASE).containsMatchIn(
+                    HighlightStyle.effectiveCssText(it.rule, palette.night)
+                )
             }
             if (entireParent && !inlineStyle && matches.all { it in whole }) {
                 whole.forEach { block.parent.addClass(classes.getValue(it.rule.id)) }

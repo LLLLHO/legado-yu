@@ -22,15 +22,22 @@ object HighlightRules {
         night = AppConfig.isNightTheme
     )
 
-    fun decorate(html: String, bookUrl: String, styled: Boolean, host: String, config: EpubCoreLayoutConfig): String =
-        HighlightDocument.apply(html, store.active(bookUrl, styled), palette(config)) { id ->
-            EpubDirectSession.baseUrl("highlight-asset/" + id, host)
-        }
+    fun decorate(
+        html: String,
+        bookUrl: String,
+        styled: Boolean,
+        host: String,
+        config: EpubCoreLayoutConfig,
+        templateId: String = config.readerTemplate?.id.orEmpty()
+    ): String = HighlightDocument.apply(
+        html, store.active(bookUrl, styled, templateId), palette(config)
+    ) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
 
-    fun decorateTemplate(html: String, bookUrl: String, host: String): String =
-        HighlightDocument.apply(html, store.active(bookUrl, false), HighlightStyle.Palette(
+    fun decorateTemplate(html: String, bookUrl: String, host: String, templateId: String = ""): String =
+        HighlightDocument.apply(html, store.active(bookUrl, false, templateId), HighlightStyle.Palette(
             text = "var(--reader-text-color,#222)", accent = "var(--reader-accent,#555)",
-            background = "var(--reader-page-background,#fff)"
+            background = "var(--reader-page-background,#fff)",
+            night = AppConfig.isNightTheme
         )) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
 
     fun resource(path: String, headOnly: Boolean = false): EpubDirectResource? {
