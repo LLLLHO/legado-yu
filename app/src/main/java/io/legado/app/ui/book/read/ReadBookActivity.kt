@@ -6102,6 +6102,10 @@ class ReadBookActivity : BaseReadBookActivity(),
         }
     }
 
+    override fun showAdvancedTitleManage() {
+        startActivity<io.legado.app.ui.config.AdvancedTitleManageActivity>()
+    }
+
     override fun showParagraphRuleManage() {
         ReadBook.book?.let {
             startActivity<ParagraphRuleManageActivity> {

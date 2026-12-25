@@ -17,7 +17,7 @@
 
 应用不内置任何书籍内容。你可以自行添加书源，也可以导入本地 TXT、EPUB 书籍。
 
-> 🧰 **配套网页工具「阅读工具箱」**（不是 APK，是打开链接就能用的网页）：[在线使用](https://reading-toolkit.app.workbuddy.host/) · [GitHub 仓库](https://github.com/LLLLHO/reading-toolkit)
+> 🧰 **配套网页工具「阅读工具箱」**（不是 APK，是打开链接就能用的网页）：[在线使用](https://llllho.github.io/reading-toolkit/) · [GitHub 仓库](https://github.com/LLLLHO/reading-toolkit)
 > ARC 阅读模板下能用的高亮与页面模板效果，就是用这个工具箱做的：页面模板简易制作器（配色、页眉页脚、首字、标题、装饰、进度条 SVG）、ARC 页面模板编辑器、调色台、SVG 批量改色、段评气泡工坊等。做得比较粗糙，但能用；导出的 `readerTemplate.json` 等模板文件可直接导入阅读YU。
 
 ---

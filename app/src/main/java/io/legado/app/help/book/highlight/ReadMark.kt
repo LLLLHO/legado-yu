@@ -107,7 +107,10 @@ object ReadMarkStore {
     fun delete(id: String, bookUrl: String) = save(bookUrl, all(bookUrl).filterNot { it.id == id })
 
     @Synchronized
-    fun clearBook(bookUrl: String) = fileFor(bookUrl).delete()
+    fun clearBook(bookUrl: String) {
+        fileFor(bookUrl).delete()
+        syncAllHighlightRules()
+    }
 
     private fun save(bookUrl: String, marks: List<ReadMark>) {
         rootDir.mkdirs()
@@ -116,6 +119,25 @@ object ReadMarkStore {
         temp.writeText(gson.toJson(marks), Charsets.UTF_8)
         if (file.exists()) file.delete()
         check(temp.renameTo(file)) { "无法保存划线与想法" }
+        syncAllHighlightRules()
+    }
+
+    /** 阅读YU：将全部划线与想法同步到高亮引擎，EPUB 与原生渲染才显示得出。 */
+    @Synchronized
+    fun syncAllHighlightRules() {
+        val urls = rootDir.listFiles().orEmpty().filter { it.isFile && it.extension == "json" }
+            .mapNotNull { file ->
+                runCatching {
+                    val parsed = gson.fromJson<List<ReadMark>>(file.readText(Charsets.UTF_8), listType)
+                    parsed?.firstOrNull()?.bookUrl
+                }.getOrNull()
+            }.distinct()
+        val rules = urls.flatMap { all(it) }.sortedByDescending { it.createdAt }.map { it.toHighlightRule() }
+        runCatching {
+            HighlightRules.store.replaceMarkRules(rules)
+        }.onFailure { error ->
+            io.legado.app.constant.AppLog.put("同步划线与想法到高亮引擎失败", error)
+        }
     }
 
     /** 随 App 备份导出/导入。 */
