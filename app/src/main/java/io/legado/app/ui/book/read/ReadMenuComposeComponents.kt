@@ -97,6 +97,7 @@ data class ReadMenuTitleBarActions(
     val onUpdateTocClick: () -> Unit,
     val onParagraphRuleClick: () -> Unit,
     val onHighlightRuleClick: () -> Unit,
+    val onAdvancedTitleManageClick: () -> Unit,
     val onEffectiveReplacesClick: () -> Unit,
     val onLogClick: () -> Unit,
     val onHelpClick: () -> Unit
@@ -236,6 +237,7 @@ fun ReadMenuTitleBar(
                             onUpdateTocClick = actions.onUpdateTocClick,
                             onParagraphRuleClick = actions.onParagraphRuleClick,
                             onHighlightRuleClick = actions.onHighlightRuleClick,
+                            onAdvancedTitleManageClick = actions.onAdvancedTitleManageClick,
                             onEffectiveReplacesClick = actions.onEffectiveReplacesClick,
                             onLogClick = actions.onLogClick,
                             onHelpClick = actions.onHelpClick
@@ -825,6 +827,7 @@ private fun buildOverflowActions(
     onUpdateTocClick: () -> Unit,
     onParagraphRuleClick: () -> Unit,
     onHighlightRuleClick: () -> Unit,
+    onAdvancedTitleManageClick: () -> Unit,
     onEffectiveReplacesClick: () -> Unit,
     onLogClick: () -> Unit,
     onHelpClick: () -> Unit
@@ -871,6 +874,7 @@ private fun buildOverflowActions(
         actions.add(ModernActionPopup.Action(title = "段落规则", invoke = onParagraphRuleClick))
     }
     actions.add(ModernActionPopup.Action(title = "高亮规则", invoke = onHighlightRuleClick))
+    actions.add(ModernActionPopup.Action(title = "高级标题管理", invoke = onAdvancedTitleManageClick))
     if (!isEpub) actions.add(ModernActionPopup.Action(title = "起效的替换", invoke = onEffectiveReplacesClick))
     actions.add(ModernActionPopup.Action(title = "日志", invoke = onLogClick))
     actions.add(ModernActionPopup.Action(title = "帮助", invoke = onHelpClick))

@@ -100,6 +100,16 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
     fun importTemplateRules(rules: List<HighlightRule>, assets: Map<String, ByteArray>): Int =
         importPackage(HighlightPackage(rules, assets)).added
 
+    /** 阅读YU：把划线与想法同步成高亮引擎规则，只替换 yu-mark-* 条目。 */
+    @Synchronized
+    fun replaceMarkRules(markRules: List<HighlightRule>) {
+        val current = all()
+        val others = current.filterNot { it.id.startsWith("yu-mark-") }
+        val room = (HighlightPackageParser.MAX_RULES - others.size).coerceAtLeast(0)
+        val merged = others + markRules.take(room)
+        if (merged != current) save(merged)
+    }
+
     @Synchronized
     fun put(rule: HighlightRule) {
         val normalized = rule.copy(enabled = rule.dayEnabled || rule.nightEnabled)

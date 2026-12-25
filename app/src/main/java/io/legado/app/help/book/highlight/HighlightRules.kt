@@ -15,7 +15,10 @@ object HighlightRules {
     const val BACKUP_DIR = "highlightRules"
     val store by lazy { HighlightRuleStore(File(appCtx.filesDir, BACKUP_DIR), ReaderAssets.store) }
     /** 高亮与划线共用同一份渲染缓存，划线变化也要让章节重新注入。 */
-    fun revision(): String = store.revision() + "|marks:" + ReadMarkStore.revision()
+    fun revision(): String {
+        ReadMarkStore.syncAllHighlightRules()
+        return store.revision() + "|marks:" + ReadMarkStore.revision()
+    }
 
     fun palette(config: EpubCoreLayoutConfig? = null) = HighlightStyle.Palette(
         text = cssColor(config?.textPaint?.color ?: ReadBookConfig.textColor),

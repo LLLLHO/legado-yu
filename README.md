@@ -2,37 +2,41 @@
 
 <img src="docs/yu_icon.svg" width="128" height="128" alt="阅读YU 图标">
 
-# 阅读 YU
+# 阅读YU
 
 **雨落书页，安静阅读。**
 
-[![版本](https://img.shields.io/badge/version-3.26.122421-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
+[![版本](https://img.shields.io/badge/version-3.26.122600-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
 [![平台](https://img.shields.io/badge/platform-Android%208%2B-34A853?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
 [![许可证](https://img.shields.io/badge/license-GPL--3.0-orange?style=flat-square)](LICENSE)
 [![上游](https://img.shields.io/badge/forked%20from-rimvoid%2Flegado-blue?style=flat-square)](https://github.com/rimvoid/legado)
 
 </div>
 
-阅读 YU 是基于 [阅读 Archive](https://github.com/rimvoid/legado)（源自 [Legado](https://github.com/gedoor/legado)）的个人定制分支，去掉了干扰阅读的 AI 入口，为外观管理补上搜索能力，并换上「雨落书页」新图标。
+阅读YU（阅读 3.0 / 开源阅读 Legado 定制版）是基于 [阅读 Archive](https://github.com/rimvoid/legado)（源自 [Legado](https://github.com/gedoor/legado)）的个人定制分支，去掉了干扰阅读的 AI 入口，为外观管理补上搜索能力，并换上「雨落书页」新图标。
 
 应用不内置任何书籍内容。你可以自行添加书源，也可以导入本地 TXT、EPUB 书籍。
+
+> 🧰 **配套网页工具「阅读工具箱」**（不是 APK，是打开链接就能用的网页）：[在线使用](https://llllho.github.io/reading-toolkit/) · [GitHub 仓库](https://github.com/LLLLHO/reading-toolkit)
+> ARC 阅读模板下能用的高亮与页面模板效果，就是用这个工具箱做的：页面模板简易制作器（配色、页眉页脚、首字、标题、装饰、进度条 SVG）、ARC 页面模板编辑器、调色台、SVG 批量改色、段评气泡工坊等。做得比较粗糙，但能用；导出的 `readerTemplate.json` 等模板文件可直接导入阅读YU。
 
 ---
 
 ## 📝 最新版本更新内容
 
 <!-- LATEST_RELEASE_START -->
-> **v3.26.122421** · 2026-12-24 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122421/legado_app_3.26.122421_326122421.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
+> **v3.26.122600** · 2026-12-25 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122600/legado_app_3.26.122600_326122600.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
 
-- 重做：高亮规则整体重构——支持新建规则、导入 .red / .json 规则（兼容 Orange / Reeden 规则格式），每条规则可单独勾选「日间启用」「夜间启用」，日/夜颜色、背景图与九宫格各自独立设置，带实时预览与命中测试
-- 新增：一条规则可绑定多个阅读模板，也可设为「全部模板」；管理页直接显示并切换日/夜启用状态
-- 新增：导出阅读模板时可选择「带高亮规则」或「不带高亮规则」，带高亮时连同规则图片一起打包；导入后自动恢复规则并绑定该模板、重映射模板 ID
-- 兼容：旧版高亮规则自动迁移到新格式，保留原有 .red 规则包，修复夜间背景图片导入后未保存的问题
-- 修复：EPUB 渲染模式下恢复阅读菜单「搜索」按钮与全文搜索命中定位；长按换源弹出「单章换源 / 整书换源」二选一
-- 优化：安装包由 60.5 MB 精简至 44.8 MB，接近原版阅读 Archive；改用非调试发布构建，只保留 arm64-v8a 与 armeabi-v7a 架构，去掉调试符号与 Compose 预览工具；未启用代码混淆，功能、界面、包名与签名均不变，精简配置已固化进构建脚本
-- 说明：版本名去掉 debug 字样，显示为 3.26.122421
+- 回退：高亮规则板块恢复原版阅读 Archive 实现，还原百分比九宫格气泡与 border-image-width:auto、原版编辑页与管理页；原生渲染的图片高亮回到原版状态，不再额外绘制
+- 新增：每条高亮规则可选「日间启用 / 夜间启用」（默认全天启用，样式仍为一套）；规则可绑定阅读模板，模板导出时可选「带高亮 / 不带高亮」
+- 新增：高亮编辑页「匹配内容」输入框底部加入四个常用正则预选（对话、书名号、强调、「」），不会写正则也能轻松新建
+- 拆分：划线与想法改为两套独立记录，目录/书签页拆成「目录 / 书签 / 划线 / 想法」四标签；每条长按可分享，沿用正文选区的摘录分享模板；右上角 ⋮ 可导出划线/想法的 JSON 与 MD，随备份一起导出
+- 修复：EPUB 渲染与原生渲染下，划线保存后立刻显示；原生渲染按实线/虚线/波浪/双线与自选颜色绘制下划线；点击划线文字弹出想法（含整段划线）
+- 新增：EPUB 渲染下阅读页右上角 ⋮ 增加「高级标题管理」入口，可导入与编辑高级标题
+- 新增：书架布局设置增加「显示阅读进度」开关（默认开），网格封面底部细进度条、列表细条 + 百分比
+- 兼容：高亮规则索引兼容旧版 v2 格式并自动规范化回 v1，损坏时备份原文件不闪退；版本号按日期规则更新为 3.26.122600（12 月 26 日）
 
-> ⚠️ 安装提醒：签名与原版不同，无法直接覆盖安装。请先导出书架/书源/进度备份，卸载原版后安装本包，再导入备份；已装 3.26.122400 / 122401 可直接覆盖升级。
+> ⚠️ 安装提醒：签名与原版不同，无法直接覆盖安装。请先导出书架/书源/进度备份，卸载原版后安装本包；已装 3.26.122400 及以上版本可直接覆盖升级。
 <!-- LATEST_RELEASE_END -->
 
 ---
@@ -56,9 +60,9 @@
 - **[GitHub Releases](https://github.com/LLLLHO/legado-yu/releases)** — 安装包与更新说明（应用内「检查更新」也读取这里）
 - **[上游阅读 Archive](https://github.com/rimvoid/legado)** — 原版项目，源码与功能来源
 
-当前版本：`3.26.122421`，提供 arm64-v8a 与 armeabi-v7a 双架构安装包。
+当前版本：`3.26.122600`，提供 arm64-v8a 与 armeabi-v7a 双架构安装包。
 
-> ⚠️ **安装前必读**：本分支签名与原版不同，**无法直接覆盖安装**。请先在原版 App 内导出一次完整备份（书架、书源、阅读进度），卸载原版后安装阅读 YU，再导入备份即可无缝衔接。
+> ⚠️ **安装前必读**：本分支签名与原版不同，**无法直接覆盖安装**。请先在原版 App 内导出一次完整备份（书架、书源、阅读进度），卸载原版后安装阅读YU，再导入备份即可无缝衔接。
 
 ---
 
