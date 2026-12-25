@@ -161,7 +161,7 @@ object TextReaderSessionProvider {
             onCloseRequested = { images.close(); registry.close(); owner.cancel() },
             chapterRevisionProvider = {
                 imageConfigRevision() + "|replace:" + contentProcessor.directReplacementRevision(book) +
-                    "|highlight:" + HighlightRules.store.revision() +
+                    "|highlight:" + HighlightRules.revision() +
                     "|assets:" + io.legado.app.help.reader.ReaderAssets.store.revision()
             }
         )

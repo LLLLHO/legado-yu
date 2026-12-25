@@ -411,6 +411,9 @@ object Backup {
         io.legado.app.help.book.highlight.HighlightRules.store.backupTo(
             File(backupPath, io.legado.app.help.book.highlight.HighlightRules.BACKUP_DIR)
         )
+        io.legado.app.help.book.highlight.ReadMarkStore.backupTo(
+            File(backupPath, "readMarks")
+        )
         AdvancedTitlePackageManager.exportPackagesTo(
             File(backupPath, advancedTitlePackagesDirName)
         )

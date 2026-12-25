@@ -10,6 +10,7 @@ import io.legado.app.constant.AppLog
 import io.legado.app.data.appDb
 import io.legado.app.data.entities.Book
 import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.book.highlight.ReadMarkStore
 import io.legado.app.model.ReadBook
 import io.legado.app.model.localBook.LocalBook
 import io.legado.app.utils.FileDoc
@@ -99,6 +100,34 @@ class TocViewModel(application: Application) : BaseViewModel(application) {
                     outputStream.write("###### 原文\n ${it.bookText}\n\n".toByteArray())
                     outputStream.write("###### 摘要\n ${it.content}\n\n".toByteArray())
                 }
+            }
+        }.onError {
+            AppLog.put("导出失败\n${it.localizedMessage}", it, true)
+        }.onSuccess {
+            context.toastOnUi("导出成功")
+        }
+    }
+
+    /** 阅读YU：按标签导出划线或想法，格式与书签导出一致（JSON / Markdown）。 */
+    fun saveReadMarks(treeUri: Uri, kind: String, markdown: Boolean) {
+        execute {
+            val book = bookData.value
+                ?: throw NoStackTraceException(context.getString(R.string.no_book))
+            val marks = ReadMarkStore.all(bookUrl).filter { it.effectiveKind == kind }
+            val prefix = if (kind == "idea") "idea" else "underline"
+            val fileName = "$prefix-${book.name} ${book.author}.${if (markdown) "md" else "json"}"
+            val doc = FileDoc.fromUri(treeUri, true)
+            if (markdown) {
+                doc.createFileIfNotExist(fileName).openOutputStream().getOrThrow().use { out ->
+                    out.write("## ${book.name} ${book.author}\n\n".toByteArray())
+                    marks.forEach { mark ->
+                        out.write("#### ${mark.chapterName}\n\n".toByteArray())
+                        out.write("###### 原文\n ${mark.quote}\n\n".toByteArray())
+                        if (kind == "idea") out.write("###### 想法\n ${mark.note}\n\n".toByteArray())
+                    }
+                }
+            } else {
+                doc.createFileIfNotExist(fileName).writeText(GSON.toJson(marks))
             }
         }.onError {
             AppLog.put("导出失败\n${it.localizedMessage}", it, true)

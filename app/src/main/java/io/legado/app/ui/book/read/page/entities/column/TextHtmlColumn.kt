@@ -2,6 +2,7 @@ package io.legado.app.ui.book.read.page.entities.column
 
 import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.Path
 import android.graphics.Typeface
 import android.os.Build
 import android.text.TextPaint
@@ -32,6 +33,10 @@ data class TextHtmlColumn(
     val backgroundColor: Int? = null,
     /** usehtml / @font: resolved typeface; never named `typeface` (shadows TextPaint.typeface). */
     val htmlTypeface: Typeface? = null,
+    /** 阅读YU：划线与想法用的自定义线型、颜色与点击定位。 */
+    val underlineStyle: String? = null,
+    val underlineColor: Int? = null,
+    val readMarkId: String? = null,
 ) : TextBaseColumn {
 
     override var textLine: TextLine = emptyTextLine
@@ -85,7 +90,7 @@ data class TextHtmlColumn(
             } else {
                 mTextColor ?: ReadBookConfig.textColor
             }
-            isUnderlineText = isUnderline
+            isUnderlineText = isUnderline && underlineColor == null
             isStrikeThruText = isStrikethrough
             isFakeBoldText = isBold
             textSkewX = if (isItalic) -0.25f else 0f
@@ -119,8 +124,38 @@ data class TextHtmlColumn(
         } else {
             view.drawTextWithPaperInk(canvas, charData, start, y, textPaint, enablePaperInk)
         }
+        if (underlineColor != null && isUnderline) {
+            drawUnderline(canvas, y)
+        }
         if (selected) {
             view.drawSelectedRect(canvas, start, 0f, end, textLine.height)
+        }
+    }
+
+    private fun drawUnderline(canvas: Canvas, y: Float) {
+        val stroke = TextPaint(textPaint).apply {
+            color = underlineColor ?: textPaint.color
+            style = android.graphics.Paint.Style.STROKE
+            strokeWidth = 2f
+            isUnderlineText = false
+        }
+        val lineY = y + textPaint.fontMetrics.descent + 2f
+        when (underlineStyle) {
+            "dashed" -> {
+                if (((start / 12f).toInt() % 3) != 2) canvas.drawLine(start, lineY, end, lineY, stroke)
+            }
+            "wavy" -> {
+                val path = Path()
+                val mid = (start + end) / 2f
+                path.moveTo(start, lineY + 1f)
+                path.quadTo(mid, lineY - 3f, end, lineY + 1f)
+                canvas.drawPath(path, stroke)
+            }
+            "double" -> {
+                canvas.drawLine(start, lineY, end, lineY, stroke)
+                canvas.drawLine(start, lineY + 3.5f, end, lineY + 3.5f, stroke)
+            }
+            else -> canvas.drawLine(start, lineY, end, lineY, stroke)
         }
     }
 

@@ -873,7 +873,7 @@ object ReadBook : CoroutineScope by MainScope() {
                 append('|').append(processor?.directReplacementRevision(currentBook))
             }
             append('|').append(paragraphRuleLayoutKey)
-            append("|highlight:").append(io.legado.app.help.book.highlight.HighlightRules.store.revision())
+            append("|highlight:").append(io.legado.app.help.book.highlight.HighlightRules.revision())
         }
     }
 

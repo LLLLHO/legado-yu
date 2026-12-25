@@ -452,6 +452,14 @@ private fun BookshelfBookMeta(
             modifier = Modifier.padding(top = 6.dp)
         )
     }
+    bookshelfReadProgress(book)?.let { progress ->
+        BookshelfReadProgressRow(
+            progress = progress,
+            accent = palette.accent,
+            textColor = palette.secondaryText,
+            modifier = Modifier.padding(top = 6.dp)
+        )
+    }
 }
 
 @Composable

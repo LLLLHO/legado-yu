@@ -2129,7 +2129,7 @@ function login() {
     <string name="advanced_title_input_url">Input URL</string>
     <string name="advanced_title_rule_error">Rule error: %1$s</string>
     <string name="advanced_title_preview_template">s1: %1$s\ns2: %2$s</string>
-    <string name="advanced_title_manage">Advanced title management</string>
+    <string name="advanced_title_manage">高级标题管理</string>
     <string name="advanced_title_manage_summary">Manage Lottie chapter titles. Tap Add to create from built-in or import JSON. Titles over 2 MB are read-only; hard limit is 8 MB.</string>
     <string name="advanced_title_json_too_large_to_edit">JSON is too large to open in the editor (2 MB max)</string>
     <string name="advanced_title_added">Created from built-in template</string>
@@ -2588,7 +2588,7 @@ Selected text or question:
     <string name="highlight_rule_night_preset">Night preset</string>
     <string name="highlight_rule_stretch">Image stretch mode</string>
     <string name="highlight_rule_nine_slice_hint">Nine-slice caps (x1,y1,x2,y2; blank uses rule default)</string>
-    <string name="highlight_rule_template">Bind to template</string>
+    <string name="highlight_rule_template">适用模板</string>
     <string name="highlight_rule_advanced">Advanced (CSS / font / image / scope)</string>
     <string name="highlight_rule_night_css">Night-only CSS (blank follows day)</string>
     <string name="highlight_rule_night_image">Night-only background image</string>

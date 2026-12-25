@@ -60,6 +60,8 @@ import io.legado.app.data.appDb
 import io.legado.app.data.entities.Book
 import io.legado.app.data.entities.BookChapter
 import io.legado.app.data.entities.Bookmark
+import io.legado.app.help.book.highlight.ReadMark
+import io.legado.app.help.book.highlight.ReadMarkStore
 import io.legado.app.help.book.BookHelp
 import io.legado.app.help.book.ContentProcessor
 import io.legado.app.help.book.isAudio
@@ -80,7 +82,10 @@ import io.legado.app.ui.widget.compose.ComposeLazyListFastScroller
 import io.legado.app.ui.widget.compose.LegadoComposeTheme
 import io.legado.app.ui.widget.compose.appSettingPanelBackground
 import io.legado.app.ui.widget.compose.rememberAppManagementPalette
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
 import io.legado.app.ui.book.read.epub.EpubTocNavigationPolicy
+import io.legado.app.utils.putPrefString
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -88,7 +93,9 @@ import kotlinx.coroutines.withContext
 
 private enum class TocPage {
     Chapters,
-    Bookmarks
+    Bookmarks,
+    Underlines,
+    Ideas
 }
 
 @Composable
@@ -105,6 +112,11 @@ fun TocComposeScreen(
     onUpdateToc: (Book) -> Unit,
     onExportBookmark: () -> Unit,
     onExportBookmarkMd: () -> Unit,
+    onExportUnderline: () -> Unit,
+    onExportUnderlineMd: () -> Unit,
+    onExportIdea: () -> Unit,
+    onExportIdeaMd: () -> Unit,
+    onShareMark: (ReadMark) -> Unit,
     onShowLog: () -> Unit
 ) {
     LegadoComposeTheme {
@@ -119,15 +131,29 @@ fun TocComposeScreen(
         var bookLoaded by remember { mutableStateOf(false) }
         var chaptersLoaded by remember { mutableStateOf(false) }
         var bookmarksLoaded by remember { mutableStateOf(false) }
+        var marksLoaded by remember { mutableStateOf(false) }
+        var marksVersion by remember { mutableIntStateOf(0) }
         var chapterList by remember { mutableStateOf<List<BookChapter>>(emptyList()) }
         var visibleChapters by remember { mutableStateOf<List<BookChapter>>(emptyList()) }
         var bookmarks by remember { mutableStateOf<List<Bookmark>>(emptyList()) }
+        var marks by remember { mutableStateOf<List<ReadMark>>(emptyList()) }
+        val visibleMarks by remember(selectedPage, marks) {
+            derivedStateOf {
+                val type = when (selectedPage) {
+                    TocPage.Underlines -> "underline"
+                    TocPage.Ideas -> "idea"
+                    else -> ""
+                }
+                if (type.isEmpty()) emptyList() else marks.filter { it.effectiveKind == type }
+            }
+        }
         var titleContext by remember { mutableStateOf<TocTitleContext?>(null) }
         var chapterTitleMap by remember { mutableStateOf<Map<String, String>>(emptyMap()) }
         var cacheFileNames by remember { mutableStateOf<Set<String>?>(null) }
         var chapterCacheMap by remember { mutableStateOf<Map<String, Boolean>>(emptyMap()) }
         var collapsedVolumeIndexes by remember { mutableStateOf<Set<Int>>(emptySet()) }
         val chapterListState = rememberLazyListState()
+        val markListState = rememberLazyListState()
         val bookmarkListState = rememberLazyListState()
         val scope = rememberCoroutineScope()
         // 卷标题吸顶后会盖住其下章节，定位当前章时上移一个标题高度，让当前章露在标题下方。
@@ -293,6 +319,21 @@ fun TocComposeScreen(
             }
         }
 
+        LaunchedEffect(book, searchQuery, selectedPage, marksVersion, refreshTick, contentRefreshTick) {
+            val currentBook = book ?: return@LaunchedEffect
+            if (selectedPage != TocPage.Underlines && selectedPage != TocPage.Ideas) return@LaunchedEffect
+            if (searchQuery.isNotBlank()) delay(180)
+            marksLoaded = false
+            marks = withContext(Dispatchers.IO) {
+                val all = ReadMarkStore.all(currentBook.bookUrl)
+                if (searchQuery.isBlank()) all else all.filter {
+                    it.quote.contains(searchQuery, true) || it.note.contains(searchQuery, true) ||
+                        it.chapterName.contains(searchQuery, true)
+                }
+            }
+            marksLoaded = true
+        }
+
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -340,6 +381,24 @@ fun TocComposeScreen(
                     listOf(
                         AppManagementMenuAction(text = exportText, onClick = onExportBookmark),
                         AppManagementMenuAction(text = exportMdText, onClick = onExportBookmarkMd),
+                        AppManagementMenuAction(text = logText, onClick = onShowLog)
+                    )
+                },
+                underlineActions = {
+                    listOf(
+                        AppManagementMenuAction(text = stringResource(R.string.read_mark_export_underline),
+                            onClick = onExportUnderline),
+                        AppManagementMenuAction(text = stringResource(R.string.read_mark_export_underline_md),
+                            onClick = onExportUnderlineMd),
+                        AppManagementMenuAction(text = logText, onClick = onShowLog)
+                    )
+                },
+                ideaActions = {
+                    listOf(
+                        AppManagementMenuAction(text = stringResource(R.string.read_mark_export_idea),
+                            onClick = onExportIdea),
+                        AppManagementMenuAction(text = stringResource(R.string.read_mark_export_idea_md),
+                            onClick = onExportIdeaMd),
                         AppManagementMenuAction(text = logText, onClick = onShowLog)
                     )
                 }
@@ -413,6 +472,104 @@ fun TocComposeScreen(
                             else -> Box(modifier = Modifier.fillMaxSize())
                         }
                     }
+
+                    TocPage.Underlines, TocPage.Ideas -> {
+                        val isIdeaPage = selectedPage == TocPage.Ideas
+                        val markTitle = stringResource(if (isIdeaPage) R.string.read_mark_idea_tab else R.string.read_mark_underline)
+                        val markIdeaLabel = stringResource(R.string.read_mark_idea)
+                        val markColorLabel = stringResource(R.string.read_mark_color)
+                        val markStyleLabel = stringResource(R.string.read_mark_style)
+                        val deleteLabel = stringResource(R.string.delete)
+                        val shareLabel = stringResource(R.string.read_mark_share)
+                        val markNoteHint = stringResource(R.string.read_mark_note_hint)
+                        val okLabel = stringResource(R.string.ok)
+                        val cancelLabel = stringResource(R.string.cancel)
+                        val markActionLabels = if (isIdeaPage) {
+                            listOf(shareLabel, markIdeaLabel, deleteLabel)
+                        } else {
+                            listOf(shareLabel, markColorLabel, markStyleLabel, deleteLabel)
+                        }
+                        when {
+                            visibleMarks.isNotEmpty() -> {
+                                TocMarkList(
+                                    marks = visibleMarks,
+                                    listState = markListState,
+                                    onClick = { mark ->
+                                        (context as? android.app.Activity)?.run {
+                                            setResult(
+                                                android.app.Activity.RESULT_OK,
+                                                android.content.Intent()
+                                                    .putExtra("index", mark.chapterIndex)
+                                                    .putExtra("chapterPos", mark.chapterPos)
+                                            )
+                                            finish()
+                                        }
+                                    },
+                                    onLongClick = onLongClick@ { mark ->
+                                        val activity = context as? androidx.appcompat.app.AppCompatActivity
+                                            ?: return@onLongClick
+                                        activity.showComposeChoiceListDialog(
+                                            title = markTitle,
+                                            labels = markActionLabels
+                                        ) { action ->
+                                            if (isIdeaPage) when (action) {
+                                                0 -> onShareMark(mark)
+                                                1 -> activity.showComposeTextInputDialog(
+                                                    title = markIdeaLabel,
+                                                    hint = markNoteHint,
+                                                    initialValue = mark.note,
+                                                    positiveText = okLabel,
+                                                    negativeText = cancelLabel,
+                                                    minLines = 3, maxLines = 8,
+                                                    onPositive = { text ->
+                                                        ReadMarkStore.put(mark.copy(kind = "idea", note = text.trim()))
+                                                        marksVersion++
+                                                    }
+                                                )
+                                                2 -> {
+                                                    ReadMarkStore.delete(mark.id, mark.bookUrl)
+                                                    marksVersion++
+                                                }
+                                            } else when (action) {
+                                                0 -> onShareMark(mark)
+                                                1 -> activity.showComposeChoiceListDialog(
+                                                    title = markColorLabel,
+                                                    labels = ReadMark.COLOR_NAMES
+                                                ) { idx ->
+                                                    ReadMarkStore.put(mark.copy(kind = "underline",
+                                                        color = ReadMark.COLORS[idx], note = ""))
+                                                    activity.putPrefString(
+                                                        io.legado.app.constant.PreferKey.readMarkColor,
+                                                        ReadMark.COLORS[idx]
+                                                    )
+                                                    marksVersion++
+                                                }
+                                                2 -> activity.showComposeChoiceListDialog(
+                                                    title = markStyleLabel,
+                                                    labels = ReadMark.STYLE_NAMES
+                                                ) { idx ->
+                                                    ReadMarkStore.put(mark.copy(kind = "underline",
+                                                        style = ReadMark.STYLES[idx], note = ""))
+                                                    activity.putPrefString(
+                                                        io.legado.app.constant.PreferKey.readMarkStyle,
+                                                        ReadMark.STYLES[idx]
+                                                    )
+                                                    marksVersion++
+                                                }
+                                                3 -> {
+                                                    ReadMarkStore.delete(mark.id, mark.bookUrl)
+                                                    marksVersion++
+                                                }
+                                            }
+                                        }
+                                    }
+                                )
+                            }
+                            bookLoaded && book == null -> TocEmptyState(text = stringResource(R.string.empty))
+                            marksLoaded -> TocEmptyState(text = stringResource(R.string.empty))
+                            else -> Box(modifier = Modifier.fillMaxSize())
+                        }
+                    }
                 }
             }
 
@@ -479,13 +636,16 @@ private fun TocTopBar(
     onBack: () -> Unit,
     onSelectPage: (TocPage) -> Unit,
     chapterActions: @Composable () -> List<AppManagementMenuAction>,
-    bookmarkActions: @Composable () -> List<AppManagementMenuAction>
+    bookmarkActions: @Composable () -> List<AppManagementMenuAction>,
+    underlineActions: @Composable () -> List<AppManagementMenuAction>,
+    ideaActions: @Composable () -> List<AppManagementMenuAction>
 ) {
     val palette = rememberAppManagementPalette()
-    val moreActions = if (selectedPage == TocPage.Bookmarks) {
-        bookmarkActions()
-    } else {
-        chapterActions()
+    val moreActions = when (selectedPage) {
+        TocPage.Chapters -> chapterActions()
+        TocPage.Bookmarks -> bookmarkActions()
+        TocPage.Underlines -> underlineActions()
+        TocPage.Ideas -> ideaActions()
     }
     Column(
         modifier = Modifier
@@ -505,7 +665,12 @@ private fun TocTopBar(
             )
             Text(
                 text = stringResource(
-                    if (selectedPage == TocPage.Bookmarks) R.string.bookmark else R.string.chapter_list
+                    when (selectedPage) {
+                        TocPage.Bookmarks -> R.string.bookmark
+                        TocPage.Underlines -> R.string.read_mark_underline
+                        TocPage.Ideas -> R.string.read_mark_idea_tab
+                        else -> R.string.chapter_list
+                    }
                 ),
                 color = palette.settings.primaryText,
                 fontSize = 17.sp,
@@ -610,6 +775,18 @@ private fun TocTabs(
             text = stringResource(R.string.bookmark),
             selected = selectedPage == TocPage.Bookmarks,
             onClick = { onSelectPage(TocPage.Bookmarks) },
+            modifier = Modifier.weight(1f)
+        )
+        TocTabButton(
+            text = stringResource(R.string.read_mark_underline),
+            selected = selectedPage == TocPage.Underlines,
+            onClick = { onSelectPage(TocPage.Underlines) },
+            modifier = Modifier.weight(1f)
+        )
+        TocTabButton(
+            text = stringResource(R.string.read_mark_idea_tab),
+            selected = selectedPage == TocPage.Ideas,
+            onClick = { onSelectPage(TocPage.Ideas) },
             modifier = Modifier.weight(1f)
         )
     }
@@ -951,6 +1128,96 @@ private fun TocBookmarkRow(
                 fontSize = 12.sp,
                 fontFamily = palette.settings.bodyFontFamily,
                 maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(top = 4.dp)
+            )
+        }
+    }
+}
+
+@Composable
+private fun TocMarkList(
+    marks: List<ReadMark>,
+    listState: LazyListState,
+    onClick: (ReadMark) -> Unit,
+    onLongClick: (ReadMark) -> Unit
+) {
+    Box(modifier = Modifier.fillMaxSize()) {
+        LazyColumn(
+            state = listState,
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp)
+        ) {
+            itemsIndexed(items = marks, key = { _, mark -> mark.id }) { _, mark ->
+                TocMarkRow(mark = mark, onClick = { onClick(mark) }, onLongClick = { onLongClick(mark) })
+            }
+        }
+        ComposeLazyListFastScroller(
+            state = listState,
+            modifier = Modifier.align(Alignment.CenterEnd)
+        )
+    }
+}
+
+@Composable
+private fun TocMarkRow(
+    mark: ReadMark,
+    onClick: () -> Unit,
+    onLongClick: () -> Unit
+) {
+    val palette = rememberAppManagementPalette()
+    AppManagementCard(
+        palette = palette,
+        insidePadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+        drawPanelImage = true,
+        onClick = onClick,
+        onLongClick = onLongClick
+    ) {
+        if (mark.chapterName.isNotBlank()) {
+            Text(
+                text = mark.chapterName,
+                color = palette.settings.secondaryText,
+                fontSize = 12.sp,
+                fontFamily = palette.settings.bodyFontFamily,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
+        Row(
+            modifier = Modifier.padding(top = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(width = 22.dp, height = 4.dp)
+                    .clip(RoundedCornerShape(2.dp))
+                    .background(Color(android.graphics.Color.parseColor(mark.color)))
+            )
+            Text(
+                text = if (mark.isUnderlineOnly) stringResource(R.string.read_mark_underline)
+                else stringResource(R.string.read_mark_idea),
+                color = palette.settings.secondaryText,
+                fontSize = 11.sp,
+                fontFamily = palette.settings.bodyFontFamily
+            )
+        }
+        Text(
+            text = mark.quote,
+            color = palette.settings.primaryText,
+            fontSize = 13.sp,
+            fontFamily = palette.settings.bodyFontFamily,
+            maxLines = 3,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.padding(top = 4.dp)
+        )
+        if (mark.note.isNotBlank()) {
+            Text(
+                text = mark.note,
+                color = palette.settings.primaryText,
+                fontSize = 12.sp,
+                fontFamily = palette.settings.bodyFontFamily,
+                maxLines = 3,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.padding(top = 4.dp)
             )

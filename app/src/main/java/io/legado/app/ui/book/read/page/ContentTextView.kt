@@ -526,6 +526,7 @@ class ContentTextView(context: Context, attrs: AttributeSet?) : View(context, at
             false
         }
         handleEpubNoteClick(x, y)?.let { return it }
+        if (handleReadMarkClick(x, y)) return true
         var handled = false
         touch(x, y) { _, textPos, textPage, textLine, column ->
             when (column) {
@@ -618,6 +619,23 @@ class ContentTextView(context: Context, attrs: AttributeSet?) : View(context, at
             AppLog.put("EPUB Footnote click miss: x=$x, y=$y, pageLinks=${page.epubLinkDiagnostics()}")
         }
         return null
+    }
+
+    /** 阅读YU：点击已划线的文字，显示并编辑想法。 */
+    private fun handleReadMarkClick(x: Float, y: Float): Boolean {
+        val book = ReadBook.book ?: return false
+        var markId: String? = null
+        touch(x, y) { _, _, _, _, column ->
+            if (column is TextHtmlColumn) column.readMarkId?.let { markId = it }
+        }
+        val id = markId ?: return false
+        val mark = io.legado.app.help.book.highlight.ReadMarkStore.all(book.bookUrl)
+            .firstOrNull { it.id == id } ?: return false
+        val host = activity as? androidx.appcompat.app.AppCompatActivity ?: return false
+        io.legado.app.ui.widget.compose.ReadMarkComposeDialog.open(host, mark) {
+            (activity as? io.legado.app.ui.book.read.ReadBookActivity)?.refreshContent()
+        }
+        return true
     }
 
     private fun showEpubFootnote(book: Book, href: String) {

@@ -211,6 +211,7 @@ class EpubDirectWebLayer @JvmOverloads constructor(
         fun onSelectionCleared() = Unit
         fun onLinkClicked(url: String) = Unit
         fun onFootnoteClicked(url: String) = Unit
+        fun onReadMarkClicked(markId: String) = Unit
         fun onImageClicked(url: String) = Unit
         fun onSourceImageAction(request: TextReaderImageActionRequest) = Unit
         fun onError(message: String, throwable: Throwable? = null) = Unit
@@ -6910,6 +6911,7 @@ class EpubDirectWebLayer @JvmOverloads constructor(
                     "/__reader_template__/page-alignment.js" -> "epub/page-alignment.js"
                     "/__reader_template__/browser-flow.js" -> "epub/template-browser-flow.js"
                     "/__reader_template__/runtime.js" -> "epub/template-runtime.js"
+                    "/__reader_template__/lottie.js" -> "epub/vendor/lottie.min.js"
                     else -> return errorResponse(404, "Not Found")
                 }
                 return WebResourceResponse("application/javascript", "UTF-8", 200, "OK",
@@ -8605,6 +8607,16 @@ class EpubDirectWebLayer @JvmOverloads constructor(
                 layerRef.get()?.takeIf { token == it.generation }?.let {
                     it.markEmbeddedInteraction()
                     it.listener?.onFootnoteClicked(url)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun onReadMark(token: Long, markId: String) {
+            if (markId.length > 128) return
+            layerRef.get()?.post {
+                layerRef.get()?.takeIf { token == it.generation }?.let {
+                    it.listener?.onReadMarkClicked(markId)
                 }
             }
         }

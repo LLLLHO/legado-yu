@@ -91,45 +91,28 @@ object HighlightPackageParser {
             val root = json(bytes)
             when {
                 root.isJsonObject -> root.asJsonObject.string("type").ifBlank {
-                    if (normalizeRule(root) != null) "highlightRule" else ""
+                    if (isRule(root)) "highlightRule" else ""
                 }
                 root.isJsonArray && root.asJsonArray.size() > 0 &&
-                    root.asJsonArray.all { normalizeRule(it) != null } -> "highlightRule"
+                    root.asJsonArray.all(::isRule) -> "highlightRule"
                 else -> null
             }
         }
     }.getOrNull()
 
-    /** Accept Orange/Reeden rule aliases (pattern, ink, nightInk, mode, off) alongside native .red fields. */
-    private fun normalizeRule(value: JsonElement): JsonObject? {
-        if (!value.isJsonObject) return null
-        val obj = value.asJsonObject.deepCopy()
-        if (!obj.has("keyword") && obj.has("pattern")) {
-            obj.add("keyword", obj.get("pattern"))
-            if (!obj.has("isRegex")) obj.addProperty("isRegex", true)
-        }
-        if (!obj.has("dayColor") && obj.has("ink")) obj.add("dayColor", obj.get("ink"))
-        if (!obj.has("nightColor") && obj.has("nightInk")) obj.add("nightColor", obj.get("nightInk"))
-        if (!obj.has("titleOnly") && (obj.string("scope") == "1" || obj.string("titleOnly") == "title")) {
-            obj.addProperty("titleOnly", true)
-        }
-        if (!obj.has("styleType") && !obj.has("styleCssText")) obj.addProperty("styleType", "textColor")
-        return obj.takeIf(::isRule)
-    }
-
     fun parse(bytes: ByteArray, bookUrl: String? = null): HighlightPackage {
         val root = json(bytes)
         val resources = ReaderAssetJsonCodec.read(if (root.isJsonObject) root.asJsonObject.get("readerAssets") else null)
         val entries = when {
-            root.isJsonArray -> root.asJsonArray.mapNotNull(::normalizeRule)
+            root.isJsonArray -> root.asJsonArray.toList()
             root.isJsonObject && root.asJsonObject.string("type") == "highlightRule" -> {
                 val data = root.asJsonObject.get("data")
                 require(data != null && data.isJsonArray) { "高亮规则缺少 data 列表" }
-                data.asJsonArray.mapNotNull(::normalizeRule)
+                data.asJsonArray.toList()
             }
-            else -> listOfNotNull(normalizeRule(root))
+            isRule(root) -> listOf(root)
+            else -> error("不是高亮规则包（替换规则、主题和书籍请从对应入口导入）")
         }
-        require(entries.isNotEmpty()) { "不是高亮规则包（替换规则、主题和书籍请从对应入口导入）" }
         require(entries.size in 1..MAX_RULES) { "高亮规则为空或数量超过上限" }
         val assets = linkedMapOf<String, ByteArray>()
         val warnings = arrayListOf<String>()
@@ -140,42 +123,43 @@ object HighlightPackageParser {
                 val keyword = obj.string("keyword")
                 val css = obj.string("styleCssText")
                 require(keyword.length <= 16384 && css.length <= 32768) { "表达式或样式过长" }
-                fun decodeEmbedded(encoded: String): Pair<ByteArray?, String> {
-                    if (encoded.isBlank()) return null to ""
-                    return runCatching {
-                        require(encoded.length <= MAX_IMAGE_BYTES * 2) { "背景图片过大" }
-                        val compressed = Base64.getMimeDecoder().decode(encoded)
-                        val decoded = if (compressed.size > 2 && compressed[0] == 31.toByte() &&
-                            compressed[1] == 139.toByte()) {
-                            GZIPInputStream(ByteArrayInputStream(compressed)).use { readLimited(it, MAX_IMAGE_BYTES) }
-                        } else compressed
-                        require(decoded.size <= MAX_IMAGE_BYTES && imageMime(decoded) != null) { "不支持的背景图片" }
-                        decoded to ""
-                    }.getOrElse { null to ("背景图片未导入：" + (it.message ?: "格式错误")) }
-                }
-                val (image, warning) = decodeEmbedded(obj.string("backgroundImageData"))
-                val (nightImage, nightWarning) = decodeEmbedded(obj.string("nightBackgroundImageData"))
+                var warning = ""
+                val encodedImage = obj.string("backgroundImageData")
+                val image = if (encodedImage.isNotBlank()) runCatching {
+                    require(encodedImage.length <= MAX_IMAGE_BYTES * 2) { "背景图片过大" }
+                    val compressed = Base64.getMimeDecoder().decode(encodedImage)
+                    val decoded = if (compressed.size > 2 && compressed[0] == 31.toByte() &&
+                        compressed[1] == 139.toByte()) {
+                        GZIPInputStream(ByteArrayInputStream(compressed)).use { readLimited(it, MAX_IMAGE_BYTES) }
+                    } else compressed
+                    require(decoded.size <= MAX_IMAGE_BYTES && imageMime(decoded) != null) { "不支持的背景图片" }
+                    decoded
+                }.getOrElse {
+                    warning = "背景图片未导入：" + (it.message ?: "格式错误")
+                    null
+                } else null
                 val asset = image?.let(::sha256)
-                val nightAsset = nightImage?.let(::sha256)
-                listOfNotNull(image, nightImage).forEach { data ->
-                    val id = sha256(data)
-                    if (!assets.containsKey(id)) {
-                        require(assets.values.sumOf { it.size.toLong() } + data.size <= 32L * 1024 * 1024) {
-                            "背景图片总量过大"
-                        }
-                        assets[id] = data
+                if (image != null && asset != null && !assets.containsKey(asset)) {
+                    require(assets.values.sumOf { it.size.toLong() } + image.size <= 32L * 1024 * 1024) {
+                        "背景图片总量过大"
                     }
+                    assets[asset] = image
                 }
                 val dimensions = image?.let(::imageDimensions) ?: (0 to 0)
+                val legacyEnabled = obj.bool("enabled", true)
+                val dayEnabled = obj.bool("dayEnabled", legacyEnabled)
+                val nightEnabled = obj.bool("nightEnabled", legacyEnabled)
+                val templateIds = (obj.get("templateIds")?.takeIf { it.isJsonArray }?.asJsonArray)
+                    ?.mapNotNull { it.takeIf { e -> e.isJsonPrimitive }?.asString?.takeIf(String::isNotBlank) }
+                    ?.distinct()?.ifEmpty { null }
                 val rule = HighlightRule(
                     name = obj.string("name").take(512),
                     keyword = keyword,
                     isRegex = obj.bool("isRegex"),
                     isMultiline = obj.bool("isMultiline"),
-                    enabled = obj.bool("enabled", true),
-                    // Orange encodes day/night selection as mode ('light'/'dark') and off.
-                    dayEnabled = obj.bool("dayEnabled", true) && obj.string("mode") != "dark" && !obj.bool("off"),
-                    nightEnabled = obj.bool("nightEnabled", true) && obj.string("mode") != "light" && !obj.bool("off"),
+                    enabled = dayEnabled || nightEnabled,
+                    dayEnabled = dayEnabled,
+                    nightEnabled = nightEnabled,
                     sortOrder = obj.integer("sortOrder", index),
                     global = obj.bool("global", true),
                     bookUrl = if (obj.bool("global", true)) null else bookUrl,
@@ -190,19 +174,10 @@ object HighlightPackageParser {
                     asset = asset,
                     imageWidth = dimensions.first,
                     imageHeight = dimensions.second,
-                    dayColor = obj.string("dayColor").ifBlank { null },
-                    nightColor = obj.string("nightColor").ifBlank { null },
-                    nightStyleCssText = obj.string("nightStyleCssText").ifBlank { null },
-                    nightAsset = nightAsset,
-                    templateIds = (obj.get("templateIds")?.takeIf { it.isJsonArray }?.asJsonArray)
-                        ?.mapNotNull { runCatching { it.asString }.getOrNull() }
-                        ?.filter { it.isNotBlank() }?.takeIf { it.isNotEmpty() },
-                    stretchMode = obj.string("stretchMode").ifBlank { null },
-                    nineSliceSpec = obj.string("nineSliceSpec").ifBlank { null }
+                    templateIds = templateIds
                 )
                 val issues = listOfNotNull(
                     warning.takeIf { it.isNotBlank() },
-                    nightWarning.takeIf { it.isNotBlank() },
                     HighlightMatcher.validationError(rule)?.let { "表达式不可用：" + it },
                     if (css.contains("reeden-font:", true)) "未附带 Reeden 字体，使用当前阅读字体" else null,
                     if (!rule.global && bookUrl == null) "仅限单书，需在管理页绑定书籍" else null
@@ -243,8 +218,7 @@ object HighlightPackageParser {
                 listOf("id", "bookUrl", "sourceBookId", "asset", "imageWidth", "imageHeight", "importWarning")
                     .forEach(obj::remove)
                 rule.sourceBookId?.let { obj.addProperty("bookId", it) }
-                fun embed(id: String?, field: String) {
-                    if (id == null) return
+                rule.asset?.let { id ->
                     val bytes = requireNotNull(asset(id)) {
                         "${rule.displayName()}：背景图片缺失，请重新导入原规则后再导出"
                     }
@@ -256,10 +230,8 @@ object HighlightPackageParser {
                     require(assetBytes <= 32L * 1024 * 1024) { "背景图片总量过大，请搜索后分批导出" }
                     val compressed = ByteArrayOutputStream()
                     GZIPOutputStream(compressed).use { it.write(bytes) }
-                    obj.addProperty(field, Base64.getEncoder().encodeToString(compressed.toByteArray()))
+                    obj.addProperty("backgroundImageData", Base64.getEncoder().encodeToString(compressed.toByteArray()))
                 }
-                embed(rule.asset, "backgroundImageData")
-                embed(rule.nightAsset, "nightBackgroundImageData")
                 gson.toJson(obj, writer)
             }
             writer.endArray()

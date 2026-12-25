@@ -20,6 +20,7 @@ import io.legado.app.model.localBook.epubcore.direct.TextReaderImageActionReques
 import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
 import io.legado.app.model.localBook.epubcore.layout.EpubCorePage
 import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import io.legado.app.utils.showDialogFragment
 
 /**
  * EPUB reader container for the direct WebView engine.
@@ -180,6 +181,16 @@ class EpubReadView @JvmOverloads constructor(
 
             override fun onFootnoteClicked(url: String) {
                 listener?.onDirectFootnoteClicked(url)
+            }
+
+            override fun onReadMarkClicked(markId: String) {
+                val book = io.legado.app.model.ReadBook.book ?: return
+                val mark = io.legado.app.help.book.highlight.ReadMarkStore.all(book.bookUrl)
+                    .firstOrNull { it.id == markId } ?: return
+                val activity = context as? androidx.appcompat.app.AppCompatActivity ?: return
+                io.legado.app.ui.widget.compose.ReadMarkComposeDialog.open(activity, mark) {
+                    (context as? io.legado.app.ui.book.read.ReadBookActivity)?.refreshContent()
+                }
             }
 
             override fun onImageClicked(url: String) {

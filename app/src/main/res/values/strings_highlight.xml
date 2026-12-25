@@ -13,7 +13,7 @@
     <string name="highlight_rule_export_results">导出搜索结果（%1$d 条）</string>
     <string name="highlight_rule_option_label">%1$s · %2$s</string>
     <string name="highlight_rule_render_hint">原生正文支持文字上色、底色和字形；图片气泡、九宫格等复杂样式请使用 EPUB 渲染。</string>
-    <string name="highlight_rule_help">可新建规则，或导入本地 .red / .json 高亮规则文件（含 Orange / Reeden 规则）。重复规则自动跳过，无法读取时会提示原因。\n\n每条规则可单独选择「日间启用」「夜间启用」，并分别设置日/夜颜色、背景图和九宫格；还可以绑定一个或多个阅读模板，随模板包一起导出和导入。\n\n全局规则用于所有书籍；单书规则绑定到导入时打开的书籍。没有打开书籍时，可稍后从“作用范围”绑定。Reeden 的书籍 ID 不会直接用作本地书籍 ID。\n\n规则按列表顺序叠加。只匹配正文文字，不改写原文、书签和朗读内容。标题规则允许匹配内容为空，表示整个标题。\n\n目前支持 RED01 与 JSON 规则。部分 .red 文件采用 Reeden 的 AES 加密封装，当前尚不支持读取，这不代表你或规则作者设置了密码。未附带的 Reeden 字体会使用当前阅读字体。</string>
+    <string name="highlight_rule_help">选择本地 .red 高亮规则文件导入。重复规则自动跳过，无法读取时会提示原因。\n\n每条规则只有一套样式，通过「日间启用」「夜间启用」两个勾控制生效时段（默认全天启用）；还可以绑定一个或多个阅读模板，导出模板时可选择是否随模板携带高亮。\n\n全局规则用于所有书籍；单书规则绑定到导入时打开的书籍。没有打开书籍时，可稍后从“作用范围”绑定。Reeden 的书籍 ID 不会直接用作本地书籍 ID。\n\n规则按列表顺序叠加。只匹配正文文字，不改写原文、书签和朗读内容。标题规则允许匹配内容为空，表示整个标题。\n\n目前支持 RED01 格式。部分 .red 文件采用 Reeden 的 AES 加密封装，当前尚不支持读取，这不代表你或规则作者设置了密码。未附带的 Reeden 字体会使用当前阅读字体。</string>
     <string name="highlight_rule_scope">作用范围</string>
     <string name="highlight_rule_global">全局</string>
     <string name="highlight_rule_this_book">仅本书</string>
@@ -44,4 +44,25 @@
     <string name="highlight_rule_export_with_highlights">带高亮规则（%1$d 条）</string>
     <string name="highlight_rule_export_without_highlights">不带高亮规则（仅模板外观）</string>
     <string name="highlight_rule_imported_with_highlights">已同时导入 %1$d 条高亮规则</string>
+    <string name="reader_template_export_with_advanced_title">带高级标题（%1$s）</string>
+    <string name="reader_template_imported_with_advanced_title">已同时导入并应用高级标题「%1$s」</string>
+    <string name="read_mark_underline">划线</string>
+    <string name="read_mark_idea">写想法</string>
+    <string name="read_mark_idea_tab">想法</string>
+    <string name="read_mark_title">划线与想法</string>
+    <string name="read_mark_note_hint">写下你的想法…</string>
+    <string name="read_mark_style">划线样式</string>
+    <string name="read_mark_color">划线颜色</string>
+    <string name="read_mark_saved">已保存划线</string>
+    <string name="read_mark_removed">已取消划线</string>
+    <string name="read_mark_idea_saved">已保存想法</string>
+    <string name="read_mark_share">分享</string>
+    <string name="read_mark_export_underline">导出划线 JSON</string>
+    <string name="read_mark_export_underline_md">导出划线 MD</string>
+    <string name="read_mark_export_idea">导出想法 JSON</string>
+    <string name="read_mark_export_idea_md">导出想法 MD</string>
+    <string name="highlight_rule_preset_dialog">对话</string>
+    <string name="highlight_rule_preset_book">书名号</string>
+    <string name="highlight_rule_preset_emphasis">强调</string>
+    <string name="highlight_rule_preset_quote">「」</string>
 </resources>

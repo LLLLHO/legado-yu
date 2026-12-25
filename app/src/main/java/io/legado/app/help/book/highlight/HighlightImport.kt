@@ -5,13 +5,12 @@ import io.legado.app.utils.FileDoc
 import io.legado.app.utils.openInputStream
 
 object HighlightImport {
-    fun isHighlightFile(file: FileDoc): Boolean =
-        (file.name.endsWith(".red", true) || file.name.endsWith(".json", true)) && runCatching {
-            file.openInputStream().getOrThrow().use {
-                HighlightPackageParser.resourceType(HighlightPackageParser.readLimited(it,
-                    HighlightPackageParser.MAX_PACKAGE_BYTES)) == "highlightRule"
-            }
-        }.getOrDefault(false)
+    fun isHighlightFile(file: FileDoc): Boolean = file.name.endsWith(".red", true) && runCatching {
+        file.openInputStream().getOrThrow().use {
+            HighlightPackageParser.resourceType(HighlightPackageParser.readLimited(it,
+                HighlightPackageParser.MAX_PACKAGE_BYTES)) == "highlightRule"
+        }
+    }.getOrDefault(false)
 
     data class Report(
         var added: Int = 0,
@@ -27,11 +26,9 @@ object HighlightImport {
     }
 
     fun importUri(uri: Uri, bookUrl: String?): Report {
-        require(uri.scheme == "content" || uri.scheme == "file") { "请选择本地 .red 或 .json 高亮规则文件" }
+        require(uri.scheme == "content" || uri.scheme == "file") { "请选择本地 .red 高亮规则文件" }
         val file = FileDoc.fromUri(uri, false)
-        require(file.name.endsWith(".red", true) || file.name.endsWith(".json", true)) {
-            "请选择 .red 或 .json 高亮规则文件"
-        }
+        require(file.name.endsWith(".red", true)) { "请选择 .red 高亮规则文件" }
         val report = Report()
         file.openInputStream().getOrThrow().use { input ->
             runCatching {

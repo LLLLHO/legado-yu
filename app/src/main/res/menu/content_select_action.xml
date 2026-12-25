@@ -19,6 +19,14 @@
         android:title="@string/bookmark" />
 
     <item
+        android:id="@+id/menu_underline"
+        android:title="@string/read_mark_underline" />
+
+    <item
+        android:id="@+id/menu_idea"
+        android:title="@string/read_mark_idea" />
+
+    <item
         android:id="@+id/menu_aloud"
         android:title="@string/read_aloud" />
 

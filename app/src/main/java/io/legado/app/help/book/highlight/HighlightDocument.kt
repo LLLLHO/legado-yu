@@ -55,6 +55,13 @@ object HighlightDocument {
         val used = hashSetOf<String>()
         val order = rules.withIndex().associate { it.value.id to it.index }
         val classes = rules.mapIndexed { index, rule -> rule.id to "legado-highlight-" + index }.toMap()
+        // 划线与想法都通过高亮引擎呈现；想法优先响应点击，保证写了想法后能点开。
+        val markIds = rules.mapNotNull { rule ->
+            rule.id.takeIf { it.startsWith("yu-mark-") }?.removePrefix("yu-mark-")
+                ?.let { rule.id to Pair(it, rule.name == "想法") }
+        }.toMap()
+        fun markAttr(ids: List<String>): String? =
+            ids.mapNotNull { markIds[it] }.maxByOrNull { it.second }?.first
         val layouts = rules.mapNotNull { rule ->
             HighlightStyle.inlineLayout(rule, palette)?.let { rule.id to it }
         }.toMap()
@@ -72,12 +79,11 @@ object HighlightDocument {
             // One background for a complete paragraph/title, including its nested emphasis.
             val entireParent = block.nodes == block.parent.childNodes()
             val inlineStyle = matches.any {
-                Regex("\\bdisplay\\s*:\\s*inline\\b", RegexOption.IGNORE_CASE).containsMatchIn(
-                    HighlightStyle.effectiveCssText(it.rule, palette.night)
-                )
+                Regex("\\bdisplay\\s*:\\s*inline\\b", RegexOption.IGNORE_CASE).containsMatchIn(it.rule.styleCssText)
             }
             if (entireParent && !inlineStyle && matches.all { it in whole }) {
                 whole.forEach { block.parent.addClass(classes.getValue(it.rule.id)) }
+                markAttr(whole.map { it.rule.id })?.let { block.parent.attr("data-yu-mark-id", it) }
                 continue
             }
             val cuts = (listOf(0, block.text.length) + matches.flatMap { listOf(it.start, it.end) }).distinct().sorted()
@@ -133,6 +139,7 @@ object HighlightDocument {
                 else {
                     val span = Element("span").attr("data-legado-highlight", "true")
                     active.forEach { span.addClass(classes.getValue(it.rule.id)) }
+                    markAttr(active.map { it.rule.id })?.let { span.attr("data-yu-mark-id", it) }
                     slice(originals, start, end, block.text.length, seenIds).forEach(span::appendChild)
                     val artwork = artworkParts[index]
                     if (artwork.isEmpty()) replacement.add(span)

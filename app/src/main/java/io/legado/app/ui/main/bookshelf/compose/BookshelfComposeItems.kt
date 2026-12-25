@@ -5,9 +5,14 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -37,6 +42,57 @@ import io.legado.app.lib.theme.rememberThemeUiPalette
 import io.legado.app.lib.theme.titleTypeface
 import io.legado.app.lib.theme.titleTextColor
 import io.legado.app.utils.toTimeAgo
+import kotlin.math.roundToInt
+
+/** 阅读YU：按章节估算单本阅读进度，未读返回 null（整行隐藏）。 */
+internal fun bookshelfReadProgress(book: BookShelfDisplay): Float? {
+    if (!AppConfig.showBookshelfReadProgress) return null
+    val total = book.totalChapterNum
+    if (total <= 0 || book.durChapterIndex <= 0) return null
+    val value = ((book.durChapterIndex.toLong() + 1).toDouble() / total).toFloat().coerceIn(0f, 1f)
+    return if (value >= 1f) 1f else value.coerceAtMost(0.99f)
+}
+
+internal fun bookshelfReadProgressPercent(progress: Float): Int =
+    if (progress >= 1f) 100 else (progress * 100f).roundToInt().coerceAtMost(99)
+
+/** 列表用细进度条 + 百分比；未读或关闭开关时不占空间。 */
+@Composable
+internal fun BookshelfReadProgressRow(
+    progress: Float?,
+    accent: Color,
+    textColor: Color,
+    modifier: Modifier = Modifier
+) {
+    if (progress == null) return
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(
+            modifier = Modifier
+                .weight(1f)
+                .height(3.dp)
+                .clip(RoundedCornerShape(2.dp))
+                .background(accent.copy(alpha = 0.22f))
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth(progress)
+                    .fillMaxHeight()
+                    .clip(RoundedCornerShape(2.dp))
+                    .background(accent)
+            )
+        }
+        Spacer(modifier = Modifier.width(6.dp))
+        Text(
+            text = "${bookshelfReadProgressPercent(progress)}%",
+            color = textColor,
+            fontSize = 10.sp,
+            maxLines = 1
+        )
+    }
+}
 
 sealed interface BookshelfItemUi {
     val key: String
@@ -171,6 +227,22 @@ fun BookshelfGridItem(
             )
             if (item is BookshelfBookItemUi) {
                 BookshelfStatusBadge(item)
+                bookshelfReadProgress(item.display)?.let { progress ->
+                    Box(
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .fillMaxWidth()
+                            .height(3.dp)
+                            .background(Color.Black.copy(alpha = 0.24f))
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth(progress)
+                                .fillMaxHeight()
+                                .background(Color(context.accentColor))
+                        )
+                    }
+                }
             }
             if (showBookName == 2) {
                 Text(

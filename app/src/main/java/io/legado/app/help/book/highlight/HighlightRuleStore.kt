@@ -2,7 +2,6 @@ package io.legado.app.help.book.highlight
 
 import androidx.annotation.Keep
 import com.google.gson.Gson
-import io.legado.app.help.config.AppConfig
 import io.legado.app.help.reader.ReaderAssetReferences
 import io.legado.app.help.reader.ReaderAssetStore
 import java.io.File
@@ -11,7 +10,7 @@ import java.io.FileOutputStream
 /** Small atomic JSON index plus deduplicated assets; independent of Room's CursorWindow limit. */
 class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAssetStore? = null) {
     @Keep
-    private data class Index(val version: Int = 2, val rules: List<HighlightRule> = emptyList())
+    private data class Index(val version: Int = 1, val rules: List<HighlightRule> = emptyList())
     data class ImportResult(val added: Int, val duplicates: Int, val warnings: List<String>)
     private val gson = Gson()
     private var cached: List<HighlightRule>? = null
@@ -23,23 +22,27 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         cached?.let { return it }
         val backup = File(directory, "rules.json.bak")
         val file = index.takeIf { it.isFile } ?: backup.takeIf { it.isFile }
-        val rules = if (file == null) emptyList() else file.inputStream().use { input ->
-            val json = HighlightPackageParser.readLimited(input, 8 * 1024 * 1024).toString(Charsets.UTF_8)
-            val data = requireNotNull(gson.fromJson(json, Index::class.java)) { "高亮规则索引为空" }
-            require(data.version in 1..2) { "高亮规则索引格式不支持" }
-            // Gson bypasses Kotlin defaults, so pre-2.0 rules need explicit migration.
-            val tree = gson.toJsonTree(data.rules).asJsonArray
-            val migrated = data.rules.mapIndexed { position, rule ->
-                val obj = tree.takeIf { it.size() > position }?.get(position)?.asJsonObject
-                var result = rule
-                if (obj?.has("dayEnabled") != true) result = result.copy(dayEnabled = true)
-                if (obj?.has("nightEnabled") != true) result = result.copy(nightEnabled = true)
-                result
+        var migrateFromV2 = false
+        val rules = if (file == null) emptyList() else runCatching {
+            file.inputStream().use { input ->
+                val json = HighlightPackageParser.readLimited(input, 8 * 1024 * 1024).toString(Charsets.UTF_8)
+                val data = requireNotNull(gson.fromJson(json, Index::class.java)) { "高亮规则索引为空" }
+                // 122423 写入过 version=2（附带夜间第二套外观字段）；兼容读入并规范化回 version=1。
+                require(data.version in 1..2) { "高亮规则索引格式不支持" }
+                migrateFromV2 = data.version == 2
+                validate(data.rules).sortedBy { it.sortOrder }
             }
-            if (migrated != data.rules) save(validate(migrated).sortedBy { it.sortOrder })
-            validate(migrated).sortedBy { it.sortOrder }
-        }
+        }.onFailure { error ->
+            // 索引损坏或未来版本绝不导致阅读页闪退：保留现场副本后降级为空库。
+            runCatching {
+                val broken = File(directory, "rules.json.unsupported-${System.currentTimeMillis()}")
+                file.copyTo(broken, overwrite = true)
+                file.delete()
+            }
+            io.legado.app.constant.AppLog.put("高亮规则索引无法读取，已备份原文件", error, true)
+        }.getOrDefault(emptyList())
         cached = rules
+        if (migrateFromV2) runCatching { save(rules) }
         return rules
     }
 
@@ -50,8 +53,7 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
     }
 
     @Synchronized
-    fun active(bookUrl: String, styled: Boolean, templateId: String = "",
-               night: Boolean = AppConfig.isNightTheme): List<HighlightRule> =
+    fun active(bookUrl: String, styled: Boolean, night: Boolean = false, templateId: String = ""): List<HighlightRule> =
         all().filter { it.appliesTo(bookUrl, styled, templateId, night) }
 
     @Synchronized
@@ -67,14 +69,25 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
                 continue
             }
             require(current.size < HighlightPackageParser.MAX_RULES) { "高亮规则数量超过上限" }
-            current.add(rule.copy(sortOrder = current.size))
-            added++
+            val existing = current.find { identity(it) == identity(rule) }
+            if (existing != null) {
+                // Same rule from a template bundle: merge template bindings instead of duplicating.
+                val merged = (existing.templateIds.orEmpty() + rule.templateIds.orEmpty()).distinct().ifEmpty { null }
+                current[current.indexOf(existing)] = existing.copy(
+                    templateIds = merged,
+                    dayEnabled = existing.dayEnabled || rule.dayEnabled,
+                    nightEnabled = existing.nightEnabled || rule.nightEnabled
+                ).let { it.copy(enabled = it.dayEnabled || it.nightEnabled) }
+            } else {
+                current.add(rule.copy(sortOrder = current.size))
+                added++
+            }
         }
         // Reject invalid metadata before importing any accompanying files.
         encodedIndex(current)
         if (pack.resources.isNotEmpty()) requireNotNull(sharedAssets) { "无法保存此规则附带的阅读素材" }.importAll(pack.resources)
         var assetsChanged = false
-        (pack.rules.mapNotNull { it.asset } + pack.rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
+        pack.rules.mapNotNull { it.asset }.distinct().forEach { id ->
             pack.assets[id]?.let { if (saveAsset(id, it)) assetsChanged = true }
         }
         if (added > 0) save(current)
@@ -82,45 +95,21 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         return ImportResult(added, duplicates, pack.warnings)
     }
 
-    /** Import rules bundled with a template, merging template bindings instead of duplicating rules. */
+    /** 阅读YU：导入模板包携带的高亮规则，自动与本库规则合并模板绑定。 */
     @Synchronized
-    fun importTemplateRules(rules: List<HighlightRule>, assets: Map<String, ByteArray>): Int {
-        validate(rules)
-        val current = all().toMutableList()
-        fun baseIdentity(rule: HighlightRule): String = gson.toJson(rule.copy(
-            id = "", enabled = true, sortOrder = 0, importWarning = "", sourceBookId = null, templateIds = null
-        ))
-        var added = 0
-        for (rule in rules) {
-            val identity = baseIdentity(rule)
-            val index = current.indexOfFirst { baseIdentity(it) == identity }
-            if (index >= 0) {
-                val existing = current[index]
-                val merged = (existing.templateIds.orEmpty() + rule.templateIds.orEmpty()).distinct().ifEmpty { null }
-                current[index] = existing.copy(templateIds = merged, enabled = existing.enabled || rule.enabled)
-            } else {
-                require(current.size < HighlightPackageParser.MAX_RULES) { "高亮规则数量超过上限" }
-                current.add(rule.copy(sortOrder = current.size))
-                added++
-            }
-        }
-        encodedIndex(current)
-        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
-            assets[id]?.let { saveAsset(id, it) }
-        }
-        save(current)
-        return added
-    }
+    fun importTemplateRules(rules: List<HighlightRule>, assets: Map<String, ByteArray>): Int =
+        importPackage(HighlightPackage(rules, assets)).added
 
     @Synchronized
     fun put(rule: HighlightRule) {
-        validate(listOf(rule))
+        val normalized = rule.copy(enabled = rule.dayEnabled || rule.nightEnabled)
+        validate(listOf(normalized))
         val rules = all().toMutableList()
-        val index = rules.indexOfFirst { it.id == rule.id }
+        val index = rules.indexOfFirst { it.id == normalized.id }
         if (index < 0) {
             require(rules.size < HighlightPackageParser.MAX_RULES)
-            rules.add(rule.copy(sortOrder = rules.size))
-        } else rules[index] = rule.copy(sortOrder = rules[index].sortOrder)
+            rules.add(normalized.copy(sortOrder = rules.size))
+        } else rules[index] = normalized.copy(sortOrder = rules[index].sortOrder)
         save(rules)
     }
 
@@ -173,7 +162,7 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         val rules = all()
         target.mkdirs()
         File(target, "rules.json").writeText(gson.toJson(Index(rules = rules)), Charsets.UTF_8)
-        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
+        rules.mapNotNull { it.asset }.distinct().forEach { id ->
             assetFile(id)?.let { source ->
                 val output = File(File(target, "assets"), id)
                 output.parentFile?.mkdirs()
@@ -187,14 +176,15 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         if (!File(source, "rules.json").isFile) return
         val restored = HighlightRuleStore(source)
         val rules = restored.all()
-        (rules.mapNotNull { it.asset } + rules.mapNotNull { it.nightAsset }).distinct().forEach { id ->
+        rules.mapNotNull { it.asset }.distinct().forEach { id ->
             restored.assetFile(id)?.let { saveAsset(id, it.readBytes()) }
         }
         save(rules)
     }
 
     private fun identity(rule: HighlightRule): String = gson.toJson(rule.copy(
-        id = "", enabled = true, sortOrder = 0, importWarning = "", sourceBookId = null
+        id = "", enabled = true, dayEnabled = true, nightEnabled = true,
+        sortOrder = 0, importWarning = "", sourceBookId = null, templateIds = null
     ))
 
     private fun saveAsset(id: String, bytes: ByteArray): Boolean {
@@ -235,20 +225,12 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
             text(rule.styleMode, 512)
             text(rule.styleCssText, 32768)
             text(rule.importWarning, 32768)
-            listOfNotNull(rule.dayColor, rule.nightColor).forEach { require(it.length <= 64) { "高亮颜色值过长" } }
-            rule.nightStyleCssText?.let { require(it.length <= 32768) { "夜间高亮样式过长" } }
             require(rule.asset == null || ReaderAssetReferences.validId(rule.asset)) { "高亮背景图片标识无效" }
-            require(rule.nightAsset == null || ReaderAssetReferences.validId(rule.nightAsset)) { "夜间高亮背景图片标识无效" }
-            rule.templateIds?.let { ids ->
-                require(ids.size <= 128) { "高亮规则绑定模板过多" }
-                ids.forEach { require(it.length <= 512) { "高亮规则模板标识过长" } }
-            }
-            require(rule.stretchMode == null || rule.stretchMode in setOf("", "stretch", "nineSlice", "tile", "original")) {
-                "高亮图片拉伸方式无效"
-            }
-            rule.nineSliceSpec?.let { require(it.length <= 128) { "九宫格切角参数过长" } }
             require(rule.imageWidth in 0..16384 && rule.imageHeight in 0..16384 &&
                 rule.imageWidth.toLong() * rule.imageHeight <= 32_000_000) { "高亮背景图片尺寸无效" }
+            rule.templateIds?.let { ids ->
+                require(ids.size <= 256 && ids.all { it.length <= 512 }) { "高亮规则绑定的模板过多或标识无效" }
+            }
             rule
         }
     }
