@@ -2,7 +2,7 @@
 
 <img src="docs/yu_icon.svg" width="128" height="128" alt="阅读YU 图标">
 
-# 阅读 YU
+# 阅读YU
 
 **雨落书页，安静阅读。**
 
@@ -13,7 +13,7 @@
 
 </div>
 
-阅读 YU 是基于 [阅读 Archive](https://github.com/rimvoid/legado)（源自 [Legado](https://github.com/gedoor/legado)）的个人定制分支，去掉了干扰阅读的 AI 入口，为外观管理补上搜索能力，并换上「雨落书页」新图标。
+阅读YU（阅读 3.0 / 开源阅读 Legado 定制版）是基于 [阅读 Archive](https://github.com/rimvoid/legado)（源自 [Legado](https://github.com/gedoor/legado)）的个人定制分支，去掉了干扰阅读的 AI 入口，为外观管理补上搜索能力，并换上「雨落书页」新图标。
 
 应用不内置任何书籍内容。你可以自行添加书源，也可以导入本地 TXT、EPUB 书籍。
 
@@ -59,7 +59,7 @@
 
 当前版本：`3.26.122600`，提供 arm64-v8a 与 armeabi-v7a 双架构安装包。
 
-> ⚠️ **安装前必读**：本分支签名与原版不同，**无法直接覆盖安装**。请先在原版 App 内导出一次完整备份（书架、书源、阅读进度），卸载原版后安装阅读 YU，再导入备份即可无缝衔接。
+> ⚠️ **安装前必读**：本分支签名与原版不同，**无法直接覆盖安装**。请先在原版 App 内导出一次完整备份（书架、书源、阅读进度），卸载原版后安装阅读YU，再导入备份即可无缝衔接。
 
 ---
 
