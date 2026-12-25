@@ -107,7 +107,7 @@ object EpubCoreProvider {
                 EpubReadableChapterPolicy.adjacentLogical(navigationChapters, index, direction)
             },
             closeAction = { synchronized(this) { release(holder) } },
-            chapterRevisionProvider = { HighlightRules.store.revision() +
+            chapterRevisionProvider = { HighlightRules.revision() +
                 "|assets:" + io.legado.app.help.reader.ReaderAssets.store.revision() }
         )
     }

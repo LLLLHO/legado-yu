@@ -5,6 +5,8 @@ import io.legado.app.model.localBook.epubcore.direct.EpubDirectLayoutMode
 import io.legado.app.model.localBook.epubcore.direct.EpubDirectSession
 import io.legado.app.model.localBook.epubcore.direct.TextReaderImageClickPolicy
 import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+import io.legado.app.help.config.AdvancedTitleConfig
+import io.legado.app.help.config.AdvancedTitlePackageManager
 import io.legado.app.help.config.AppConfig
 import org.json.JSONObject
 import splitties.init.appCtx
@@ -53,10 +55,18 @@ object EpubTemplateDocument {
         require(renderTimeoutMillis > 0)
         val template = requireNotNull(chapter.readerTemplate)
         val density = appCtx.resources.displayMetrics.density.coerceAtLeast(1f)
+        val advancedTitle = advancedTitleJson(chapter.title)
+        val effectiveTemplate = if (advancedTitle == null) template else template.copy(
+            javascript = template.javascript + "\n" + ADVANCED_TITLE_SCRIPT
+        )
         val init = JSONObject().apply {
             put("token", token)
             put("renderTimeoutMillis", renderTimeoutMillis)
-            put("template", JSONObject(template.toJson()))
+            put("template", JSONObject(effectiveTemplate.toJson()))
+            if (advancedTitle != null) {
+                put("advancedTitleJson", advancedTitle)
+                put("advancedTitleHeight", AdvancedTitleConfig.heightFactor)
+            }
             put("sourceHtml", requireNotNull(chapter.templateSourceHtml))
             put("plainText", chapter.plainText)
             put("baseUrl", chapter.baseUrl)
@@ -77,6 +87,38 @@ object EpubTemplateDocument {
             put("init", init)
         }.toString().replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
     }
+
+    /** 阅读YU：把当前选中的 Lottie 高级标题按章节名替换变量后注入 EPUB 渲染的标题区。 */
+    private fun advancedTitleJson(title: String): String? {
+        val raw = AdvancedTitlePackageManager.currentTemplate() ?: return null
+        val book = io.legado.app.model.ReadBook.book
+        val parts = AdvancedTitleConfig.split(title, book)
+        val variables = mapOf(
+            "title" to parts.title, "s1" to parts.s1, "s2" to parts.s2,
+            "bookName" to (book?.name.orEmpty()), "author" to (book?.author.orEmpty())
+        )
+        return AdvancedTitleConfig.replaceTemplateVariables(raw, variables)
+            .takeIf { AdvancedTitleConfig.hasRenderableLayers(it) }
+    }
+
+    private const val ADVANCED_TITLE_SCRIPT = """
+(function(){
+  try{
+    var init = window.__readerTemplateInit || {};
+    if(!init.advancedTitleJson || !window.lottie) return;
+    var host = document.querySelector('h2.reader-chapter-title, .reader-chapter-title, [data-reader-kind="title"]');
+    if(!host || !host.parentNode) return;
+    var box = document.createElement('div');
+    box.className = 'yu-advanced-title';
+    var vh = (init.viewport && init.viewport.height) || 600;
+    box.style.cssText = 'width:100%;height:' + Math.round(vh * ((init.advancedTitleHeight || 55) / 100)) +
+      'px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;';
+    host.parentNode.replaceChild(box, host);
+    window.lottie.loadAnimation({container:box, renderer:'svg', loop:false, autoplay:true,
+      animationData:JSON.parse(init.advancedTitleJson)});
+  }catch(e){}
+})();
+"""
 
     internal fun baseCss(config: EpubCoreLayoutConfig, density: Float): String {
         fun px(value: Number): String = String.format(Locale.ROOT, "%.3fpx", value.toFloat() / density)

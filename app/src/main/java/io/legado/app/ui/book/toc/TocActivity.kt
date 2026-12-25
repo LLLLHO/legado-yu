@@ -11,10 +11,12 @@ import io.legado.app.data.entities.Book
 import io.legado.app.data.entities.BookChapter
 import io.legado.app.data.entities.Bookmark
 import io.legado.app.databinding.ActivityChapterListBinding
+import io.legado.app.help.book.highlight.ReadMark
 import io.legado.app.help.book.isVideo
 import io.legado.app.model.ReadBook
 import io.legado.app.ui.about.AppLogDialog
 import io.legado.app.ui.book.bookmark.BookmarkDialog
+import io.legado.app.ui.book.read.ReadBookActivity
 import io.legado.app.ui.book.toc.rule.TxtTocRuleDialog
 import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.widget.dialog.WaitDialog
@@ -39,6 +41,10 @@ class TocActivity : VMBaseActivity<ActivityChapterListBinding, TocViewModel>(),
             when (it.requestCode) {
                 1 -> viewModel.saveBookmark(uri)
                 2 -> viewModel.saveBookmarkMd(uri)
+                3 -> viewModel.saveReadMarks(uri, "underline", false)
+                4 -> viewModel.saveReadMarks(uri, "underline", true)
+                5 -> viewModel.saveReadMarks(uri, "idea", false)
+                6 -> viewModel.saveReadMarks(uri, "idea", true)
             }
         }
     }
@@ -73,6 +79,19 @@ class TocActivity : VMBaseActivity<ActivityChapterListBinding, TocViewModel>(),
                 onExportBookmarkMd = {
                     exportDir.launch { requestCode = 2 }
                 },
+                onExportUnderline = {
+                    exportDir.launch { requestCode = 3 }
+                },
+                onExportUnderlineMd = {
+                    exportDir.launch { requestCode = 4 }
+                },
+                onExportIdea = {
+                    exportDir.launch { requestCode = 5 }
+                },
+                onExportIdeaMd = {
+                    exportDir.launch { requestCode = 6 }
+                },
+                onShareMark = ::shareMark,
                 onShowLog = {
                     showDialogFragment<AppLogDialog>()
                 }
@@ -117,6 +136,18 @@ class TocActivity : VMBaseActivity<ActivityChapterListBinding, TocViewModel>(),
 
     private fun editBookmark(bookmark: Bookmark, position: Int) {
         showDialogFragment(BookmarkDialog(bookmark, position))
+    }
+
+    /** 阅读YU：长按划线/想法后沿用正文选区的摘录分享模板。 */
+    private fun shareMark(mark: ReadMark) {
+        val text = if (mark.effectiveKind == "idea" && mark.note.isNotBlank()) {
+            "「${mark.quote}」\n\n想法：${mark.note}"
+        } else mark.quote
+        startActivity(Intent(this, ReadBookActivity::class.java)
+            .putExtra("bookUrl", viewModel.bookUrl)
+            .putExtra("shareNoteQuote", text)
+            .putExtra("shareNoteChapter", mark.chapterName)
+            .addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP))
     }
 
     private fun openChapter(book: Book, chapterList: List<BookChapter>, bookChapter: BookChapter) {

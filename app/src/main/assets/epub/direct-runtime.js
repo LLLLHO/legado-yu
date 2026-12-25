@@ -2831,6 +2831,17 @@
     if(document.hidden)finishEmbeddedTouch(null);
   },{passive:true});
   document.addEventListener('click',function(e){
+    var markEl=e.target&&e.target.closest?e.target.closest('[data-yu-mark-id]'):null;
+    var sel=window.getSelection&&window.getSelection();
+    if(markEl&&!(sel&&sel.toString())){
+      var markId=markEl.getAttribute('data-yu-mark-id');
+      var bridge=window.__LEGADO_BRIDGE__;
+      if(markId&&bridge&&typeof bridge.onReadMark==='function'){
+        e.preventDefault();e.stopPropagation();
+        bridge.onReadMark(activeToken,markId);
+        return;
+      }
+    }
     var inlineNote=inlineImageFootnoteTarget(e.target);
     if(inlineNote){e.preventDefault();e.stopPropagation();showInlineImageFootnote(inlineNote);return;}
     var image=textReaderImageTarget(e.target)||imageTarget(e.target);

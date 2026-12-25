@@ -284,6 +284,7 @@ abstract class BaseBookshelfFragment(layoutId: Int) : VMBaseFragment<BookshelfVi
                 initialValues = BookshelfConfigValues(
                     groupStyle = AppConfig.bookGroupStyle,
                     showUnread = AppConfig.showUnread,
+                    showReadProgress = AppConfig.showBookshelfReadProgress,
                     showLastUpdateTime = AppConfig.showLastUpdateTime,
                     showWaitUpCount = AppConfig.showWaitUpCount,
                     showFastScroller = AppConfig.showBookshelfFastScroller,
@@ -356,6 +357,10 @@ abstract class BaseBookshelfFragment(layoutId: Int) : VMBaseFragment<BookshelfVi
         }
         if (AppConfig.showUnread != values.showUnread) {
             AppConfig.showUnread = values.showUnread
+            refreshBookshelf = true
+        }
+        if (AppConfig.showBookshelfReadProgress != values.showReadProgress) {
+            AppConfig.showBookshelfReadProgress = values.showReadProgress
             refreshBookshelf = true
         }
         if (AppConfig.showLastUpdateTime != values.showLastUpdateTime) {

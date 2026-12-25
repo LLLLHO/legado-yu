@@ -27,7 +27,7 @@ class NativeHighlights(rules: List<HighlightRule>, palette: HighlightStyle.Palet
         .associateWith { ReaderAssets.typeface(it) }
     private fun typeface(style: Map<String, String>): Typeface? =
         ReaderAssetReferences.fontIds(style["font-family"].orEmpty()).firstNotNullOfOrNull { fonts[it] }
-    data class Run(val start: Int, val end: Int, val style: Map<String, String>)
+    data class Run(val start: Int, val end: Int, val style: Map<String, String>, val ruleIds: List<String> = emptyList())
     data class Prepared(val text: CharSequence, val runs: List<Run>, val metricsChanged: Boolean, val scale: Float)
 
     fun prepare(text: String, title: Boolean, paint: TextPaint): Prepared {
@@ -38,7 +38,7 @@ class NativeHighlights(rules: List<HighlightRule>, palette: HighlightStyle.Palet
             val active = matches.filter { it.start <= start && it.end >= end }
             if (active.isEmpty()) null else Run(start, end, buildMap {
                 active.forEach { putAll(styles[it.rule.id].orEmpty()) }
-            })
+            }, active.map { it.rule.id })
         }
         val spanned = SpannableStringBuilder(text)
         var changed = false
@@ -96,15 +96,18 @@ class NativeHighlights(rules: List<HighlightRule>, palette: HighlightStyle.Palet
             offset += (column as? TextBaseColumn)?.charData?.length ?: 1
             val run = prepared.runs.lastOrNull { start < it.end && offset > it.start }
             if (run == null || column !is TextBaseColumn) column
-            else decorate(column, run.style, paint)
+            else decorate(column, run.style, paint, run.ruleIds)
         }
     }
 
-    private fun decorate(column: TextBaseColumn, style: Map<String, String>, paint: TextPaint): BaseColumn {
+    private fun decorate(column: TextBaseColumn, style: Map<String, String>, paint: TextPaint,
+                         ruleIds: List<String>): BaseColumn {
         val old = column as? TextHtmlColumn
         if (old == null && column !is TextColumn) return column
         val fontStyle = fontStyle(style)
         val decoration = style["text-decoration-line"] ?: style["text-decoration"].orEmpty()
+        val isMark = ruleIds.any { it.startsWith("yu-mark-") }
+        val customUnderline = isMark && decoration.contains("underline")
         return TextHtmlColumn(
             start = column.start, end = column.end, charData = column.charData,
             mTextSize = old?.mTextSize ?: textSize(style, paint.textSize),
@@ -115,7 +118,12 @@ class NativeHighlights(rules: List<HighlightRule>, palette: HighlightStyle.Palet
             isUnderline = decoration.contains("underline") || old?.isUnderline == true,
             isStrikethrough = decoration.contains("line-through") || old?.isStrikethrough == true,
             backgroundColor = parseColor(style["background-color"]) ?: old?.backgroundColor,
-            htmlTypeface = typeface(style) ?: old?.htmlTypeface ?: paint.typeface
+            htmlTypeface = typeface(style) ?: old?.htmlTypeface ?: paint.typeface,
+            underlineStyle = if (customUnderline) style["text-decoration-style"] else null,
+            underlineColor = if (customUnderline) parseColor(style["text-decoration-color"]) else null,
+            readMarkId = ruleIds.firstNotNullOfOrNull { id ->
+                id.takeIf { it.startsWith("yu-mark-") }?.removePrefix("yu-mark-")
+            } ?: old?.readMarkId
         )
     }
 

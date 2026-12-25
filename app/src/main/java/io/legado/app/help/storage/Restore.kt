@@ -698,6 +698,9 @@ object Restore {
         io.legado.app.help.book.highlight.HighlightRules.store.restoreFrom(
             File(path, io.legado.app.help.book.highlight.HighlightRules.BACKUP_DIR)
         )
+        io.legado.app.help.book.highlight.ReadMarkStore.restoreFrom(
+            File(path, "readMarks")
+        )
         File(path, Backup.advancedTitlePackagesDirName)
             .takeIf { it.isDirectory }
             ?.let { sourceDir ->

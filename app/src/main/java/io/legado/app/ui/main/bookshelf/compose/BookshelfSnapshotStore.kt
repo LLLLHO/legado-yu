@@ -59,6 +59,7 @@ object BookshelfSnapshotStore {
             "margin=${AppConfig.bookshelfMargin}",
             "listStyle=${AppConfig.bookshelfListItemStyle}",
             "showUnread=${AppConfig.showUnread}",
+            "showReadProgress=${AppConfig.showBookshelfReadProgress}",
             "showLastUpdateTime=${AppConfig.showLastUpdateTime}",
             "groupTags=$groupTags",
             "hiddenTags=$hiddenTags",

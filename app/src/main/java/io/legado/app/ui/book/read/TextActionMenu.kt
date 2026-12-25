@@ -164,6 +164,8 @@ class TextActionMenu(private val context: Context, private val callBack: CallBac
         R.id.menu_replace -> ContentSelectConfig.ACTION_REPLACE
         R.id.menu_copy -> ContentSelectConfig.ACTION_COPY
         R.id.menu_bookmark -> ContentSelectConfig.ACTION_BOOKMARK
+        R.id.menu_underline -> ContentSelectConfig.ACTION_UNDERLINE
+        R.id.menu_idea -> ContentSelectConfig.ACTION_IDEA
         R.id.menu_aloud -> ContentSelectConfig.ACTION_ALOUD
         R.id.menu_dict -> ContentSelectConfig.ACTION_DICT
         R.id.menu_ask_ai -> ContentSelectConfig.ACTION_ASK_AI

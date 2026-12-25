@@ -12,7 +12,7 @@ data class HighlightRule(
     val isRegex: Boolean = false,
     val isMultiline: Boolean = false,
     val enabled: Boolean = true,
-    /** Orange-style day/night switches. Both default on for rules created before this feature. */
+    /** 阅读YU：只控制生效日夜间；样式仍为一套，没有夜间第二套外观。 */
     val dayEnabled: Boolean = true,
     val nightEnabled: Boolean = true,
     val sortOrder: Int = 0,
@@ -30,24 +30,14 @@ data class HighlightRule(
     val imageWidth: Int = 0,
     val imageHeight: Int = 0,
     val importWarning: String = "",
-    /** Simple day/night colors, independent of any raw CSS. Empty means follow the theme. */
-    val dayColor: String? = null,
-    val nightColor: String? = null,
-    /** Optional night-only CSS and background image overrides; empty means reuse day settings. */
-    val nightStyleCssText: String? = null,
-    val nightAsset: String? = null,
-    /** Empty means the rule applies to every template; otherwise only these template IDs. */
-    val templateIds: List<String>? = null,
-    /** "", "stretch", "nineSlice", "tile", "original". Empty keeps legacy auto geometry. */
-    val stretchMode: String? = null,
-    /** Explicit nine-slice source pixels: x1,y1,x2,y2 (optionally followed by width,height). */
-    val nineSliceSpec: String? = null
+    /** 阅读YU：为空表示适用于全部模板；否则仅随这些模板生效/导出。 */
+    val templateIds: List<String>? = null
 ) {
     fun displayName(): String = name.ifBlank { keyword.take(60).ifBlank { "标题高亮" } }
+    fun activeIn(night: Boolean): Boolean = enabled && (if (night) nightEnabled else dayEnabled)
     fun appliesTo(url: String, styled: Boolean, templateId: String = "", night: Boolean = false): Boolean =
-        enabled && (nightEnabled || !night) && (dayEnabled || night) &&
-        (global || bookUrl == url) && (!styled || applyToStyledBooks) &&
-        (templateIds.isNullOrEmpty() || templateId.isEmpty() || templateId in templateIds)
+        activeIn(night) && (global || bookUrl == url) && (!styled || applyToStyledBooks) &&
+            (templateIds.isNullOrEmpty() || templateId.isEmpty() || templateId in templateIds)
     fun dayNightLabel(): String = when {
         !enabled -> "已停用"
         dayEnabled && nightEnabled -> "日间 + 夜间"

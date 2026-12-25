@@ -78,6 +78,7 @@ private const val BOOKSHELF_PANEL_DISMISS_MS = BOOKSHELF_PANEL_ANIMATION_MS + 20
 data class BookshelfConfigValues(
     val groupStyle: Int,
     val showUnread: Boolean,
+    val showReadProgress: Boolean,
     val showLastUpdateTime: Boolean,
     val showWaitUpCount: Boolean,
     val showFastScroller: Boolean,
@@ -159,6 +160,7 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
     private var initialValues = BookshelfConfigValues(
         groupStyle = 0,
         showUnread = false,
+        showReadProgress = true,
         showLastUpdateTime = false,
         showWaitUpCount = false,
         showFastScroller = false,
@@ -378,6 +380,13 @@ private fun BookshelfConfigContent(
             summaryLabel = "未读",
             checked = values.showUnread,
             onCheckedChange = { onValuesChange(values.copy(showUnread = it)) }
+        ),
+        BookshelfSwitchItem(
+            key = "readProgress",
+            label = "显示阅读进度",
+            summaryLabel = "进度",
+            checked = values.showReadProgress,
+            onCheckedChange = { onValuesChange(values.copy(showReadProgress = it)) }
         ),
         BookshelfSwitchItem(
             key = "updateTime",

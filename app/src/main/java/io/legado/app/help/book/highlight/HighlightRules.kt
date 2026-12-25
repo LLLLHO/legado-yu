@@ -14,6 +14,8 @@ import java.util.Locale
 object HighlightRules {
     const val BACKUP_DIR = "highlightRules"
     val store by lazy { HighlightRuleStore(File(appCtx.filesDir, BACKUP_DIR), ReaderAssets.store) }
+    /** 高亮与划线共用同一份渲染缓存，划线变化也要让章节重新注入。 */
+    fun revision(): String = store.revision() + "|marks:" + ReadMarkStore.revision()
 
     fun palette(config: EpubCoreLayoutConfig? = null) = HighlightStyle.Palette(
         text = cssColor(config?.textPaint?.color ?: ReadBookConfig.textColor),
@@ -22,30 +24,18 @@ object HighlightRules {
         night = AppConfig.isNightTheme
     )
 
-    fun decorate(
-        html: String,
-        bookUrl: String,
-        styled: Boolean,
-        host: String,
-        config: EpubCoreLayoutConfig,
-        templateId: String = config.readerTemplate?.id.orEmpty()
-    ): String {
-        val colors = palette(config)
-        return HighlightDocument.apply(
-            html, store.active(bookUrl, styled, templateId, colors.night), colors
-        ) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
-    }
+    fun decorate(html: String, bookUrl: String, styled: Boolean, host: String, config: EpubCoreLayoutConfig): String =
+        HighlightDocument.apply(html, store.active(bookUrl, styled,
+            templateId = config.readerTemplate?.id.orEmpty(), night = AppConfig.isNightTheme), palette(config)) { id ->
+            EpubDirectSession.baseUrl("highlight-asset/" + id, host)
+        }
 
-    fun decorateTemplate(html: String, bookUrl: String, host: String, templateId: String = ""): String {
-        val colors = HighlightStyle.Palette(
+    fun decorateTemplate(html: String, bookUrl: String, host: String, templateId: String = ""): String =
+        HighlightDocument.apply(html, store.active(bookUrl, false, templateId = templateId,
+            night = AppConfig.isNightTheme), HighlightStyle.Palette(
             text = "var(--reader-text-color,#222)", accent = "var(--reader-accent,#555)",
-            background = "var(--reader-page-background,#fff)",
-            night = AppConfig.isNightTheme
-        )
-        return HighlightDocument.apply(
-            html, store.active(bookUrl, false, templateId, colors.night), colors
-        ) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
-    }
+            background = "var(--reader-page-background,#fff)"
+        )) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
 
     fun resource(path: String, headOnly: Boolean = false): EpubDirectResource? {
         if (!path.startsWith("highlight-asset/")) return null

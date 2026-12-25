@@ -26,6 +26,7 @@ import io.legado.app.help.book.highlight.HighlightMatcher
 import io.legado.app.help.book.highlight.HighlightRule
 import io.legado.app.help.book.highlight.HighlightRuleSearch
 import io.legado.app.help.book.highlight.HighlightRules
+import io.legado.app.help.config.AppConfig
 import io.legado.app.lib.theme.UiCorner
 import io.legado.app.lib.theme.accentColor
 import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
@@ -37,7 +38,6 @@ import io.legado.app.lib.theme.themeCardColorOrDefault
 import io.legado.app.lib.theme.themeMutedColorOrDefault
 import io.legado.app.lib.theme.uiTypeface
 import io.legado.app.model.ReadBook
-import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplateStore
 import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
 import io.legado.app.ui.widget.compose.showComposeConfirmDialog
@@ -183,7 +183,7 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
         importFile.launch {
             mode = HandleFileContract.FILE
             title = getString(R.string.highlight_rule_manage)
-            allowExtensions = arrayOf("red", "json")
+            allowExtensions = arrayOf("red")
         }
     }
 
@@ -208,32 +208,25 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
         val bindHint = getString(R.string.highlight_rule_bind_hint)
         work { withContext(Dispatchers.IO) {
             HighlightRules.store.update(rule.id) { current ->
-                if (!current.enabled) {
+                val active = current.activeIn(AppConfig.isNightTheme)
+                if (!active) {
                     HighlightMatcher.validationError(current)?.let { error(it) }
                     require(current.global || current.bookUrl != null) { bindHint }
                 }
-                current.copy(enabled = !current.enabled)
+                val next = !active
+                current.copy(enabled = next, dayEnabled = next, nightEnabled = next)
             }
         } }
     }
 
     private fun actions(rule: HighlightRule) {
         if (!canInteract) return
-        val labels = listOf(getString(R.string.edit), getString(R.string.highlight_rule_day_night),
-            getString(R.string.highlight_rule_scope), getString(R.string.export_str),
-            getString(R.string.highlight_rule_notice), getString(R.string.delete))
+        val labels = listOf(getString(R.string.edit), getString(R.string.highlight_rule_scope),
+            getString(R.string.export_str), getString(R.string.highlight_rule_notice), getString(R.string.delete))
         showComposeChoiceListDialog(rule.displayName(), labels) { index ->
             when (index) {
                 0 -> edit(rule)
-                1 -> showComposeChoiceListDialog(getString(R.string.highlight_rule_day_night),
-                    listOf("日间 + 夜间", "仅日间", "仅夜间", "日夜均不启用")) { mode ->
-                    work { withContext(Dispatchers.IO) {
-                        HighlightRules.store.update(rule.id) { current ->
-                            current.copy(dayEnabled = mode == 0 || mode == 1, nightEnabled = mode == 0 || mode == 2)
-                        }
-                    } }
-                }
-                2 -> showComposeChoiceListDialog(getString(R.string.highlight_rule_scope),
+                1 -> showComposeChoiceListDialog(getString(R.string.highlight_rule_scope),
                     listOf(getString(R.string.highlight_rule_global), getString(R.string.highlight_rule_this_book))) {
                     if (it == 1 && bookUrl == null) toastOnUi(R.string.highlight_rule_bind_hint)
                     else work { withContext(Dispatchers.IO) {
@@ -243,12 +236,12 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                         }
                     } }
                 }
-                3 -> exportRules(listOf(rule))
-                4 -> showComposeConfirmDialog(rule.displayName(),
+                2 -> exportRules(listOf(rule))
+                3 -> showComposeConfirmDialog(rule.displayName(),
                     listOfNotNull(rule.importWarning.takeIf { it.isNotBlank() }, HighlightMatcher.validationError(rule),
                         getString(R.string.highlight_rule_render_hint)).joinToString("\n\n"),
                     positiveText = getString(R.string.ok), showNegative = false, onPositive = {})
-                5 -> showComposeConfirmDialog(getString(R.string.delete), getString(R.string.sure_del) + "\n" + rule.displayName(),
+                4 -> showComposeConfirmDialog(getString(R.string.delete), getString(R.string.sure_del) + "\n" + rule.displayName(),
                     onPositive = { work { withContext(Dispatchers.IO) { HighlightRules.store.delete(rule.id) } } })
             }
         }
@@ -351,7 +344,7 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
         val visible = HighlightRuleSearch.filter(allRules, query)
         adapter.submit(visible)
         binding.tvSummary.text = if (query.isBlank()) getString(R.string.highlight_rule_summary,
-            allRules.size, allRules.count { it.enabled }) else
+            allRules.size, allRules.count { it.activeIn(AppConfig.isNightTheme) }) else
             getString(R.string.highlight_rule_search_summary, visible.size, allRules.size)
         binding.tvEmpty.visibility = if (visible.isEmpty()) View.VISIBLE else View.GONE
         binding.tvEmpty.setText(when {
@@ -427,12 +420,9 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                     rule.bookUrl == null -> getString(R.string.highlight_rule_unbound)
                     else -> getString(R.string.highlight_rule_other_book)
                 }
-                val templateLabel = rule.templateIds?.takeIf { it.isNotEmpty() }?.let { ids ->
-                    getString(R.string.highlight_rule_template) + "：" +
-                        ids.joinToString("、") { EpubReaderTemplateStore.resolve(it)?.name ?: it }
-                } ?: ""
-                tvInfo.text = listOf(rule.groupName, rule.dayNightLabel(), scope, templateLabel,
+                tvInfo.text = listOf(rule.groupName, scope, rule.dayNightLabel(),
                     if (rule.titleOnly) getString(R.string.highlight_rule_title) else "",
+                    if (rule.templateIds.isNullOrEmpty()) "" else getString(R.string.highlight_rule_template),
                     if (rule.importWarning.isNotBlank()) getString(R.string.highlight_rule_has_notice) else "")
                     .filter { it.isNotBlank() }.joinToString(" · ")
                 tvName.applyUiSectionTitleStyle(this@HighlightRuleManageActivity)
@@ -443,7 +433,7 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                         UiCorner.actionRadius(this@HighlightRuleManageActivity))
                     it.typeface = this@HighlightRuleManageActivity.uiTypeface()
                 }
-                btnApply.text = getString(if (rule.enabled) R.string.disable else R.string.enable)
+                btnApply.text = getString(if (rule.activeIn(AppConfig.isNightTheme)) R.string.disable else R.string.enable)
                 btnApply.setTextColor(accentColor)
                 btnEdit.text = getString(R.string.edit)
                 btnEdit.setTextColor(primaryTextColor)

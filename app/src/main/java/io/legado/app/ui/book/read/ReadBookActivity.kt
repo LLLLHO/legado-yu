@@ -171,6 +171,11 @@ import io.legado.app.ui.book.read.config.MoreConfigDialog
 import io.legado.app.ui.book.read.config.ParagraphRuleManageActivity
 import io.legado.app.ui.book.read.config.HighlightRuleManageActivity
 import io.legado.app.help.book.highlight.HighlightRules
+import io.legado.app.help.book.highlight.ReadMark
+import io.legado.app.help.book.highlight.ReadMarkStore
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
 import io.legado.app.ui.book.read.config.ParagraphRuleQuickDialog
 import io.legado.app.ui.book.read.config.ReadMenuCustomButtonEditActivity
 import io.legado.app.ui.book.read.config.ReadMenuButtonManageActivity
@@ -860,6 +865,7 @@ class ReadBookActivity : BaseReadBookActivity(),
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        consumeShareNoteExtra()
         val openReadAloudPanel = requestOpenReadAloudPanelFromIntent(intent)
         if (openReadAloudPanel &&
             BaseReadAloudService.isRun &&
@@ -916,12 +922,21 @@ class ReadBookActivity : BaseReadBookActivity(),
 
     private var highlightRulesRevision: String? = null
 
+    private fun consumeShareNoteExtra() {
+        val quote = intent.getStringExtra("shareNoteQuote") ?: return
+        val chapter = intent.getStringExtra("shareNoteChapter")
+        intent.removeExtra("shareNoteQuote")
+        intent.removeExtra("shareNoteChapter")
+        showShareNotePreviewOverlay(quote, chapter)
+    }
+
     @SuppressLint("UnspecifiedRegisterReceiverFlag")
     override fun onResume() {
         super.onResume()
+        consumeShareNoteExtra()
         val highlightBookUrl = ReadBook.book?.bookUrl
         lifecycleScope.launch {
-            val revision = withContext(IO) { HighlightRules.store.revision() }
+            val revision = withContext(IO) { HighlightRules.revision() }
             val changed = highlightRulesRevision?.let { it != revision } == true
             highlightRulesRevision = revision
             if (changed && isInitFinish && highlightBookUrl == ReadBook.book?.bookUrl) {
@@ -1622,6 +1637,62 @@ class ReadBookActivity : BaseReadBookActivity(),
                 return true
             }
 
+            R.id.menu_underline, R.id.menu_idea -> {
+                val created = createReadMark()
+                if (created == null) {
+                    toastOnUi(R.string.create_bookmark_error)
+                } else {
+                    val isIdea = itemId == R.id.menu_idea
+                    val type = if (isIdea) "idea" else "underline"
+                    val mark = created.copy(kind = type)
+                    val existing = ReadMarkStore.all(mark.bookUrl)
+                        .firstOrNull { it.quote == mark.quote && it.effectiveKind == type }
+                    if (isIdea) {
+                        showDialogFragment(
+                            io.legado.app.ui.widget.compose.ReadMarkComposeDialog.createIdea(
+                                quote = mark.quote,
+                                note = existing?.note.orEmpty(),
+                                canDelete = existing != null,
+                                onSave = { note ->
+                                    val saved = (existing ?: mark).copy(kind = "idea", note = note)
+                                    ReadMarkStore.put(saved)
+                                    toastOnUi(R.string.read_mark_idea_saved)
+                                    refreshContent()
+                                },
+                                onDelete = existing?.let { target -> {
+                                    ReadMarkStore.delete(target.id, mark.bookUrl)
+                                    toastOnUi(R.string.read_mark_removed)
+                                    refreshContent()
+                                } }
+                            )
+                        )
+                    } else {
+                        showDialogFragment(
+                            io.legado.app.ui.widget.compose.ReadMarkComposeDialog.createUnderline(
+                                quote = mark.quote,
+                                color = existing?.color ?: mark.color,
+                                style = existing?.style ?: mark.style,
+                                canDelete = existing != null,
+                                onSave = { color, style ->
+                                    this@ReadBookActivity.putPrefString(io.legado.app.constant.PreferKey.readMarkColor, color)
+                                    this@ReadBookActivity.putPrefString(io.legado.app.constant.PreferKey.readMarkStyle, style)
+                                    val saved = (existing ?: mark).copy(kind = "underline", color = color, style = style, note = "")
+                                    ReadMarkStore.put(saved)
+                                    toastOnUi(R.string.read_mark_saved)
+                                    refreshContent()
+                                },
+                                onDelete = existing?.let { target -> {
+                                    ReadMarkStore.delete(target.id, mark.bookUrl)
+                                    toastOnUi(R.string.read_mark_removed)
+                                    refreshContent()
+                                } }
+                            )
+                        )
+                    }
+                }
+                return true
+            }
+
             R.id.menu_replace -> {
                 if (!supportsReplaceRules()) return true
                 val scopes = arrayListOf<String>()
@@ -1732,10 +1803,10 @@ class ReadBookActivity : BaseReadBookActivity(),
     }
 
 
-    private fun showShareNotePreviewOverlay(selection: String) {
+    private fun showShareNotePreviewOverlay(selection: String, chapterName: String? = null) {
         val text = selection.trim()
         if (text.isBlank()) return
-        val payload = buildShareNotePayload(text)
+        val payload = buildShareNotePayload(text, chapterName)
         lifecycleScope.launch {
             val entries = runCatching {
                 withContext(IO) {
@@ -1762,7 +1833,7 @@ class ReadBookActivity : BaseReadBookActivity(),
         }
     }
 
-    private fun buildShareNotePayload(text: String): ShareNoteImageRenderer.Payload {
+    private fun buildShareNotePayload(text: String, chapterName: String? = null): ShareNoteImageRenderer.Payload {
         val book = ReadBook.book
         val now = Date()
         val goalConfig = ReadRecordWidgetStore.loadGoalConfig()
@@ -1795,7 +1866,7 @@ class ReadBookActivity : BaseReadBookActivity(),
             ),
             note = ShareNoteImageRenderer.Note(
                 createAt = DateFormat.getDateInstance().format(now),
-                sectionName = currentShareNoteChapterTitle(),
+                sectionName = chapterName?.takeIf { it.isNotBlank() } ?: currentShareNoteChapterTitle(),
                 description = text
             )
         )
@@ -5811,6 +5882,31 @@ class ReadBookActivity : BaseReadBookActivity(),
             }
             showDialogFragment(BookmarkDialog(bookmark))
         }
+    }
+
+    /** 阅读YU：按当前选中文字生成划线/想法记录，定位字段与书签一致。 */
+    private fun createReadMark(): ReadMark? {
+        val book = ReadBook.book ?: return null
+        val bookmark = if (epubCoreActive && binding.epubReadView.isDirectMode) {
+            createDirectEpubBookmark(selectedText)
+        } else {
+            binding.readView.curPage.createBookmark()
+        }
+        val quote = selectedText.ifBlank { bookmark?.bookText.orEmpty() }.trim()
+        if (quote.isBlank()) return null
+        val color = getPrefString(io.legado.app.constant.PreferKey.readMarkColor, ReadMark.COLORS.first())
+            ?.takeIf { it in ReadMark.COLORS } ?: ReadMark.COLORS.first()
+        val style = getPrefString(io.legado.app.constant.PreferKey.readMarkStyle, ReadMark.STYLES.first())
+            ?.takeIf { it in ReadMark.STYLES } ?: ReadMark.STYLES.first()
+        return ReadMark(
+            bookUrl = book.bookUrl,
+            chapterIndex = bookmark?.chapterIndex ?: ReadBook.durChapterIndex,
+            chapterPos = bookmark?.chapterPos ?: 0,
+            chapterName = bookmark?.chapterName.orEmpty(),
+            quote = quote,
+            color = color,
+            style = style
+        )
     }
 
     private fun createDirectEpubBookmark(text: String = ""): io.legado.app.data.entities.Bookmark? {

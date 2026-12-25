@@ -22,7 +22,9 @@ import io.legado.app.ui.config.compose.SettingChoiceSpec
 import io.legado.app.ui.config.compose.SettingPageSpec
 import io.legado.app.ui.config.compose.SettingSectionSpec
 import io.legado.app.ui.config.compose.SettingSwitchSpec
+import android.content.Intent
 import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.config.AdvancedTitleManageActivity
 import io.legado.app.ui.book.read.page.provider.ChapterProvider
 import io.legado.app.ui.widget.compose.showComposeNumberPickerDialog
 import io.legado.app.lib.theme.dialogSurfaceBackground
@@ -268,6 +270,15 @@ class MoreConfigDialog : BasePrefDialogFragment() {
                                 onClick = {
                                     ContentSelectMenuConfigDialog()
                                         .show(parentFragmentManager, "contentSelectMenuConfig")
+                                }
+                            ),
+                            // 阅读YU：EPUB 渲染下标题设置入口被跳过，这里给所有渲染模式补上高级标题入口。
+                            SettingActionSpec(
+                                key = "advancedTitleManageEntry",
+                                title = getString(R.string.advanced_title_manage),
+                                summary = "导入、编辑并应用 Lottie 章节高级标题",
+                                onClick = {
+                                    startActivity(Intent(requireContext(), AdvancedTitleManageActivity::class.java))
                                 }
                             ),
                             switch(

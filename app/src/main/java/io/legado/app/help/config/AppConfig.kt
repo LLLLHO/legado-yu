@@ -289,6 +289,13 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
             appCtx.putPrefBoolean(PreferKey.showUnread, value)
         }
 
+    /** 阅读YU：书架显示单本阅读进度条与百分比，默认开启。 */
+    var showBookshelfReadProgress: Boolean
+        get() = appCtx.getPrefBoolean("showBookshelfReadProgress", true)
+        set(value) {
+            appCtx.putPrefBoolean("showBookshelfReadProgress", value)
+        }
+
     var showLastUpdateTime: Boolean
         get() = appCtx.getPrefBoolean(PreferKey.showLastUpdateTime, false)
         set(value) {

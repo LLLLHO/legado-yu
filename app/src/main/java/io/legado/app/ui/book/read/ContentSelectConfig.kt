@@ -6,6 +6,8 @@ import io.legado.app.help.config.AiFeatureGate
 import io.legado.app.utils.GSON
 import io.legado.app.utils.getPrefString
 import io.legado.app.utils.getPrefStringSet
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.getPrefBoolean
 import io.legado.app.utils.putPrefString
 import java.net.URLEncoder
 
@@ -15,6 +17,8 @@ object ContentSelectConfig {
     const val ACTION_REPLACE = "replace"
     const val ACTION_COPY = "copy"
     const val ACTION_BOOKMARK = "bookmark"
+    const val ACTION_UNDERLINE = "underline"
+    const val ACTION_IDEA = "idea"
     const val ACTION_ALOUD = "aloud"
     const val ACTION_DICT = "dict"
     const val ACTION_ASK_AI = "ask_ai"
@@ -47,6 +51,8 @@ object ContentSelectConfig {
         ACTION_REPLACE,
         ACTION_COPY,
         ACTION_BOOKMARK,
+        ACTION_UNDERLINE,
+        ACTION_IDEA,
         ACTION_ALOUD,
         ACTION_DICT,
         ACTION_SHARE_IMAGE
@@ -142,11 +148,15 @@ object ContentSelectConfig {
             ?.filterNot { it in removedActionIds }
             ?.toSet()
             ?: return defaultActions
-        return if (saved == legacyDefaultActions || saved == defaultActionsBeforeShare) {
+        val normalized = if (saved == legacyDefaultActions || saved == defaultActionsBeforeShare) {
             defaultActions
-        } else {
-            saved
+        } else saved
+        // 阅读YU：给升级上来的老配置一次性补上「划线」「写想法」，之后仍可自行关闭。
+        if (!context.getPrefBoolean(PreferKey.contentSelectActionsV2, false)) {
+            context.putPrefBoolean(PreferKey.contentSelectActionsV2, true)
+            return normalized + ACTION_UNDERLINE + ACTION_IDEA
         }
+        return normalized
     }
 
     fun searchEngines(context: Context): List<SearchEngine> {

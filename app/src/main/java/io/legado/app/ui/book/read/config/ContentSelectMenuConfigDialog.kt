@@ -294,6 +294,8 @@ class ContentSelectMenuConfigDialog : ComposeDialogFragment() {
             ActionItem(ContentSelectConfig.ACTION_COPY, R.string.copy_text),
             ActionItem(ContentSelectConfig.ACTION_WEB_SEARCH, R.string.search),
             ActionItem(ContentSelectConfig.ACTION_BOOKMARK, R.string.bookmark),
+            ActionItem(ContentSelectConfig.ACTION_UNDERLINE, R.string.read_mark_underline),
+            ActionItem(ContentSelectConfig.ACTION_IDEA, R.string.read_mark_idea),
             ActionItem(ContentSelectConfig.ACTION_ALOUD, R.string.read_aloud),
             ActionItem(ContentSelectConfig.ACTION_DICT, R.string.dict),
             ActionItem(ContentSelectConfig.ACTION_SHARE_IMAGE, R.string.share)

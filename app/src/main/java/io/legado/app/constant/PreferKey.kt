@@ -443,4 +443,7 @@ object PreferKey {
     const val editAutoWrap = "editAutoWrap"
     const val editAutoComplete = "editAutoComplete"
     const val showBoardLine = "showBoardLine"
+    const val contentSelectActionsV2 = "contentSelectActionsV2"
+    const val readMarkColor = "readMarkColor"
+    const val readMarkStyle = "readMarkStyle"
 }
