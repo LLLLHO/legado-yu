@@ -10,7 +10,7 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 
 **雨落书页，安静阅读。**
 
-[![版本](https://img.shields.io/badge/version-3.26.122601-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
+[![版本](https://img.shields.io/badge/version-3.26.122613-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
 [![平台](https://img.shields.io/badge/platform-Android%208%2B-34A853?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
 [![许可证](https://img.shields.io/badge/license-GPL--3.0-orange?style=flat-square)](LICENSE)
 [![上游](https://img.shields.io/badge/forked%20from-rimvoid%2Flegado-blue?style=flat-square)](https://github.com/rimvoid/legado)
@@ -43,33 +43,23 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 ## 📝 最新版本更新内容
 
 <!-- LATEST_RELEASE_START -->
-> **v3.26.122601** · 2026-12-25 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122601/legado_app_3.26.122601_326122601.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
+> **v3.26.122613** · 2026-12-26 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122613/legado_app_3.26.122613_326122613.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
 
 **作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！**
-
-**【BUG多，别下！！】**
 【本版修复】
-- 修复：EPUB 渲染下新建的划线与想法看不到 —— 保存划线/想法后自动同步为高亮规则进入渲染引擎，此前已保存的旧记录打开章节时也会自动补齐；删除与备份恢复同步生效
-- 修复：阅读页右上角 ⋮ 菜单里缺少「高级标题管理」—— 现已在 ⋮ 菜单「高亮规则」下方直接加入，日间/夜间、EPUB 与原生渲染下均可打开
-- 修正：README 中「阅读工具箱」在线使用地址改为 https://llllho.github.io/reading-toolkit/
-【122600 起继承的全部功能】
-- 回退：高亮规则板块恢复原版阅读 Archive 实现，还原百分比九宫格气泡与 border-image-width:auto、原版编辑页与管理页；原生渲染的图片高亮回到原版状态，不再额外绘制
-- 新增：每条高亮规则可选「日间启用 / 夜间启用」（默认全天启用，样式仍为一套）；规则可绑定阅读模板，模板导出时可选「带高亮 / 不带高亮」
-- 新增：高亮编辑页「匹配内容」输入框底部加入四个常用正则预选（“...”、《...》、【...】、「...」），不会写正则也能轻松新建
-- 拆分：划线与想法改为两套独立记录，目录/书签页拆成「目录 / 书签 / 划线 / 想法」四标签；每条长按可分享，沿用正文选区的摘录分享模板；右上角 ⋮ 可导出划线/想法的 JSON 与 MD，随备份一起导出恢复
-- 显示：EPUB 与原生渲染下划线保存后立即显示；原生渲染按实线/虚线/波浪/双线与自选颜色绘制下划线；点击划线文字弹出想法（含整段划线）
-- 新增：书架布局设置增加「显示阅读进度」开关（默认开），网格封面底部细进度条、列表细条 + 百分比，未读隐藏
-- 新增：阅读页右上角 ⋮ 的「更多设置」中也可进入「高级标题管理」
-- 兼容：高亮规则索引兼容旧版 v2 格式并自动规范化回 v1，文件损坏时自动备份原文件不闪退
-【此前已稳定的基础改动】
-- 五处主题搜索（顶栏、底栏、封面图集、界面主题、应用主题），实时过滤、一键清空、日夜标签各自记忆关键词
-- AI 默认隐藏并保留一键开关：关于 → 阅读YU → 显示 AI 功能，重启生效；「外观与 AI」改名为「外观」
-- EPUB 渲染下恢复全文搜索与命中定位；长按换源弹出「单章换源 / 整书换源」
-- 修复主题包导入覆盖、编辑页夜间名称字色、首页封面偶尔残缺三处问题
-- 独立更新源：检查更新只认 LLLLHO/legado-yu 的正式 Release，不再误报上游旧包
-- 换上「雨落书页」新图标（YU = 雨）
-- 安装包约 44.9 MB：非调试发布构建，仅 arm64-v8a 与 armeabi-v7a 双架构，功能、界面、包名与签名不变
-配套网页工具「阅读工具箱」（不是 APK，打开链接即用）：https://llllho.github.io/reading-toolkit/ ，可制作 ARC 高亮与页面模板，导出的 readerTemplate.json 等模板文件可直接导入阅读YU。
+- 修复：EPUB 渲染下点击划线与想法打不开弹窗 —— 点击监听全局注册并改用动态 token，模板桥白名单补 `readMark`，点击可正常重新选色、编辑
+- 修复：想法高亮被高亮规则吞掉 —— 想法底色改为整段覆盖规则，规则命中的文字内套独立想法 span，只铺文字行底色、不改行高
+- 修复：划线/想法污染高亮规则列表、点击略卡 —— 不再写入用户规则库，改为单书增量同步；删除与备份恢复同步生效
+- 修复：原生排版下想法底色不显示 —— 直接按记录的字面量匹配绘制，绕开规则同步（原生划线按当前约定仍不显示）
+- 修复：选「无色」后那段文字点不开、自定义颜色不生效及点击自定义颜色崩溃 —— 无色保留透明可点范围但不绘制；取色回调绑定当前弹窗并修正 FragmentManager 归属
+- 修复：EPUB 渲染高级标题关不掉、章名堆字与模板报错 —— 移除 EPUB 渲染高级标题相关的全部注入、菜单入口、模板导出携带项与 lottie 资源，仅保留原生排版的高级标题
+- 修复：EPUB 渲染下右上角 ⋮ 菜单缺少「编辑内容」—— 已补上，打开、保存刷新、重置还原均可用
+- 修复：高亮规则列表卡片过高 —— 改为紧凑行，只保留「日间 / 夜间」两个独立开关，移除「随模板」按钮
+【本版新增 / 调整】
+- 新增：划线与想法选色增加「无色」（保留记录与目录定位，正文不绘制）和自定义颜色，自定义入口换成吸管图标
+- 调整：目录/书签页「划线 / 想法」卡片更紧凑 —— 颜色圆点与章名同行，想法原文斜体并加分割线，原文最多两行省略
+- 调整：高亮规则列表可直接切换「日间 / 夜间」启用状态（高级编辑页的模板绑定保留）
+- 调整：书架阅读进度条与阅读页全书进度同口径，未读时也显示 0%
 
 > ⚠️ 安装提醒：签名与原版不同，无法直接覆盖安装。请先导出书架/书源/进度备份，卸载原版后安装本包；已装 3.26.122400 及以上版本可直接覆盖升级。
 <!-- LATEST_RELEASE_END -->
@@ -81,7 +71,7 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 - **[GitHub Releases](https://github.com/LLLLHO/legado-yu/releases)** — 安装包与更新说明（应用内「检查更新」也读取这里）
 - **[上游阅读 Archive](https://github.com/rimvoid/legado)** — 原版项目，源码与功能来源
 
-当前版本：`3.26.122601`，提供 arm64-v8a 与 armeabi-v7a 双架构安装包。
+当前版本：`3.26.122613`，提供 arm64-v8a 与 armeabi-v7a 双架构安装包。
 
 > ⚠️ **安装前必读**：本分支签名与原版不同，**无法直接覆盖安装**。请先在原版 App 内导出一次完整备份（书架、书源、阅读进度），卸载原版后安装阅读YU，再导入备份即可无缝衔接。
 
