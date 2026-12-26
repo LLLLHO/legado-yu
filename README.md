@@ -6,6 +6,8 @@
 
 **作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！**
 
+forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；上游依次为 [Luoyacheng/legado-E](https://github.com/Luoyacheng/legado-E) → [gedoor/legado](https://github.com/gedoor/legado)）
+
 **雨落书页，安静阅读。**
 
 [![版本](https://img.shields.io/badge/version-3.26.122601-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
