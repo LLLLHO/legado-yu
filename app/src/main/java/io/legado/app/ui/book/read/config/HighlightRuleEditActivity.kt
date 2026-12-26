@@ -184,8 +184,9 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
         val templates = runCatching { EpubReaderTemplateStore.list() }.getOrDefault(emptyList())
         val labels = listOf(getString(R.string.highlight_rule_template_all)) + templates.map { it.name }
         val ids = listOf("") + templates.map { it.id }
-        val checked = if (templateIds.isEmpty()) setOf(0)
-        else templateIds.mapNotNull { id -> ids.indexOf(id).takeIf { it > 0 } }.toSet()
+        val effectiveIds = templateIds.takeIf { it != listOf(HighlightRule.NO_TEMPLATE) }.orEmpty()
+        val checked = if (effectiveIds.isEmpty()) setOf(0)
+        else effectiveIds.mapNotNull { id -> ids.indexOf(id).takeIf { it > 0 } }.toSet()
         showComposeMultiChoiceDialog(
             title = getString(R.string.highlight_rule_template),
             labels = labels,
@@ -204,7 +205,8 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
         binding.btnColor.text = getString(R.string.highlight_rule_option_label,
             getString(R.string.highlight_rule_color), colorLabels.getOrNull(colors.indexOf(rule.styleColorType)) ?: rule.styleColorType)
         val templateName = when {
-            templateIds.isEmpty() -> getString(R.string.highlight_rule_template_all)
+            templateIds == listOf(HighlightRule.NO_TEMPLATE) -> "不随模板"
+            templateIds.isNullOrEmpty() -> getString(R.string.highlight_rule_template_all)
             templateIds.size == 1 -> EpubReaderTemplateStore.resolve(templateIds.first())?.name ?: templateIds.first()
             else -> templateIds.size.toString() + " 个模板"
         }
@@ -347,9 +349,9 @@ class HighlightRuleEditActivity : BaseActivity<ActivityHighlightRuleEditBinding>
                             "color:${palette.text};background:${palette.background}}h2{font-size:1.15em}p{margin:.8em 0}")
                     document.body().appendElement("h2").text(title)
                     sample.lineSequence().forEach { document.body().appendElement("p").text(it) }
-                    HighlightDocument.apply(document.outerHtml(), listOf(value), palette) {
+                    HighlightDocument.apply(document.outerHtml(), listOf(value), palette, assetUrl = {
                         "https://highlight-preview.epub.local/highlight-asset/" + it
-                    }
+                    })
                 }
                 binding.preview.loadDataWithBaseURL("https://highlight-preview.epub.local/", html, "text/html", "UTF-8", null)
             } catch (error: Exception) {

@@ -1670,9 +1670,8 @@ class EpubDirectWebLayer @JvmOverloads constructor(
     fun clearSelection() {
         val hadSelection = selectionActive || currentWebView.hasLongPressSelectionGesture()
         selectionActive = false
-        // Ordinary navigation must not enqueue selection commands in the WebView.
-        if (!hadSelection) return
-        currentWebView.evaluateJavascript(CLEAR_SELECTION_SCRIPT, null)
+        // 选区可能仍残留在 WebView DOM 里（长按选词后），不清掉会挡住划线/想法的点击回调。
+        if (documentReady) currentWebView.evaluateJavascript(CLEAR_SELECTION_SCRIPT, null)
         post {
             resumePendingActivationAfterSelection()
             if (currentWebView.renderState.needsMetrics) scheduleRuntimeMetricsSync()
@@ -6911,7 +6910,6 @@ class EpubDirectWebLayer @JvmOverloads constructor(
                     "/__reader_template__/page-alignment.js" -> "epub/page-alignment.js"
                     "/__reader_template__/browser-flow.js" -> "epub/template-browser-flow.js"
                     "/__reader_template__/runtime.js" -> "epub/template-runtime.js"
-                    "/__reader_template__/lottie.js" -> "epub/vendor/lottie.min.js"
                     else -> return errorResponse(404, "Not Found")
                 }
                 return WebResourceResponse("application/javascript", "UTF-8", 200, "OK",
@@ -8299,7 +8297,27 @@ class EpubDirectWebLayer @JvmOverloads constructor(
                 velocityTracker?.recycle()
                 velocityTracker = null
             }
-            pendingTap?.let { (tapX, tapY) -> listener?.onTap(tapX, tapY) }
+            pendingTap?.let { (tapX, tapY) ->
+                // 阅读YU：原生单击兜底命中划线/想法。WebView 复用、长选区残留或
+                // click 事件被吞时仍能按点击位置打开对应编辑框。
+                if (preparedChapter?.readerTemplate == null && !selectionActive &&
+                    !longPressSelectionGesture && documentReady
+                ) {
+                    val scale = resources.displayMetrics.density.coerceAtLeast(1f)
+                    val x = tapX / scale
+                    val y = tapY / scale
+                    val script = "(function(){var e=document.elementFromPoint($x,$y);" +
+                        "var m=e&&e.closest&&e.closest('[data-yu-mark-id]');" +
+                        "return m?m.getAttribute('data-yu-mark-id'):'';})()"
+                    evaluateJavascript(script) { raw ->
+                        val id = raw?.trim()?.trim('"')?.takeIf { it.length in 1..128 }
+                        if (!id.isNullOrEmpty()) listener?.onReadMarkClicked(id)
+                        else listener?.onTap(tapX, tapY)
+                    }
+                } else {
+                    listener?.onTap(tapX, tapY)
+                }
+            }
             return handled
         }
 
@@ -8513,6 +8531,7 @@ class EpubDirectWebLayer @JvmOverloads constructor(
                     "sourceImage" -> delegate.onSourceImage(token, int("page"), long("revision"), string("imageId"), long("sequence"))
                     "image" -> delegate.onImage(token, string("url"))
                     "link" -> delegate.onLink(token, string("url"))
+                    "readMark" -> delegate.onReadMark(token, string("markId"))
                     "embeddedInteraction" -> delegate.onEmbeddedInteraction(token, long("interactionId"), p.get("active").asBoolean)
                 }
             }

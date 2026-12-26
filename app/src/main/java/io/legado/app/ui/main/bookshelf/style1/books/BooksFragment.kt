@@ -856,6 +856,7 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
             durChapterTitle = durChapterTitle,
             durChapterIndex = durChapterIndex,
             durChapterTime = durChapterTime,
+            durBookProgress = durBookProgress,
             canUpdate = canUpdate,
             order = order,
             readConfig = readConfig

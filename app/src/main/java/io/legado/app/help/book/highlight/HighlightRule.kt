@@ -33,6 +33,10 @@ data class HighlightRule(
     /** 阅读YU：为空表示适用于全部模板；否则仅随这些模板生效/导出。 */
     val templateIds: List<String>? = null
 ) {
+    /** 阅读YU：列表快捷「随模板」关闭时的占位标识，不绑定任何真实模板。 */
+    val followsTemplates: Boolean
+        get() = templateIds.isNullOrEmpty() || templateIds != listOf(NO_TEMPLATE)
+
     fun displayName(): String = name.ifBlank { keyword.take(60).ifBlank { "标题高亮" } }
     fun activeIn(night: Boolean): Boolean = enabled && (if (night) nightEnabled else dayEnabled)
     fun appliesTo(url: String, styled: Boolean, templateId: String = "", night: Boolean = false): Boolean =
@@ -44,6 +48,10 @@ data class HighlightRule(
         dayEnabled -> "仅日间"
         nightEnabled -> "仅夜间"
         else -> "日夜均未启用"
+    }
+
+    companion object {
+        const val NO_TEMPLATE = "__yu_no_template__"
     }
 }
 

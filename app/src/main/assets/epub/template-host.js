@@ -221,6 +221,8 @@
         imageId: message.imageId, sequence: message.sequence});
     } else if (message.type === 'link' || message.type === 'image') {
       nativeMessage(message.type, {url: message.url});
+    } else if (message.type === 'readMark') {
+      nativeMessage('readMark', {markId: message.markId});
     }
   });
   window.__legadoEpub = {
@@ -317,7 +319,6 @@
     (init.template.type === 'scroll' ? '' : '<script src="' + origin + '/__reader_template__/paged.js"></script>') +
     '<script src="' + origin + '/__reader_template__/source-map.js"></script>' +
     (init.template.type === 'scroll' ? '' : '<script src="' + origin + '/__reader_template__/browser-flow.js"></script>') +
-    (init.advancedTitleJson ? '<script src="' + origin + '/__reader_template__/lottie.js"></script>' : '') +
     '<script src="' + origin + '/__reader_template__/runtime.js"></script></body></html>';
   document.body.appendChild(frame);
   window.addEventListener('pagehide', function () { disposed = true; queued.length = 0; secret = ''; }, {once: true});

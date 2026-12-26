@@ -97,7 +97,6 @@ data class ReadMenuTitleBarActions(
     val onUpdateTocClick: () -> Unit,
     val onParagraphRuleClick: () -> Unit,
     val onHighlightRuleClick: () -> Unit,
-    val onAdvancedTitleManageClick: () -> Unit,
     val onEffectiveReplacesClick: () -> Unit,
     val onLogClick: () -> Unit,
     val onHelpClick: () -> Unit
@@ -237,7 +236,6 @@ fun ReadMenuTitleBar(
                             onUpdateTocClick = actions.onUpdateTocClick,
                             onParagraphRuleClick = actions.onParagraphRuleClick,
                             onHighlightRuleClick = actions.onHighlightRuleClick,
-                            onAdvancedTitleManageClick = actions.onAdvancedTitleManageClick,
                             onEffectiveReplacesClick = actions.onEffectiveReplacesClick,
                             onLogClick = actions.onLogClick,
                             onHelpClick = actions.onHelpClick
@@ -827,14 +825,13 @@ private fun buildOverflowActions(
     onUpdateTocClick: () -> Unit,
     onParagraphRuleClick: () -> Unit,
     onHighlightRuleClick: () -> Unit,
-    onAdvancedTitleManageClick: () -> Unit,
     onEffectiveReplacesClick: () -> Unit,
     onLogClick: () -> Unit,
     onHelpClick: () -> Unit
 ): List<ModernActionPopup.Action> {
     val actions = mutableListOf<ModernActionPopup.Action>()
     actions.add(ModernActionPopup.Action(title = "添加书签", invoke = onAddBookmarkClick))
-    if (!isEpub) actions.add(ModernActionPopup.Action(title = "编辑内容", invoke = onEditContentClick))
+    actions.add(ModernActionPopup.Action(title = "编辑内容", invoke = onEditContentClick))
     actions.add(ModernActionPopup.Action(title = "翻页动画", invoke = onPageAnimClick))
     actions.add(ModernActionPopup.Action(title = "菜单编辑", invoke = onMenuEditClick))
     if (!isLocalBook) {
@@ -874,7 +871,6 @@ private fun buildOverflowActions(
         actions.add(ModernActionPopup.Action(title = "段落规则", invoke = onParagraphRuleClick))
     }
     actions.add(ModernActionPopup.Action(title = "高亮规则", invoke = onHighlightRuleClick))
-    actions.add(ModernActionPopup.Action(title = "高级标题管理", invoke = onAdvancedTitleManageClick))
     if (!isEpub) actions.add(ModernActionPopup.Action(title = "起效的替换", invoke = onEffectiveReplacesClick))
     actions.add(ModernActionPopup.Action(title = "日志", invoke = onLogClick))
     actions.add(ModernActionPopup.Action(title = "帮助", invoke = onHelpClick))

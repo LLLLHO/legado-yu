@@ -16,10 +16,12 @@ import io.legado.app.utils.isContentScheme
 import splitties.init.appCtx
 import java.io.File
 import java.io.FileOutputStream
+import java.util.concurrent.atomic.AtomicLong
 
 object EpubCoreProvider {
 
     private const val MaxOpenSessions = 2
+    private val contentRevision = AtomicLong(0L)
     private val holders = LinkedHashMap<String, Holder>(4, 0.75f, true)
     private val retiredHolders = linkedSetOf<Holder>()
 
@@ -76,8 +78,11 @@ object EpubCoreProvider {
             resourceHost = holder.facade.directResourceHost(),
             chapterLoader = { chapterIndex, config ->
                 val persistedChapter = navigationChapters.firstOrNull { it.index == chapterIndex }
+                // 阅读YU：EPUB 渲染下「编辑内容」写入 BookHelp 缓存，优先用编辑后的纯文本渲染。
+                val overrideHtml = persistedChapter?.let { BookHelp.getContent(book, it) }
+                    ?.let(::editedChapterHtml)
                 val chapter = if (persistedChapter != null) {
-                    holder.facade.prepareDirectChapter(persistedChapter, config)
+                    holder.facade.prepareDirectChapter(persistedChapter, config, overrideHtml)
                 } else {
                     holder.facade.prepareDirectChapter(chapterIndex, config)
                 }
@@ -108,8 +113,31 @@ object EpubCoreProvider {
             },
             closeAction = { synchronized(this) { release(holder) } },
             chapterRevisionProvider = { HighlightRules.revision() +
-                "|assets:" + io.legado.app.help.reader.ReaderAssets.store.revision() }
+                "|assets:" + io.legado.app.help.reader.ReaderAssets.store.revision() +
+                "|content:" + contentRevision.get() }
         )
+    }
+
+    /** 阅读YU：章节正文被编辑或重置后，让 EPUB 阅读会话重新加载该章。 */
+    fun invalidateContent(bookUrl: String) {
+        contentRevision.incrementAndGet()
+        clear(bookUrl)
+    }
+
+    fun originalChapterText(book: Book, chapter: BookChapter): String? {
+        val holder = synchronized(this) { acquire(book) }
+        return try {
+            holder.facade.originalChapterText(chapter)
+        } finally {
+            synchronized(this) { release(holder) }
+        }
+    }
+
+    private fun editedChapterHtml(text: String): String {
+        val escaped = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        return escaped.split(Regex("\\r?\\n")).joinToString("") { line ->
+            if (line.isBlank()) "" else "<p>" + line.trim() + "</p>"
+        }.ifEmpty { "<p></p>" }
     }
 
     @Synchronized

@@ -13,11 +13,20 @@ import java.util.Locale
 
 object HighlightRules {
     const val BACKUP_DIR = "highlightRules"
+    private const val MARK_RULES_DIR = "readMarkHighlightRules"
     val store by lazy { HighlightRuleStore(File(appCtx.filesDir, BACKUP_DIR), ReaderAssets.store) }
+    /** 阅读YU：划线与想法专用的内部规则库，不出现在「高亮规则」管理页与规则包导出中。 */
+    val markStore by lazy { HighlightRuleStore(File(appCtx.filesDir, MARK_RULES_DIR), ReaderAssets.store) }
     /** 高亮与划线共用同一份渲染缓存，划线变化也要让章节重新注入。 */
     fun revision(): String {
-        ReadMarkStore.syncAllHighlightRules()
-        return store.revision() + "|marks:" + ReadMarkStore.revision()
+        ReadMarkStore.ensureSynced()
+        return store.revision() + "|markRules:" + markStore.revision() + "|marks:" + ReadMarkStore.revision()
+    }
+
+    /** 渲染时合并用户高亮规则与划线/想法规则；管理页只读 store。 */
+    fun active(bookUrl: String, styled: Boolean, night: Boolean = false, templateId: String = ""): List<HighlightRule> {
+        ReadMarkStore.ensureSynced()
+        return store.active(bookUrl, styled, night, templateId) + markStore.active(bookUrl, styled, night, templateId)
     }
 
     fun palette(config: EpubCoreLayoutConfig? = null) = HighlightStyle.Palette(
@@ -27,18 +36,28 @@ object HighlightRules {
         night = AppConfig.isNightTheme
     )
 
+    /** 阅读YU：EPUB/模板渲染时想法完全跳过高亮规则，改由独立想法层直接着色。 */
+    private fun renderingRules(bookUrl: String, styled: Boolean, night: Boolean, templateId: String): List<HighlightRule> =
+        active(bookUrl, styled, night, templateId).filterNot { it.styleMode == ReadMark.IDEA_STYLE_MODE }
+
     fun decorate(html: String, bookUrl: String, styled: Boolean, host: String, config: EpubCoreLayoutConfig): String =
-        HighlightDocument.apply(html, store.active(bookUrl, styled,
-            templateId = config.readerTemplate?.id.orEmpty(), night = AppConfig.isNightTheme), palette(config)) { id ->
-            EpubDirectSession.baseUrl("highlight-asset/" + id, host)
-        }
+        HighlightDocument.apply(html,
+            renderingRules(bookUrl, styled, AppConfig.isNightTheme, config.readerTemplate?.id.orEmpty()),
+            palette(config),
+            { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) },
+            ideas = ReadMarkStore.all(bookUrl)
+        )
 
     fun decorateTemplate(html: String, bookUrl: String, host: String, templateId: String = ""): String =
-        HighlightDocument.apply(html, store.active(bookUrl, false, templateId = templateId,
-            night = AppConfig.isNightTheme), HighlightStyle.Palette(
-            text = "var(--reader-text-color,#222)", accent = "var(--reader-accent,#555)",
-            background = "var(--reader-page-background,#fff)"
-        )) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
+        HighlightDocument.apply(html,
+            renderingRules(bookUrl, false, AppConfig.isNightTheme, templateId),
+            HighlightStyle.Palette(
+                text = "var(--reader-text-color,#222)", accent = "var(--reader-accent,#555)",
+                background = "var(--reader-page-background,#fff)"
+            ),
+            { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) },
+            ideas = ReadMarkStore.all(bookUrl)
+        )
 
     fun resource(path: String, headOnly: Boolean = false): EpubDirectResource? {
         if (!path.startsWith("highlight-asset/")) return null

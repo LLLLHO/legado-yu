@@ -137,7 +137,8 @@ class TextChapterLayout(
 
     private val nativeHighlights by lazy {
         val colors = HighlightRules.palette()
-        NativeHighlights(HighlightRules.store.active(book.bookUrl, book.isEpub, night = colors.night), colors)
+        NativeHighlights(HighlightRules.store.active(book.bookUrl, book.isEpub, night = colors.night), colors,
+            io.legado.app.help.book.highlight.ReadMarkStore.all(book.bookUrl))
     }
     private val directText = !book.isEpub && book.usesDirectReader
     private val paragraphIndent = if (directText) "" else ReadBookConfig.paragraphIndent

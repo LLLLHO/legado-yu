@@ -100,7 +100,7 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
     fun importTemplateRules(rules: List<HighlightRule>, assets: Map<String, ByteArray>): Int =
         importPackage(HighlightPackage(rules, assets)).added
 
-    /** 阅读YU：把划线与想法同步成高亮引擎规则，只替换 yu-mark-* 条目。 */
+    /** 阅读YU：划线与想法同步成高亮引擎规则，只替换 yu-mark-* 条目。 */
     @Synchronized
     fun replaceMarkRules(markRules: List<HighlightRule>) {
         val current = all()
@@ -108,6 +108,26 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         val room = (HighlightPackageParser.MAX_RULES - others.size).coerceAtLeast(0)
         val merged = others + markRules.take(room)
         if (merged != current) save(merged)
+    }
+
+    /** 阅读YU：只替换单本书的 yu-mark-* 内部规则，避免点击划线时全量重写。 */
+    @Synchronized
+    fun replaceBookMarkRules(bookUrl: String, markRules: List<HighlightRule>) {
+        val current = all()
+        val others = current.filterNot { it.id.startsWith("yu-mark-") && it.bookUrl == bookUrl }
+        val room = (HighlightPackageParser.MAX_RULES - others.size).coerceAtLeast(0)
+        val merged = others + markRules.take(room)
+        if (merged != current) save(merged)
+    }
+
+    /** 阅读YU：清理旧版写进用户高亮规则库的 yu-mark-* 条目，避免污染管理页与规则包导出。 */
+    @Synchronized
+    fun pruneMarkRules(): Boolean {
+        val current = all()
+        val kept = current.filterNot { it.id.startsWith("yu-mark-") }
+        if (kept.size == current.size) return false
+        save(kept)
+        return true
     }
 
     @Synchronized

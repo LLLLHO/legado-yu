@@ -43,7 +43,6 @@ import io.legado.app.help.CacheManager
 import io.legado.app.help.book.isEpub
 import io.legado.app.help.book.highlight.HighlightRule
 import io.legado.app.help.book.highlight.HighlightRules
-import io.legado.app.help.config.AdvancedTitlePackageManager
 import io.legado.app.help.config.ReadBookConfig
 import io.legado.app.help.reader.ReaderAssets
 import io.legado.app.help.reader.ReaderTemplateAssetStyle
@@ -52,7 +51,6 @@ import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
 import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplatePackages
 import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplateStore
 import io.legado.app.model.localBook.epubcore.template.ReaderTemplateOperationQueue
-import io.legado.app.model.localBook.epubcore.template.TemplateAdvancedTitleBundle
 import io.legado.app.model.localBook.epubcore.template.TemplateHighlightBundle
 import io.legado.app.ui.code.CodeEditActivity
 import io.legado.app.ui.file.HandleFileContract
@@ -122,13 +120,10 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
                 }
                 notifySelectionChange(previousId)
                 model.refresh()
-                val extra = buildList {
-                    if (result.importedHighlightRules > 0) add(getString(R.string.highlight_rule_imported_with_highlights,
-                        result.importedHighlightRules))
-                    if (result.importedAdvancedTitle.isNotBlank()) add(getString(R.string.reader_template_imported_with_advanced_title,
-                        result.importedAdvancedTitle))
-                }
-                model.message = if (extra.isEmpty()) importedMessage else importedMessage + "\n" + extra.joinToString("\n")
+                model.message = if (result.importedHighlightRules > 0)
+                    importedMessage + "\n" + getString(R.string.highlight_rule_imported_with_highlights,
+                        result.importedHighlightRules)
+                else importedMessage
             }
         }
     }
@@ -428,41 +423,21 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
     private fun exportPackage(template: EpubReaderTemplate?) {
         if (model.busy) return
         if (template == null) {
-            exportPackageNow(null, null, null)
+            exportPackageNow(null, null)
             return
         }
         val rules = runCatching {
             HighlightRules.store.all().filter { it.templateIds.isNullOrEmpty() || template.id in it.templateIds }
         }.getOrDefault(emptyList())
-        // 阅读YU：导出时读取当前启用中的 Lottie 高级标题，让用户勾选是否一并携带。
-        lifecycleScope.launch {
-            val titleBundle = withContext(Dispatchers.IO) {
-                runCatching {
-                    val json = AdvancedTitlePackageManager.currentTemplate()
-                    if (json.isNullOrBlank()) null else {
-                        val activeId = AdvancedTitlePackageManager.activeId()
-                        val name = AdvancedTitlePackageManager.loadEntries()
-                            .firstOrNull { it.id == activeId }?.name.orEmpty().ifBlank { "高级标题" }
-                        TemplateAdvancedTitleBundle(name, json)
-                    }
-                }.getOrNull()
-            }
-            if (!isAdded) return@launch
-            val labels = listOf(
+        showComposeChoiceListDialog(
+            title = getString(R.string.reader_template_export),
+            labels = listOf(
                 getString(R.string.highlight_rule_export_with_highlights, rules.size),
-                getString(R.string.reader_template_export_with_advanced_title, titleBundle?.name.orEmpty())
+                getString(R.string.highlight_rule_export_without_highlights)
             )
-            val checked = setOfNotNull(0.takeIf { rules.isNotEmpty() }, 1.takeIf { titleBundle != null })
-            showComposeMultiChoiceDialog(
-                title = getString(R.string.reader_template_export),
-                labels = labels,
-                checkedIndices = checked
-            ) { selected ->
-                val bundle = if (selected.getOrNull(0) == true && rules.isNotEmpty())
-                    buildHighlightBundle(template.id, rules) else null
-                val advancedTitle = if (selected.getOrNull(1) == true) titleBundle else null
-                exportPackageNow(template, bundle, advancedTitle)
-            }
+        ) { index ->
+            val bundle = if (index == 0 && rules.isNotEmpty()) buildHighlightBundle(template.id, rules) else null
+            exportPackageNow(template, bundle)
         }
     }
 
@@ -476,8 +451,7 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
         return TemplateHighlightBundle(templateId, rules, assets)
     }
 
-    private fun exportPackageNow(template: EpubReaderTemplate?, highlights: TemplateHighlightBundle?,
-                                 advancedTitle: TemplateAdvancedTitleBundle? = null) {
+    private fun exportPackageNow(template: EpubReaderTemplate?, highlights: TemplateHighlightBundle?) {
         val cacheDir = requireContext().cacheDir
         val name = if (template == null) getString(R.string.reader_template_backup_file_name) else {
             template.name.trim().ifBlank { "reader-template" }
@@ -491,7 +465,7 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
                         prepared = it
                         it.outputStream().use { output ->
                             if (template == null) EpubReaderTemplatePackages.exportBackup(output)
-                            else EpubReaderTemplatePackages.exportTemplate(template.id, output, highlights, advancedTitle)
+                            else EpubReaderTemplatePackages.exportTemplate(template.id, output, highlights)
                         }
                     }
                 }

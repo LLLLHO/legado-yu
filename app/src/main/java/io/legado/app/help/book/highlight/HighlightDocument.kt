@@ -1,6 +1,7 @@
 package io.legado.app.help.book.highlight
 
 import org.jsoup.Jsoup
+import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
 import org.jsoup.nodes.Node
 import org.jsoup.nodes.TextNode
@@ -12,53 +13,40 @@ object HighlightDocument {
     private val excluded = setOf("script", "style", "noscript", "template", "svg", "math",
         "rt", "rp", "textarea", "iframe", "object", "audio", "video")
     private data class Block(val parent: Element, val nodes: List<Node>, val text: String, val start: Int, val title: Boolean)
+    private data class IdeaPaint(val start: Int, val end: Int, val mark: ReadMark)
 
     fun apply(
         html: String,
         rules: List<HighlightRule>,
         palette: HighlightStyle.Palette = HighlightStyle.Palette(),
-        assetUrl: (String) -> String
+        assetUrl: (String) -> String,
+        ideas: List<ReadMark> = emptyList()
     ): String {
-        if (rules.none { it.enabled }) return html
+        // 想法底色与用户高亮规则分开渲染，想法不会被转成规则，也不生成规则 CSS。
+        val activeRules = rules.filter { it.enabled && it.styleMode != ReadMark.IDEA_STYLE_MODE }
+        if (activeRules.isEmpty() && ideas.isEmpty()) return html
         val document = Jsoup.parse(html)
         if (document.getElementById("legado-reeden-highlight-style") != null) return html
         document.outputSettings().prettyPrint(false)
         val blocks = arrayListOf<Block>()
         val chapterText = StringBuilder()
-        fun collect(parent: Element, depth: Int) {
-            if (parent.normalName() in excluded || depth > 128 || chapterText.length > 2 * 1024 * 1024) return
-            val inline = arrayListOf<Node>()
-            fun flush() {
-                if (inline.isEmpty()) return
-                val text = inline.joinToString("") { visibleText(it) }
-                if (text.isNotBlank()) {
-                    if (chapterText.isNotEmpty()) chapterText.append('\n')
-                    val title = parent.normalName() in setOf("h1", "h2", "h3", "h4", "h5", "h6") ||
-                        parent.attr("data-reader-kind") == "title" || parent.hasClass("reader-chapter-title")
-                    blocks.add(Block(parent, inline.toList(), text, chapterText.length, title))
-                    chapterText.append(text)
-                }
-                inline.clear()
-            }
-            parent.childNodes().forEach { node ->
-                if (node is Element && node.isBlock && node.normalName() !in excluded) {
-                    flush()
-                    collect(node, depth + 1)
-                } else inline.add(node)
-            }
-            flush()
-        }
-        collect(document.body(), 0)
+        collectBlocks(document.body(), blocks, chapterText)
         if (chapterText.length > 2 * 1024 * 1024) return html
-        val allMatches = HighlightMatcher(rules.filterNot { it.titleOnly }).matches(chapterText.toString())
-        val titles = HighlightMatcher(rules.filter { it.titleOnly })
+        val fullText = chapterText.toString()
+        val allMatches = HighlightMatcher(activeRules.filterNot { it.titleOnly }).matches(fullText)
+        // 阅读YU：想法浅色底直接覆盖整个想法范围（包括高亮规则命中的字）；
+        // 只铺背景色、不加内外边距，因此不会造成行高差，和下划线一样是纯绘制层。
+        val ideaPaints = ideaPaintRanges(fullText, ideas)
+        var changed = false
+        if (activeRules.isNotEmpty() || ideaPaints.isNotEmpty()) {
+        val titles = HighlightMatcher(activeRules.filter { it.titleOnly })
         val used = hashSetOf<String>()
         val order = rules.withIndex().associate { it.value.id to it.index }
         val classes = rules.mapIndexed { index, rule -> rule.id to "legado-highlight-" + index }.toMap()
         // 划线与想法都通过高亮引擎呈现；想法优先响应点击，保证写了想法后能点开。
         val markIds = rules.mapNotNull { rule ->
             rule.id.takeIf { it.startsWith("yu-mark-") }?.removePrefix("yu-mark-")
-                ?.let { rule.id to Pair(it, rule.name == "想法") }
+                ?.let { rule.id to Pair(it, rule.styleMode == ReadMark.IDEA_STYLE_MODE || rule.name == "想法") }
         }.toMap()
         fun markAttr(ids: List<String>): String? =
             ids.mapNotNull { markIds[it] }.maxByOrNull { it.second }?.first
@@ -73,7 +61,12 @@ object HighlightDocument {
                 it.copy(start = maxOf(0, it.start - block.start), end = minOf(block.text.length, it.end - block.start))
             } + if (block.title) titles.matches(block.text, true) else emptyList())
                 .sortedBy { order[it.rule.id] }
-            if (matches.isEmpty()) continue
+            val localIdeas = ideaPaints.filter {
+                it.start < block.start + block.text.length && it.end > block.start
+            }.map {
+                it.copy(start = maxOf(0, it.start - block.start), end = minOf(block.text.length, it.end - block.start))
+            }
+            if (matches.isEmpty() && localIdeas.isEmpty()) continue
             matches.forEach { used.add(it.rule.id) }
             val whole = matches.filter { it.start == 0 && it.end == block.text.length }
             // One background for a complete paragraph/title, including its nested emphasis.
@@ -81,12 +74,13 @@ object HighlightDocument {
             val inlineStyle = matches.any {
                 Regex("\\bdisplay\\s*:\\s*inline\\b", RegexOption.IGNORE_CASE).containsMatchIn(it.rule.styleCssText)
             }
-            if (entireParent && !inlineStyle && matches.all { it in whole }) {
+            if (localIdeas.isEmpty() && entireParent && !inlineStyle && matches.all { it in whole }) {
                 whole.forEach { block.parent.addClass(classes.getValue(it.rule.id)) }
                 markAttr(whole.map { it.rule.id })?.let { block.parent.attr("data-yu-mark-id", it) }
                 continue
             }
-            val cuts = (listOf(0, block.text.length) + matches.flatMap { listOf(it.start, it.end) }).distinct().sorted()
+            val cuts = (listOf(0, block.text.length) + matches.flatMap { listOf(it.start, it.end) } +
+                localIdeas.flatMap { listOf(it.start, it.end) }).distinct().sorted()
             val originals = block.nodes.map { it.clone() }
             val seenIds = hashSetOf<String>()
             val replacement = arrayListOf<Node>()
@@ -106,6 +100,18 @@ object HighlightDocument {
                 val end = cuts[index + 1]
                 val active = activeParts[index]
                 if (active.isEmpty()) {
+                    val idea = localIdeas.filter { it.start <= start && it.end >= end }
+                        .maxByOrNull { it.mark.createdAt }
+                    if (idea != null) {
+                        // 独立想法层：不套任何高亮规则类名，纯背景色不改变行高。
+                        val span = Element("span").addClass("yu-idea-mark")
+                            .attr("data-yu-idea-layer", "true")
+                            .attr("data-yu-mark-id", idea.mark.id)
+                            .attr("style", "display:inline;background-color:${ReadMark.ideaBackground(idea.mark.color)}!important;")
+                        slice(originals, start, end, block.text.length, seenIds).forEach(span::appendChild)
+                        replacement.add(span)
+                        continue
+                    }
                     var leadingEnd = start
                     var trailingStart = end
                     if (gapAfter.getOrNull(index - 1) == true) {
@@ -137,10 +143,29 @@ object HighlightDocument {
                     }
                 }
                 else {
+                    val idea = localIdeas.filter { it.start <= start && it.end >= end }
+                        .maxByOrNull { it.mark.createdAt }
                     val span = Element("span").attr("data-legado-highlight", "true")
-                    active.forEach { span.addClass(classes.getValue(it.rule.id)) }
-                    markAttr(active.map { it.rule.id })?.let { span.attr("data-yu-mark-id", it) }
-                    slice(originals, start, end, block.text.length, seenIds).forEach(span::appendChild)
+                    val outer = active.filterNot { it.rule.styleMode == ReadMark.IDEA_STYLE_MODE }
+                    val ideaLayers = active.filter { it.rule.styleMode == ReadMark.IDEA_STYLE_MODE }
+                    val content = slice(originals, start, end, block.text.length, seenIds)
+                    // 阅读YU：外层保留高亮规则装饰，内层想法底色整段铺在规则背景之上；
+                    // 内层只有 background-color 与 display:inline，不产生任何高度差。
+                    outer.forEach { span.addClass(classes.getValue(it.rule.id)) }
+                    val inner = Element("span")
+                    if (idea != null) {
+                        inner.addClass("yu-idea-mark").attr("data-yu-idea-layer", "true")
+                            .attr("style", "display:inline;background-color:${ReadMark.ideaBackground(idea.mark.color)}!important;")
+                    }
+                    ideaLayers.forEach { inner.addClass(classes.getValue(it.rule.id)) }
+                    if (inner.classNames().isEmpty() && inner.attr("data-yu-idea-layer").isEmpty()) {
+                        content.forEach(span::appendChild)
+                    } else {
+                        content.forEach(inner::appendChild)
+                        span.appendChild(inner)
+                    }
+                    (idea?.mark?.id ?: markAttr(active.map { it.rule.id }))
+                        ?.let { span.attr("data-yu-mark-id", it) }
                     val artwork = artworkParts[index]
                     if (artwork.isEmpty()) replacement.add(span)
                     else {
@@ -189,7 +214,8 @@ object HighlightDocument {
             }
             block.nodes.forEach(Node::remove)
         }
-        if (used.isEmpty()) return html
+        changed = used.isNotEmpty() || ideaPaints.isNotEmpty()
+        if (used.isNotEmpty()) {
         // CSS order is the management order, independent of which paragraph first matched a rule.
         val css = rules.filter { it.id in used }.joinToString("\n") { rule ->
             val selector = "." + classes.getValue(rule.id)
@@ -218,7 +244,86 @@ object HighlightDocument {
                     // space inherits word-spacing with a zero-width font.
                     "[data-legado-highlight-gap]::before{content:' ';font-size:0!important;" +
                     "line-height:0!important;letter-spacing:0!important;word-spacing:inherit!important;white-space:normal!important;}")
-        return document.outerHtml()
+        }
+        }
+        return if (changed) document.outerHtml() else html
+    }
+
+    private fun collectBlocks(root: Element, blocks: MutableList<Block>, chapterText: StringBuilder) {
+        fun collect(parent: Element, depth: Int) {
+            if (parent.normalName() in excluded || depth > 128 || chapterText.length > 2 * 1024 * 1024) return
+            val inline = arrayListOf<Node>()
+            fun flush() {
+                if (inline.isEmpty()) return
+                val text = inline.joinToString("") { visibleText(it) }
+                if (text.isNotBlank()) {
+                    if (chapterText.isNotEmpty()) chapterText.append('\n')
+                    val title = parent.normalName() in setOf("h1", "h2", "h3", "h4", "h5", "h6") ||
+                        parent.attr("data-reader-kind") == "title" || parent.hasClass("reader-chapter-title")
+                    blocks.add(Block(parent, inline.toList(), text, chapterText.length, title))
+                    chapterText.append(text)
+                }
+                inline.clear()
+            }
+            parent.childNodes().forEach { node ->
+                if (node is Element && node.isBlock && node.normalName() !in excluded) {
+                    flush()
+                    collect(node, depth + 1)
+                } else inline.add(node)
+            }
+            flush()
+        }
+        collect(root, 0)
+    }
+
+    /**
+     * 阅读YU：想法高亮用字面量定位原文，整段想法范围都铺浅色底，
+     * 包括被高亮规则命中的那几个字；只扣掉另一条想法已占用的区间。
+     */
+    private fun ideaPaintRanges(
+        text: String,
+        ideas: List<ReadMark>
+    ): List<IdeaPaint> {
+        if (text.isEmpty() || ideas.isEmpty()) return emptyList()
+        val claimed = arrayListOf<Pair<Int, Int>>()
+        val result = arrayListOf<IdeaPaint>()
+        // 阅读YU：无色想法同样生成透明可点范围，保证能点开重新选色；
+        // 有色的优先占位，避免无色想法盖掉附近的有色底色。
+        ideas.filter { it.effectiveKind == "idea" && it.quote.isNotBlank() }
+            .sortedWith(compareByDescending<ReadMark> { !ReadMark.isNoColor(it.color) }
+                .thenByDescending { it.createdAt })
+            .forEach { mark ->
+                var from = 0
+                while (result.size < 4096) {
+                    val at = text.indexOf(mark.quote, from)
+                    if (at < 0) break
+                    subtractRanges(at, at + mark.quote.length, claimed)
+                        .forEach { (s, e) -> result.add(IdeaPaint(s, e, mark)) }
+                    claimed.add(at to at + mark.quote.length)
+                    claimed.sortBy { it.first }
+                    from = at + mark.quote.length
+                }
+            }
+        return result
+    }
+
+    /** Remove sorted, non-overlapping blocked intervals from [start, end). */
+    private fun subtractRanges(
+        start: Int,
+        end: Int,
+        blocked: List<Pair<Int, Int>>
+    ): List<Pair<Int, Int>> {
+        var cursor = start
+        val out = arrayListOf<Pair<Int, Int>>()
+        for ((bs, be) in blocked) {
+            if (be <= cursor) continue
+            if (bs >= end) break
+            if (bs > cursor) out.add(cursor to minOf(bs, end))
+            cursor = maxOf(cursor, be)
+            if (cursor >= end) return out
+        }
+        if (cursor < end) out.add(cursor to end)
+        return out
     }
 
     private fun breakableGap(text: String, offset: Int, breaks: BreakIterator): Boolean {

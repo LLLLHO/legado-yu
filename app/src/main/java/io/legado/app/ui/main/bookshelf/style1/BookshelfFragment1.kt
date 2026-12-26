@@ -486,6 +486,7 @@ class BookshelfFragment1() : BaseBookshelfFragment(R.layout.fragment_bookshelf1)
             durChapterTitle = durChapterTitle,
             durChapterIndex = durChapterIndex,
             durChapterTime = durChapterTime,
+            durBookProgress = durBookProgress,
             canUpdate = canUpdate,
             order = order,
             readConfig = readConfig

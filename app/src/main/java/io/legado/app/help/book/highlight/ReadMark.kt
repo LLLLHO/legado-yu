@@ -28,17 +28,27 @@ data class ReadMark(
     val isUnderlineOnly: Boolean get() = effectiveKind == "underline"
     val displayTitle: String get() = quote.take(80).replace('\n', ' ')
 
-    /** 复用高亮引擎在原生与 EPUB 渲染下呈现划线或想法。 */
+    val isNoColor: Boolean get() = isNoColor(color)
+
+    /** 复用高亮引擎在 EPUB 渲染下呈现划线或想法；无色保留透明可点范围以便重新选色。 */
     fun toHighlightRule(): HighlightRule = HighlightRule(
         id = "yu-mark-$id",
         name = if (effectiveKind == "idea") "想法" else "划线",
         keyword = quote,
+        // 阅读YU：无色不能停用规则，否则正文不生成标记范围，点不开就无法重新设置颜色。
         enabled = true,
         dayEnabled = true,
         nightEnabled = true,
+        global = false,
+        bookUrl = bookUrl,
         styleType = if (effectiveKind == "idea") "background" else "underline",
+        styleMode = if (effectiveKind == "idea") IDEA_STYLE_MODE else "",
         styleCssText = if (effectiveKind == "idea") {
-            "background-color:rgba(224,138,46,.16);"
+            // 阅读YU：强制 inline，让整段命中和部分命中都渲染成同样的按行色块；
+            // 单独挂在内层 span 上，底色只铺文字行，不吃掉外层规则的外扩图形。
+            "display:inline;background-color:${ideaBackground(color)};"
+        } else if (isNoColor) {
+            "display:inline;text-decoration-line:none;"
         } else buildString {
             append("text-decoration-line:underline;")
             append("text-decoration-style:").append(
@@ -55,10 +65,27 @@ data class ReadMark(
     )
 
     companion object {
+        /** 阅读YU：想法底色单独分层渲染，不与用户高亮规则的九宫格/外扩图形共用同一个 span。 */
+        const val IDEA_STYLE_MODE = "yu-idea-layer"
+        /** 阅读YU：选色为「无色」时保留划线/想法记录与目录定位，但正文不显示任何颜色。 */
+        const val NO_COLOR = "none"
+        fun isNoColor(color: String?): Boolean = color.isNullOrBlank() || color.equals(NO_COLOR, ignoreCase = true)
         val COLORS = listOf("#E08A2E", "#D64545", "#2D8CD6", "#2E9E6B", "#8C5BD6")
         val COLOR_NAMES = listOf("琥珀", "朱红", "湖蓝", "青绿", "紫罗兰")
         val STYLES = listOf("solid", "dashed", "wavy", "double")
         val STYLE_NAMES = listOf("实线", "虚线", "波浪", "双线")
+
+        /** 想法高亮色按所选颜色生成浅色底，非法值回退默认琥珀；无色返回透明以保留点击范围。 */
+        fun ideaBackground(hex: String): String = if (isNoColor(hex)) "transparent" else ideaRgba(hex)
+
+        /** 想法高亮色按所选颜色生成浅色底，非法值回退默认琥珀。 */
+        fun ideaRgba(hex: String): String {
+            val value = hex.takeIf { Regex("#[0-9a-fA-F]{6}").matches(it) } ?: COLORS.first()
+            val r = value.substring(1, 3).toInt(16)
+            val g = value.substring(3, 5).toInt(16)
+            val b = value.substring(5, 7).toInt(16)
+            return "rgba($r,$g,$b,.22)"
+        }
     }
 }
 
@@ -109,7 +136,7 @@ object ReadMarkStore {
     @Synchronized
     fun clearBook(bookUrl: String) {
         fileFor(bookUrl).delete()
-        syncAllHighlightRules()
+        syncBookHighlightRules(bookUrl, emptyList())
     }
 
     private fun save(bookUrl: String, marks: List<ReadMark>) {
@@ -119,10 +146,19 @@ object ReadMarkStore {
         temp.writeText(gson.toJson(marks), Charsets.UTF_8)
         if (file.exists()) file.delete()
         check(temp.renameTo(file)) { "无法保存划线与想法" }
-        syncAllHighlightRules()
+        // 阅读YU：只增量同步当前这本书，避免每次点击「划线/写想法」都全量扫描重写规则库。
+        syncBookHighlightRules(bookUrl, marks)
     }
 
-    /** 阅读YU：将全部划线与想法同步到高亮引擎，EPUB 与原生渲染才显示得出。 */
+    private var allSynced = false
+
+    /** 阅读YU：首次启动时做一次全量迁移/同步，之后改由单书增量同步。 */
+    @Synchronized
+    fun ensureSynced() {
+        if (!allSynced) syncAllHighlightRules()
+    }
+
+    /** 阅读YU：将全部划线与想法同步到高亮引擎，用于首次迁移与备份恢复。 */
     @Synchronized
     fun syncAllHighlightRules() {
         val urls = rootDir.listFiles().orEmpty().filter { it.isFile && it.extension == "json" }
@@ -134,7 +170,27 @@ object ReadMarkStore {
             }.distinct()
         val rules = urls.flatMap { all(it) }.sortedByDescending { it.createdAt }.map { it.toHighlightRule() }
         runCatching {
-            HighlightRules.store.replaceMarkRules(rules)
+            // 122601 曾把 yu-mark-* 写进用户规则库，迁移时清理一次并改由内部规则库承载。
+            HighlightRules.store.pruneMarkRules()
+            HighlightRules.markStore.replaceMarkRules(rules)
+            allSynced = true
+        }.onFailure { error ->
+            io.legado.app.constant.AppLog.put("同步划线与想法到高亮引擎失败", error)
+        }
+    }
+
+    /** 阅读YU：只替换当前书的 yu-mark-* 内部规则，其余书不受影响。 */
+    @Synchronized
+    fun syncBookHighlightRules(bookUrl: String, marks: List<ReadMark>) {
+        if (!allSynced) {
+            syncAllHighlightRules()
+            return
+        }
+        val rules = marks.filter { it.bookUrl == bookUrl }
+            .sortedByDescending { it.createdAt }.map { it.toHighlightRule() }
+        runCatching {
+            HighlightRules.store.pruneMarkRules()
+            HighlightRules.markStore.replaceBookMarkRules(bookUrl, rules)
         }.onFailure { error ->
             io.legado.app.constant.AppLog.put("同步划线与想法到高亮引擎失败", error)
         }
@@ -159,5 +215,6 @@ object ReadMarkStore {
                 parsed.firstOrNull()?.bookUrl?.let { url -> save(url, parsed.filter { m -> m.bookUrl == url }) }
             }
         }
+        syncAllHighlightRules()
     }
 }

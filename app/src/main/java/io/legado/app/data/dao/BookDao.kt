@@ -70,7 +70,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         ORDER BY durChapterTime DESC
@@ -82,7 +82,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.text}) > 0
@@ -98,7 +98,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.audio}) > 0
@@ -111,7 +111,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.video}) > 0
@@ -124,7 +124,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.local}) > 0
@@ -137,7 +137,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.audio}) = 0
@@ -153,7 +153,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.local}) > 0
@@ -167,7 +167,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (`group` & :group) > 0
@@ -180,7 +180,7 @@ interface BookDao {
         """
         SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
         type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
-        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        durChapterTitle, durChapterIndex, durChapterTime, durBookProgress, canUpdate, `order`, readConfig
         FROM books
         WHERE (type & ${BookType.notShelf}) = 0
         AND (type & ${BookType.updateError}) > 0
@@ -421,7 +421,8 @@ interface BookDao {
         durChapterTitle = :durChapterTitle,
         durChapterIndex = :durChapterIndex,
         durChapterPos = :durChapterPos,
-        durChapterTime = :durChapterTime
+        durChapterTime = :durChapterTime,
+        durBookProgress = :durBookProgress
         where bookUrl = :bookUrl
         """
     )
@@ -431,7 +432,8 @@ interface BookDao {
         durChapterTitle: String?,
         durChapterIndex: Int,
         durChapterPos: Int,
-        durChapterTime: Long
+        durChapterTime: Long,
+        durBookProgress: Float = 0f
     )
 
     @Query("update books set customTag = :customTag where bookUrl = :bookUrl")
@@ -514,6 +516,7 @@ data class BookShelfDisplay(
     val durChapterTitle: String?,
     val durChapterIndex: Int,
     val durChapterTime: Long,
+    val durBookProgress: Float = 0f,
     val canUpdate: Boolean,
     val order: Int,
     val readConfig: Book.ReadConfig?

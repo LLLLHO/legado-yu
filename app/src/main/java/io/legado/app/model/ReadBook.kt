@@ -83,6 +83,9 @@ object ReadBook : CoroutineScope by MainScope() {
     var simulatedChapterSize = 0
     var durChapterIndex = 0
     var durChapterPos = 0
+    /** 阅读YU：EPUB 直接渲染的章内页位置快照，用于计算与阅读页一致的全书总进度。 */
+    data class DirectPageProgress(val chapterIndex: Int, val pageIndex: Int, val pageSize: Int)
+    var directPageProgress: DirectPageProgress? = null
     private val directTextRevisionSeed = AtomicLong(0L)
     val directTextRevision: Long get() = directTextRevisionSeed.get()
 
@@ -195,6 +198,7 @@ object ReadBook : CoroutineScope by MainScope() {
         }
         durChapterIndex = book.durChapterIndex
         durChapterPos = book.durChapterPos
+        directPageProgress = null
         isLocalBook = book.isLocal
         clearTextChapter()
         if (notifyContent) {
@@ -1871,6 +1875,19 @@ object ReadBook : CoroutineScope by MainScope() {
         targetBook.durChapterIndex = targetChapterIndex
         targetBook.durChapterPos = targetChapterPos
         targetBook.durChapterTime = durTime
+        // 阅读YU：与阅读页「全书进度」同口径持久化，供书架进度条显示（含章内页细分）
+        targetBook.durBookProgress = computeBookTotalProgress(
+            chapterIndex = targetChapterIndex,
+            chapterTotal = simulatedChapterSize.takeIf { it > 0 }
+                ?: chapterSize.takeIf { it > 0 }
+                ?: targetBook.simulatedTotalChapterNum().takeIf { it > 0 }
+                ?: targetBook.totalChapterNum,
+            snap = directPageProgress?.takeIf { it.chapterIndex == targetChapterIndex },
+            activeChapter = curTextChapter?.takeIf {
+                it.chapter.bookUrl == targetBook.bookUrl && it.chapter.index == targetChapterIndex
+            },
+            chapterPos = targetChapterPos
+        )
         curTextChapter
             ?.takeIf {
                 it.chapter.bookUrl == targetBook.bookUrl &&
@@ -1917,7 +1934,8 @@ object ReadBook : CoroutineScope by MainScope() {
                         durChapterTitle = bookSnapshot.durChapterTitle,
                         durChapterIndex = bookSnapshot.durChapterIndex,
                         durChapterPos = bookSnapshot.durChapterPos,
-                        durChapterTime = bookSnapshot.durChapterTime
+                        durChapterTime = bookSnapshot.durChapterTime,
+                        durBookProgress = bookSnapshot.durBookProgress
                     )
                 }
                 appDb.readRecentBookDao.insert(ReadRecentBook(bookSnapshot.bookUrl, durTime))
@@ -1926,6 +1944,29 @@ object ReadBook : CoroutineScope by MainScope() {
                 AppLog.put("保存书籍阅读进度信息出错\n$it", it)
             }
         }
+    }
+
+    /** 阅读YU：与阅读页 TextPage.readProgress 相同的全书进度口径（章 + 章内页细分）。 */
+    private fun computeBookTotalProgress(
+        chapterIndex: Int,
+        chapterTotal: Int,
+        snap: DirectPageProgress?,
+        activeChapter: TextChapter?,
+        chapterPos: Int
+    ): Float {
+        if (chapterTotal <= 0) return 0f
+        val safeIndex = chapterIndex.coerceIn(0, chapterTotal - 1)
+        val pageSize = snap?.pageSize ?: activeChapter?.pageSize ?: 0
+        val pageIndex = snap?.pageIndex
+            ?: activeChapter?.getPageIndexByCharIndex(chapterPos)?.takeIf { it >= 0 }
+            ?: 0
+        val progress = if (pageSize > 0) {
+            safeIndex.toDouble() / chapterTotal +
+                ((pageIndex.coerceIn(0, pageSize - 1) + 1.0) / pageSize) / chapterTotal
+        } else {
+            (safeIndex + 1.0) / chapterTotal
+        }
+        return progress.coerceIn(0.0, 1.0).toFloat()
     }
 
     /**

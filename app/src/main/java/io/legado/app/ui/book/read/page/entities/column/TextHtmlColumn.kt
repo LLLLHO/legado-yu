@@ -136,10 +136,12 @@ data class TextHtmlColumn(
         val stroke = TextPaint(textPaint).apply {
             color = underlineColor ?: textPaint.color
             style = android.graphics.Paint.Style.STROKE
-            strokeWidth = 2f
+            strokeWidth = 2.5f
+            isAntiAlias = true
             isUnderlineText = false
         }
-        val lineY = y + textPaint.fontMetrics.descent + 2f
+        // 阅读YU：把下划线压在行盒内部（字脚下方），不再落到行距里被下一行背景盖掉。
+        val lineY = (y + textPaint.fontMetrics.descent - 1.5f).coerceIn(2f, textLine.height - 2f)
         when (underlineStyle) {
             "dashed" -> {
                 if (((start / 12f).toInt() % 3) != 2) canvas.drawLine(start, lineY, end, lineY, stroke)

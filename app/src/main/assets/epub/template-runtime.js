@@ -1850,9 +1850,19 @@
       if (now - lastImageAction < 300) return;
       lastImageAction = now; post('sourceImage', {imageId: id, sequence: ++imageSequence}); return;
     }
+    // 阅读YU：点击划线/想法文字，把 markId 交给原生弹编辑框（与 direct-runtime 一致）。
+    var element = event.target.nodeType === Node.ELEMENT_NODE ? event.target : event.target.parentElement;
+    var markEl = element && element.closest && element.closest('[data-yu-mark-id]');
+    var sel = window.getSelection && window.getSelection();
+    if (markEl && !(sel && String(sel.toString()))) {
+      var markId = markEl.getAttribute('data-yu-mark-id');
+      if (markId && markId.length <= 128) {
+        event.preventDefault(); event.stopPropagation();
+        post('readMark', {markId: markId}); return;
+      }
+    }
     // Author click handlers run normally. Only navigation itself is delegated to
     // the host; preventDefault is observed after the event has reached the target.
-    var element = event.target.nodeType === Node.ELEMENT_NODE ? event.target : event.target.parentElement;
     var anchor = element && element.closest('a[href]');
     if (anchor && !event.defaultPrevented) {
       var href = anchor.getAttribute('href') || '';

@@ -1,6 +1,24 @@
 (function(){
   var TOKEN=__LEGADO_TOKEN__;
   var initialTextImageMode=typeof __LEGADO_TEXT_IMAGE_MODE__==='undefined'?'epub':String(__LEGADO_TEXT_IMAGE_MODE__);
+  // 阅读YU：点击划线/想法打开编辑框。必须在 WebView 复用（if window.__legadoEpub 提前 return）
+  // 之前注册，且 token 每次从 __legadoEpub 动态读取，否则翻章后的旧监听会失效。
+  if(!window.__yuMarkClickInstalled){
+    window.__yuMarkClickInstalled=true;
+    document.addEventListener('click',function(e){
+      var markEl=e.target&&e.target.closest?e.target.closest('[data-yu-mark-id]'):null;
+      var sel=window.getSelection&&window.getSelection();
+      if(!markEl||(sel&&sel.toString()))return;
+      var markId=markEl.getAttribute('data-yu-mark-id');
+      var bridge=window.__LEGADO_BRIDGE__;
+      var api=window.__legadoEpub;
+      var token=api&&api.token;
+      if(markId&&token&&bridge&&typeof bridge.onReadMark==='function'){
+        e.preventDefault();e.stopPropagation();
+        bridge.onReadMark(token,markId);
+      }
+    },true);
+  }
   if(window.__legadoEpub){
     if(window.__legadoEpub.setTextImageMode)window.__legadoEpub.setTextImageMode(initialTextImageMode);
     window.__legadoEpub.setToken(TOKEN);window.__legadoEpub.report();
@@ -2831,17 +2849,6 @@
     if(document.hidden)finishEmbeddedTouch(null);
   },{passive:true});
   document.addEventListener('click',function(e){
-    var markEl=e.target&&e.target.closest?e.target.closest('[data-yu-mark-id]'):null;
-    var sel=window.getSelection&&window.getSelection();
-    if(markEl&&!(sel&&sel.toString())){
-      var markId=markEl.getAttribute('data-yu-mark-id');
-      var bridge=window.__LEGADO_BRIDGE__;
-      if(markId&&bridge&&typeof bridge.onReadMark==='function'){
-        e.preventDefault();e.stopPropagation();
-        bridge.onReadMark(activeToken,markId);
-        return;
-      }
-    }
     var inlineNote=inlineImageFootnoteTarget(e.target);
     if(inlineNote){e.preventDefault();e.stopPropagation();showInlineImageFootnote(inlineNote);return;}
     var image=textReaderImageTarget(e.target)||imageTarget(e.target);

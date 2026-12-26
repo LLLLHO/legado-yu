@@ -40,6 +40,7 @@ object EpubTemplateBridgePolicy {
         "sourceImage" to setOf("page", "revision", "imageId", "sequence"),
         "image" to setOf("url"),
         "link" to setOf("url"),
+        "readMark" to setOf("markId"),
         "annotationState" to setOf("visible"),
         "boundary" to setOf("direction"),
         "embeddedInteraction" to setOf("interactionId", "active")
@@ -85,6 +86,7 @@ object EpubTemplateBridgePolicy {
                 "sourceImage" -> payload.pageAndRevision() && payload.integer("sequence", min = 1) != null &&
                     payload.string("imageId", 64)?.matches(imageId) == true
                 "image", "link" -> payload.string("url", MAX_URL_CHARS)?.let { validUrl(it, type == "image") } == true
+                "readMark" -> payload.string("markId", 128)?.isNotBlank() == true
                 "annotationState" -> payload.boolean("visible") != null
                 "boundary" -> {
                     val direction = payload.integer("direction", min = -1, max = 1)

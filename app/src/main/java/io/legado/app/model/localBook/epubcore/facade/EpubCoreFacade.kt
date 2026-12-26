@@ -284,7 +284,8 @@ class EpubCoreFacade private constructor(
 
     fun prepareDirectChapter(
         chapter: BookChapter,
-        config: EpubCoreLayoutConfig
+        config: EpubCoreLayoutConfig,
+        overrideHtml: String? = null
     ): EpubDirectChapter {
         val canonical = canonicalChapter(chapter)
             ?: error("Chapter cannot be resolved: index=${chapter.index}, url=${chapter.url}")
@@ -298,7 +299,7 @@ class EpubCoreFacade private constructor(
         // shared XHTML resource can contain hundreds of TOC fragments; feeding
         // the complete resource to WebView for every fragment is both wasteful
         // and a common cause of slow opens and unstable pagination.
-        val startFragmentId = EpubDirectChapterStartFragmentPolicy.resolve(
+        val startFragmentId = if (overrideHtml != null) null else EpubDirectChapterStartFragmentPolicy.resolve(
             requestedUrl = chapter.url,
             resolvedUrl = resolved.url,
             requestedHref = requestedHref,
@@ -306,8 +307,8 @@ class EpubCoreFacade private constructor(
             requestedFragment = requestedFragment,
             normalizedStartFragmentId = resolved.startFragmentId
         )
-        val endFragmentId = resolved.endFragmentId
-        val sourceHtml = preparedDirectChapterHtml(
+        val endFragmentId = if (overrideHtml != null) null else resolved.endFragmentId
+        val sourceHtml = overrideHtml ?: preparedDirectChapterHtml(
             chapter = resolved,
             href = href,
             mediaType = manifestItem?.mediaType,
@@ -362,6 +363,21 @@ class EpubCoreFacade private constructor(
             pageProgressionDirection = pkg.pageProgressionDirection
         )
     }
+
+    /** 阅读YU：读取 EPUB 原文章节纯文本，供「编辑内容」恢复原文使用。 */
+    fun originalChapterText(chapter: BookChapter): String? = runCatching {
+        val canonical = canonicalChapter(chapter) ?: return null
+        val resolved = resolveChapter(canonical)
+        val href = canonicalArchivePath(resolved.url)
+        val spineItem = directSpineByHref[href]?.firstOrNull()
+        val manifestItem = pkg.manifest[spineItem?.idRef]
+        val html = preparedDirectChapterHtml(
+            chapter = resolved,
+            href = href,
+            mediaType = manifestItem?.mediaType
+        )
+        EpubDirectParsedSource(html).document()?.body()?.text()?.trim()
+    }.getOrNull()
 
     private fun readDirectChapterHtml(chapter: BookChapter, href: String, mediaType: String?): String {
         return EpubDirectMediaDocument.read(href, chapter.title, mediaType) {

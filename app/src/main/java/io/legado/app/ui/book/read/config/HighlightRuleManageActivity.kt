@@ -20,7 +20,7 @@ import androidx.recyclerview.widget.SimpleItemAnimator
 import io.legado.app.R
 import io.legado.app.base.BaseActivity
 import io.legado.app.databinding.ActivityHighlightRuleManageBinding
-import io.legado.app.databinding.ItemThemePackageBinding
+import io.legado.app.databinding.ItemHighlightRuleBinding
 import io.legado.app.help.book.highlight.HighlightImport
 import io.legado.app.help.book.highlight.HighlightMatcher
 import io.legado.app.help.book.highlight.HighlightRule
@@ -203,20 +203,19 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
         }
     }
 
-    private fun toggle(rule: HighlightRule) {
+    private fun updateFlag(rule: HighlightRule, change: (HighlightRule) -> HighlightRule) {
         if (!canInteract) return
-        val bindHint = getString(R.string.highlight_rule_bind_hint)
-        work { withContext(Dispatchers.IO) {
-            HighlightRules.store.update(rule.id) { current ->
-                val active = current.activeIn(AppConfig.isNightTheme)
-                if (!active) {
-                    HighlightMatcher.validationError(current)?.let { error(it) }
-                    require(current.global || current.bookUrl != null) { bindHint }
-                }
-                val next = !active
-                current.copy(enabled = next, dayEnabled = next, nightEnabled = next)
-            }
-        } }
+        work { withContext(Dispatchers.IO) { HighlightRules.store.update(rule.id, change) } }
+    }
+
+    private fun toggleDay(rule: HighlightRule) = updateFlag(rule) { current ->
+        val day = !current.dayEnabled
+        current.copy(dayEnabled = day, enabled = day || current.nightEnabled)
+    }
+
+    private fun toggleNight(rule: HighlightRule) = updateFlag(rule) { current ->
+        val night = !current.nightEnabled
+        current.copy(nightEnabled = night, enabled = current.dayEnabled || night)
     }
 
     private fun actions(rule: HighlightRule) {
@@ -403,16 +402,13 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
         }
         override fun getItemCount() = items.size
         override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) =
-            Holder(ItemThemePackageBinding.inflate(LayoutInflater.from(parent.context), parent, false))
+            Holder(ItemHighlightRuleBinding.inflate(LayoutInflater.from(parent.context), parent, false))
         override fun onBindViewHolder(holder: Holder, position: Int) = holder.bind(items[position])
 
-        inner class Holder(private val row: ItemThemePackageBinding) : RecyclerView.ViewHolder(row.root) {
+        inner class Holder(private val row: ItemHighlightRuleBinding) : RecyclerView.ViewHolder(row.root) {
             fun bind(rule: HighlightRule) = row.run {
                 root.background = UiCorner.panelRounded(this@HighlightRuleManageActivity,
                     themeCardColorOrDefault(), UiCorner.panelRadius(this@HighlightRuleManageActivity))
-                cardPreview.visibility = View.GONE
-                tvSource.visibility = View.GONE
-                (layInfo.layoutParams as? ViewGroup.MarginLayoutParams)?.let { it.marginStart = 0; layInfo.layoutParams = it }
                 tvName.text = rule.displayName()
                 val scope = when {
                     rule.global -> getString(R.string.highlight_rule_global)
@@ -420,26 +416,32 @@ class HighlightRuleManageActivity : BaseActivity<ActivityHighlightRuleManageBind
                     rule.bookUrl == null -> getString(R.string.highlight_rule_unbound)
                     else -> getString(R.string.highlight_rule_other_book)
                 }
-                tvInfo.text = listOf(rule.groupName, scope, rule.dayNightLabel(),
+                tvInfo.text = listOf(rule.groupName, scope,
                     if (rule.titleOnly) getString(R.string.highlight_rule_title) else "",
-                    if (rule.templateIds.isNullOrEmpty()) "" else getString(R.string.highlight_rule_template),
+                    if (!rule.templateIds.isNullOrEmpty() && rule.followsTemplates)
+                        getString(R.string.highlight_rule_template) else "",
                     if (rule.importWarning.isNotBlank()) getString(R.string.highlight_rule_has_notice) else "")
                     .filter { it.isNotBlank() }.joinToString(" · ")
                 tvName.applyUiSectionTitleStyle(this@HighlightRuleManageActivity)
                 tvInfo.applyUiLabelStyle(this@HighlightRuleManageActivity)
                 tvInfo.setTextColor(secondaryTextColor)
-                listOf(btnApply, btnEdit, btnMore).forEach {
-                    it.background = UiCorner.actionSelector(Color.TRANSPARENT, themeMutedColorOrDefault(),
-                        UiCorner.actionRadius(this@HighlightRuleManageActivity))
+                val toggleRadius = UiCorner.actionRadius(this@HighlightRuleManageActivity)
+                fun styleToggle(view: TextView, on: Boolean) {
+                    view.background = UiCorner.actionSelector(
+                        if (on) accentColor else themeCardColorOrDefault(),
+                        themeMutedColorOrDefault(), toggleRadius)
+                    view.setTextColor(if (on) Color.WHITE else secondaryTextColor)
+                    view.typeface = this@HighlightRuleManageActivity.uiTypeface()
+                }
+                styleToggle(btnDay, rule.dayEnabled)
+                styleToggle(btnNight, rule.nightEnabled)
+                listOf(btnEdit, btnMore).forEach {
+                    it.background = UiCorner.actionSelector(Color.TRANSPARENT, themeMutedColorOrDefault(), toggleRadius)
+                    it.setTextColor(primaryTextColor)
                     it.typeface = this@HighlightRuleManageActivity.uiTypeface()
                 }
-                btnApply.text = getString(if (rule.activeIn(AppConfig.isNightTheme)) R.string.disable else R.string.enable)
-                btnApply.setTextColor(accentColor)
-                btnEdit.text = getString(R.string.edit)
-                btnEdit.setTextColor(primaryTextColor)
-                btnMore.text = getString(R.string.more)
-                btnMore.setTextColor(primaryTextColor)
-                btnApply.setOnClickListener { toggle(rule) }
+                btnDay.setOnClickListener { toggleDay(rule) }
+                btnNight.setOnClickListener { toggleNight(rule) }
                 btnEdit.setOnClickListener { edit(rule) }
                 btnMore.setOnClickListener { actions(rule) }
                 root.setOnClickListener { actions(rule) }

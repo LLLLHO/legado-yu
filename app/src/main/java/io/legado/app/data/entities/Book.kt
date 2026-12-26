@@ -111,6 +111,9 @@ data class Book(
     // 当前阅读的进度(首行字符的索引位置)
     @ColumnInfo(defaultValue = "0")
     var durChapterPos: Int = 0,
+    // 阅读YU：全书总进度(0~1，含章内页细分)，供书架进度条直接显示
+    @ColumnInfo(defaultValue = "0.0")
+    var durBookProgress: Float = 0f,
     // 最近一次阅读书籍的时间(打开正文的时间)
     @ColumnInfo(defaultValue = "0")
     var durChapterTime: Long = System.currentTimeMillis(),

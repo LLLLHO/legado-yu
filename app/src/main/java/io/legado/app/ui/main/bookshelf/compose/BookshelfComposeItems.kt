@@ -44,19 +44,20 @@ import io.legado.app.lib.theme.titleTextColor
 import io.legado.app.utils.toTimeAgo
 import kotlin.math.roundToInt
 
-/** 阅读YU：按章节估算单本阅读进度，未读返回 null（整行隐藏）。 */
+/** 阅读YU：优先用阅读页持久化的全书总进度（含章内页）；旧书或未统计的书按章估算，未读显示 0%。 */
 internal fun bookshelfReadProgress(book: BookShelfDisplay): Float? {
     if (!AppConfig.showBookshelfReadProgress) return null
+    val stored = book.durBookProgress
+    if (stored > 0f) return stored.coerceIn(0f, 1f)
     val total = book.totalChapterNum
-    if (total <= 0 || book.durChapterIndex <= 0) return null
-    val value = ((book.durChapterIndex.toLong() + 1).toDouble() / total).toFloat().coerceIn(0f, 1f)
-    return if (value >= 1f) 1f else value.coerceAtMost(0.99f)
+    if (total <= 0 || book.durChapterIndex <= 0) return 0f
+    return (book.durChapterIndex.toDouble() / total).toFloat().coerceIn(0f, 0.99f)
 }
 
 internal fun bookshelfReadProgressPercent(progress: Float): Int =
     if (progress >= 1f) 100 else (progress * 100f).roundToInt().coerceAtMost(99)
 
-/** 列表用细进度条 + 百分比；未读或关闭开关时不占空间。 */
+/** 列表用细进度条 + 百分比；未读显示 0%，仅关闭开关时不占空间。 */
 @Composable
 internal fun BookshelfReadProgressRow(
     progress: Float?,

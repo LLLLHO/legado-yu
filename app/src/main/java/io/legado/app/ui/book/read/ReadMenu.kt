@@ -416,7 +416,6 @@ class ReadMenu @JvmOverloads constructor(
                             onUpdateTocClick = { callBack.updateToc() },
                             onParagraphRuleClick = { callBack.showParagraphRuleManage() },
                             onHighlightRuleClick = { callBack.showHighlightRuleManage() },
-                            onAdvancedTitleManageClick = { callBack.showAdvancedTitleManage() },
                             onEffectiveReplacesClick = { callBack.showEffectiveReplaces() },
                             onLogClick = { callBack.showLog() },
                             onHelpClick = { callBack.showHelp() }
@@ -803,7 +802,6 @@ class ReadMenu @JvmOverloads constructor(
         fun returnToBookshelf()
         fun showReadStyle()
         fun showMoreSetting()
-        fun showAdvancedTitleManage() = Unit
         fun openReadAiSummary()
         fun showReadAloudDialog()
         fun upSystemUiVisibility()
@@ -823,6 +821,7 @@ class ReadMenu @JvmOverloads constructor(
         fun isEpubCoreBook(): Boolean = false
         fun supportsReplaceRules(): Boolean = !isEpubCoreBook()
         fun epubCoreChapterTitle(): String? = null
+        fun epubCoreChapterText(): String? = null
         fun epubCoreChapterUrl(): String? = null
         fun openPreviousEpubCoreChapter() = Unit
         fun openNextEpubCoreChapter() = Unit

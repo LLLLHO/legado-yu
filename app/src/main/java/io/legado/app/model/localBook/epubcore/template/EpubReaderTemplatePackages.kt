@@ -32,32 +32,23 @@ data class TemplateHighlightBundle(
     val assets: Map<String, ByteArray> = emptyMap()
 )
 
-/** 阅读YU：可选随阅读模板一起携带的 Lottie 高级标题。 */
-data class TemplateAdvancedTitleBundle(
-    val name: String = "",
-    val json: String = ""
-)
-
 data class TemplateImportResult(
     val templates: List<EpubReaderTemplate>,
-    val importedHighlightRules: Int = 0,
-    val importedAdvancedTitle: String = ""
+    val importedHighlightRules: Int = 0
 )
 
 internal data class TemplatePackageContent(
     val library: EpubReaderTemplateLibrary,
-    val highlights: TemplateHighlightBundle? = null,
-    val advancedTitle: TemplateAdvancedTitleBundle? = null
+    val highlights: TemplateHighlightBundle? = null
 )
 
 /** SAF callers supply streams; package parsing and library commits run on their IO dispatcher. */
 object EpubReaderTemplatePackages {
     const val mimeType = "application/zip"
 
-    fun exportTemplate(id: String, output: OutputStream, highlights: TemplateHighlightBundle? = null,
-                       advancedTitle: TemplateAdvancedTitleBundle? = null) {
+    fun exportTemplate(id: String, output: OutputStream, highlights: TemplateHighlightBundle? = null) {
         val template = requireNotNull(EpubReaderTemplateStore.resolve(id)) { "模板不存在" }
-        EpubReaderTemplatePackageArchive.writeTemplate(template, output, ReaderAssets.store, highlights, advancedTitle)
+        EpubReaderTemplatePackageArchive.writeTemplate(template, output, ReaderAssets.store, highlights)
     }
 
     fun exportBackup(output: OutputStream) {
@@ -77,15 +68,7 @@ object EpubReaderTemplatePackages {
             }
             HighlightRules.store.importTemplateRules(remapped, bundle.assets)
         }
-        val advancedTitle = content.advancedTitle
-        val titleName = if (advancedTitle == null || advancedTitle.json.isBlank() || imported.isEmpty()) "" else
-            runCatching {
-                val entry = io.legado.app.help.config.AdvancedTitlePackageManager.addOrUpdate(
-                    advancedTitle.name.ifBlank { "模板 · 高级标题" }, advancedTitle.json)
-                io.legado.app.help.config.AdvancedTitlePackageManager.apply(entry)
-                entry.name
-            }.getOrDefault("")
-        return TemplateImportResult(imported, count, titleName)
+        return TemplateImportResult(imported, count)
     }
 }
 
@@ -98,7 +81,6 @@ internal object EpubReaderTemplatePackageArchive {
     private const val LIBRARY_FILE = "readerTemplates.json"
     private const val HIGHLIGHT_RULES_FILE = "highlightRules.json"
     private const val HIGHLIGHT_ASSET_DIR = "highlightAssets"
-    private const val ADVANCED_TITLE_FILE = "advancedTitle.json"
     private val limits = SafeZipLimits(
         maxEntries = 512,
         maxEntryBytes = MAX_PACKAGE_BYTES,
@@ -150,7 +132,7 @@ internal object EpubReaderTemplatePackageArchive {
                 }
             }
             if (attached.isNotEmpty()) requireNotNull(assets) { "无法保存模板素材" }.restoreFrom(requireNotNull(content.assets))
-            return TemplatePackageContent(library, content.highlights, content.advancedTitle)
+            return TemplatePackageContent(library, content.highlights)
         } finally {
             // This directory is freshly generated here and never derived from a ZIP entry.
             directory.deleteRecursively()
@@ -158,11 +140,10 @@ internal object EpubReaderTemplatePackageArchive {
     }
 
     fun writeTemplate(template: EpubReaderTemplate, output: OutputStream, assets: ReaderAssetStore? = null,
-                      highlights: TemplateHighlightBundle? = null,
-                      advancedTitle: TemplateAdvancedTitleBundle? = null) {
+                      highlights: TemplateHighlightBundle? = null) {
         val library = EpubReaderTemplateLibrary(listOf(template))
         library.validate()
-        write(SINGLE_FILE, template.toJson(), library, output, assets, highlights, advancedTitle)
+        write(SINGLE_FILE, template.toJson(), library, output, assets, highlights)
     }
 
     fun writeLibrary(library: EpubReaderTemplateLibrary, output: OutputStream, assets: ReaderAssetStore? = null) {
@@ -170,9 +151,7 @@ internal object EpubReaderTemplatePackageArchive {
         write(LIBRARY_FILE, library.toJson(), library, output, assets)
     }
 
-    private data class ArchiveContent(val bytes: ByteArray, val assets: File?,
-                                      val highlights: TemplateHighlightBundle? = null,
-                                      val advancedTitle: TemplateAdvancedTitleBundle? = null)
+    private data class ArchiveContent(val bytes: ByteArray, val assets: File?, val highlights: TemplateHighlightBundle? = null)
 
     private fun readArchive(file: File, destination: File): ArchiveContent {
         val files = SafeZipExtractor.extract(file, destination, limits)
@@ -188,14 +167,12 @@ internal object EpubReaderTemplatePackageArchive {
         val assetIndex = File(assetDirectory, "library.json")
         val incoming = assetIndex.takeIf { it.isFile }?.let { ReaderAssetStore(assetDirectory).library() }
         val highlightFile = files.firstOrNull { it.name == HIGHLIGHT_RULES_FILE }
-        val advancedTitleFile = files.firstOrNull { it.name == ADVANCED_TITLE_FILE }
         val highlightDir = File(manifest.parentFile, HIGHLIGHT_ASSET_DIR)
         val highlightAssetFiles = highlightDir.takeIf { it.isDirectory }?.listFiles()?.filter { it.isFile }.orEmpty()
         require(highlightAssetFiles.size <= 256) { "随模板附带的高亮图片过多" }
-        val allowed = setOf(manifest, assetIndex, highlightFile, advancedTitleFile) +
+        val allowed = setOf(manifest, assetIndex, highlightFile) +
             incoming?.assets.orEmpty().map { File(assetDirectory, "files/${it.id}") } + highlightAssetFiles
-        require(files.all { it in allowed } &&
-            (incoming != null || highlightFile != null || advancedTitleFile != null || files.size == 1)) {
+        require(files.all { it in allowed } && (incoming != null || highlightFile != null || files.size == 1)) {
             "模板包包含未知文件"
         }
         ZipFile(file).use { zip ->
@@ -210,17 +187,7 @@ internal object EpubReaderTemplatePackageArchive {
             }
         }
         val highlights = highlightFile?.let { parseHighlightBundle(it, highlightAssetFiles) }
-        val advancedTitle = advancedTitleFile?.let(::parseAdvancedTitle)
-        return ArchiveContent(bytes, assetDirectory.takeIf { incoming != null }, highlights, advancedTitle)
-    }
-
-    private fun parseAdvancedTitle(file: File): TemplateAdvancedTitleBundle {
-        val raw = file.inputStream().use { it.readBytesLimited(8 * 1024 * 1024) }.toString(Charsets.UTF_8)
-        val obj = JsonParser.parseString(raw.removePrefix("\uFEFF")).asJsonObject
-        val name = obj.get("name")?.takeIf { it.isJsonPrimitive }?.asString.orEmpty().take(512)
-        val json = obj.get("json")?.takeIf { it.isJsonPrimitive }?.asString.orEmpty()
-        require(json.length <= 8 * 1024 * 1024) { "随模板附带的高级标题过大" }
-        return TemplateAdvancedTitleBundle(name, json)
+        return ArchiveContent(bytes, assetDirectory.takeIf { incoming != null }, highlights)
     }
 
     private fun parseHighlightBundle(file: File, assetFiles: List<File>): TemplateHighlightBundle {
@@ -256,8 +223,7 @@ internal object EpubReaderTemplatePackageArchive {
     }
 
     private fun write(name: String, raw: String, library: EpubReaderTemplateLibrary, output: OutputStream,
-                      assets: ReaderAssetStore?, highlights: TemplateHighlightBundle? = null,
-                      advancedTitle: TemplateAdvancedTitleBundle? = null) {
+                      assets: ReaderAssetStore?, highlights: TemplateHighlightBundle? = null) {
         val bytes = raw.toByteArray(Charsets.UTF_8)
         require(bytes.size.toLong() <= MAX_MANIFEST_BYTES) { "模板内容超过 32 MiB" }
         val referenced = referencedAssets(library)
@@ -275,14 +241,9 @@ internal object EpubReaderTemplatePackageArchive {
             require(Regex("[a-f0-9]{64}").matches(id) && HighlightPackageParser.sha256(data) == id &&
                 HighlightPackageParser.imageMime(data) != null) { "随模板导出的高亮图片无效" }
         }
-        val advancedTitleBytes = advancedTitle?.takeIf { it.json.isNotBlank() }?.let {
-            require(it.json.length <= 8 * 1024 * 1024) { "高级标题 JSON 超过 8 MB 上限" }
-            Gson().toJson(mapOf("version" to 1, "name" to it.name, "json" to it.json)).toByteArray(Charsets.UTF_8)
-        }
         require(bytes.size + assetIndex.size + selected.sumOf { it.size } +
             (highlightsBytes?.size ?: 0) + bundleAssets.values.sumOf { it.size } +
-            (advancedTitleBytes?.size ?: 0) +
-            (selected.size + bundleAssets.size + 3) * 400L <= MAX_PACKAGE_BYTES) {
+            (selected.size + bundleAssets.size + 2) * 400L <= MAX_PACKAGE_BYTES) {
             "模板和素材总量超过 64 MiB，请分批导出"
         }
         selected.forEach { assets!!.verifiedBytes(it.id) }
@@ -298,7 +259,6 @@ internal object EpubReaderTemplatePackageArchive {
                 writeEntry(zip, HIGHLIGHT_RULES_FILE, highlightsBytes)
                 bundleAssets.forEach { (id, data) -> writeEntry(zip, "$HIGHLIGHT_ASSET_DIR/$id", data) }
             }
-            if (advancedTitleBytes != null) writeEntry(zip, ADVANCED_TITLE_FILE, advancedTitleBytes)
         }
     }
 

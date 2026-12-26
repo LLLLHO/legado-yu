@@ -18,7 +18,9 @@ import io.legado.app.databinding.DialogEditTextBinding
 import io.legado.app.constant.EventBus
 import io.legado.app.help.book.BookHelp
 import io.legado.app.help.book.ContentProcessor
+import io.legado.app.help.book.isEpub
 import io.legado.app.help.book.isLocal
+import io.legado.app.model.localBook.epubcore.facade.EpubCoreProvider
 import io.legado.app.help.coroutine.Coroutine
 import io.legado.app.lib.dialogs.alert
 import io.legado.app.lib.theme.primaryColor
@@ -66,7 +68,7 @@ class ContentEditDialog : BaseDialogFragment(R.layout.dialog_content_edit) {
                 binding.rlLoading.gone()
             }
         }
-        viewModel.initContent {
+        viewModel.initContent(epubText = (activity as? ReadMenu.CallBack)?.epubCoreChapterText()) {
             binding.contentView.setText(it)
             binding.contentView.post {
                 binding.contentView.apply {
@@ -87,9 +89,17 @@ class ContentEditDialog : BaseDialogFragment(R.layout.dialog_content_edit) {
                     save()
                     dismiss()
                 }
-                R.id.menu_reset -> viewModel.initContent(true) { content ->
-                    binding.contentView.setText(content)
-                    refreshCurrentChapter()
+                R.id.menu_reset -> {
+                    val book = ReadBook.book
+                    val chapter = book?.let { appDb.bookChapterDao.getChapter(it.bookUrl, ReadBook.durChapterIndex) }
+                    val original = if (book != null && chapter != null && book.isEpub) {
+                        EpubCoreProvider.originalChapterText(book, chapter)
+                    } else null
+                    viewModel.initContent(true, original) { content ->
+                        binding.contentView.setText(content)
+                        book?.let { EpubCoreProvider.invalidateContent(it.bookUrl) }
+                        refreshCurrentChapter()
+                    }
                 }
                 R.id.menu_copy_all -> requireContext()
                     .sendToClip("${binding.toolBar.title}\n${binding.contentView.text}")
@@ -130,6 +140,7 @@ class ContentEditDialog : BaseDialogFragment(R.layout.dialog_content_edit) {
                 .getChapter(book.bookUrl, ReadBook.durChapterIndex)
                 ?: return@async
             BookHelp.saveText(book, chapter, content)
+            EpubCoreProvider.invalidateContent(book.bookUrl)
             refreshCurrentChapter()
         }
     }
@@ -143,7 +154,7 @@ class ContentEditDialog : BaseDialogFragment(R.layout.dialog_content_edit) {
         val loadStateLiveData = MutableLiveData<Boolean>()
         var content: String? = null
 
-        fun initContent(reset: Boolean = false, success: (String) -> Unit) {
+        fun initContent(reset: Boolean = false, epubText: String? = null, success: (String) -> Unit) {
             execute {
                 val book = ReadBook.book ?: return@execute null
                 val chapter = appDb.bookChapterDao
@@ -157,6 +168,7 @@ class ContentEditDialog : BaseDialogFragment(R.layout.dialog_content_edit) {
                     }
                 }
                 return@execute content ?: let {
+                    if (book.isEpub && epubText != null) return@let epubText
                     val contentProcessor = ContentProcessor.get(book.name, book.origin)
                     val content = BookHelp.getContent(book, chapter) ?: return@let null
                     contentProcessor.getContent(book, chapter, content, includeTitle = false)

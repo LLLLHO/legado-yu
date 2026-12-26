@@ -523,6 +523,8 @@ class ReadBookActivity : BaseReadBookActivity(),
         val approximateProgress: Float
     )
     private var pendingDirectSearchTarget: PendingDirectSearchTarget? = null
+    private var lastReadMarkClickId: String = ""
+    private var lastReadMarkClickAt: Long = 0L
     private var epubDirectSession: EpubDirectSession? = null
     private var directSourceImageJob: Job? = null
     private var epubDirectOnFinish: (() -> Unit)? = null
@@ -669,6 +671,19 @@ class ReadBookActivity : BaseReadBookActivity(),
 
             override fun onDirectSourceImageAction(request: TextReaderImageActionRequest) {
                 executeDirectSourceImageAction(request)
+            }
+
+            override fun onReadMarkClicked(markId: String) {
+                // JS click 与原生命中兜底可能同时触发，短时间内同一条只弹一次。
+                val now = SystemClock.elapsedRealtime()
+                if (markId == lastReadMarkClickId && now - lastReadMarkClickAt < 800L) return
+                lastReadMarkClickId = markId
+                lastReadMarkClickAt = now
+                val book = ReadBook.book ?: return
+                val mark = ReadMarkStore.all(book.bookUrl).firstOrNull { it.id == markId } ?: return
+                io.legado.app.ui.widget.compose.ReadMarkComposeDialog.open(this@ReadBookActivity, mark) {
+                    refreshContent()
+                }
             }
 
             override fun onDirectLinkClicked(url: String) {
@@ -1651,10 +1666,12 @@ class ReadBookActivity : BaseReadBookActivity(),
                         showDialogFragment(
                             io.legado.app.ui.widget.compose.ReadMarkComposeDialog.createIdea(
                                 quote = mark.quote,
+                                color = existing?.color ?: mark.color,
                                 note = existing?.note.orEmpty(),
                                 canDelete = existing != null,
-                                onSave = { note ->
-                                    val saved = (existing ?: mark).copy(kind = "idea", note = note)
+                                onSave = { color, note ->
+                                    this@ReadBookActivity.putPrefString(io.legado.app.constant.PreferKey.readMarkColor, color)
+                                    val saved = (existing ?: mark).copy(kind = "idea", color = color, note = note)
                                     ReadMarkStore.put(saved)
                                     toastOnUi(R.string.read_mark_idea_saved)
                                     refreshContent()
@@ -3063,6 +3080,11 @@ class ReadBookActivity : BaseReadBookActivity(),
             return
         }
         updateDirectStoredPosition(chapterIndex, chapterPageIndex)
+        ReadBook.directPageProgress = ReadBook.DirectPageProgress(
+            chapterIndex = chapterIndex,
+            pageIndex = chapterPageIndex,
+            pageSize = epubCorePageCount
+        )
         ReadBook.saveRead(true)
         if (chapterIndex != oldChapterIndex) {
             upMenuView()
@@ -5895,7 +5917,8 @@ class ReadBookActivity : BaseReadBookActivity(),
         val quote = selectedText.ifBlank { bookmark?.bookText.orEmpty() }.trim()
         if (quote.isBlank()) return null
         val color = getPrefString(io.legado.app.constant.PreferKey.readMarkColor, ReadMark.COLORS.first())
-            ?.takeIf { it in ReadMark.COLORS } ?: ReadMark.COLORS.first()
+            ?.takeIf { it == ReadMark.NO_COLOR || Regex("#[0-9a-fA-F]{6}").matches(it) }
+            ?: ReadMark.COLORS.first()
         val style = getPrefString(io.legado.app.constant.PreferKey.readMarkStyle, ReadMark.STYLES.first())
             ?.takeIf { it in ReadMark.STYLES } ?: ReadMark.STYLES.first()
         return ReadMark(
@@ -6021,9 +6044,11 @@ class ReadBookActivity : BaseReadBookActivity(),
     }
 
     override fun editContent() {
-        if (isEpubCoreMode()) return
         showDialogFragment(ContentEditDialog())
     }
+
+    override fun epubCoreChapterText(): String? =
+        binding.epubReadView.currentPage()?.text?.toString()?.takeIf { it.isNotBlank() }
 
     override fun showPageAnim() {
         showPageAnimConfig(::applyPageAnimationChange)
@@ -6100,10 +6125,6 @@ class ReadBookActivity : BaseReadBookActivity(),
         startActivity<HighlightRuleManageActivity> {
             ReadBook.book?.bookUrl?.let { putExtra("bookUrl", it) }
         }
-    }
-
-    override fun showAdvancedTitleManage() {
-        startActivity<io.legado.app.ui.config.AdvancedTitleManageActivity>()
     }
 
     override fun showParagraphRuleManage() {

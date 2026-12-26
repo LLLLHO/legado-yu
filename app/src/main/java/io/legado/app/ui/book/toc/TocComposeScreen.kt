@@ -2,6 +2,7 @@ package io.legado.app.ui.book.toc
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
@@ -25,6 +26,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.Icon
@@ -50,6 +52,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -1166,40 +1169,47 @@ private fun TocMarkRow(
     onLongClick: () -> Unit
 ) {
     val palette = rememberAppManagementPalette()
+    val isIdea = !mark.isUnderlineOnly
     AppManagementCard(
         palette = palette,
-        insidePadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+        insidePadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
         drawPanelImage = true,
         onClick = onClick,
         onLongClick = onLongClick
     ) {
-        if (mark.chapterName.isNotBlank()) {
-            Text(
-                text = mark.chapterName,
-                color = palette.settings.secondaryText,
-                fontSize = 12.sp,
-                fontFamily = palette.settings.bodyFontFamily,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-        }
+        // 章节名与颜色圆点并列在首行右上角，去掉色条和「划线/写想法」文字，尽量紧凑。
         Row(
-            modifier = Modifier.padding(top = 4.dp),
+            modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(6.dp)
         ) {
+            if (mark.chapterName.isNotBlank()) {
+                Text(
+                    text = mark.chapterName,
+                    color = palette.settings.secondaryText,
+                    fontSize = 12.sp,
+                    fontFamily = palette.settings.bodyFontFamily,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
+                )
+            } else {
+                Spacer(modifier = Modifier.weight(1f))
+            }
             Box(
                 modifier = Modifier
-                    .size(width = 22.dp, height = 4.dp)
-                    .clip(RoundedCornerShape(2.dp))
-                    .background(Color(android.graphics.Color.parseColor(mark.color)))
-            )
-            Text(
-                text = if (mark.isUnderlineOnly) stringResource(R.string.read_mark_underline)
-                else stringResource(R.string.read_mark_idea),
-                color = palette.settings.secondaryText,
-                fontSize = 11.sp,
-                fontFamily = palette.settings.bodyFontFamily
+                    .size(9.dp)
+                    .clip(CircleShape)
+                    .background(
+                        if (ReadMark.isNoColor(mark.color)) Color.Transparent
+                        else runCatching { Color(android.graphics.Color.parseColor(mark.color)) }
+                            .getOrDefault(Color(0xFFE08A2E))
+                    )
+                    .border(
+                        width = 1.dp,
+                        color = if (ReadMark.isNoColor(mark.color)) palette.settings.secondaryText else Color.Transparent,
+                        shape = CircleShape
+                    )
             )
         }
         Text(
@@ -1207,11 +1217,21 @@ private fun TocMarkRow(
             color = palette.settings.primaryText,
             fontSize = 13.sp,
             fontFamily = palette.settings.bodyFontFamily,
-            maxLines = 3,
+            fontStyle = if (isIdea) FontStyle.Italic else FontStyle.Normal,
+            maxLines = 2,
             overflow = TextOverflow.Ellipsis,
-            modifier = Modifier.padding(top = 4.dp)
+            modifier = Modifier.padding(top = 3.dp)
         )
         if (mark.note.isNotBlank()) {
+            if (isIdea) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 5.dp, bottom = 4.dp)
+                        .height(1.dp)
+                        .background(palette.settings.secondaryText.copy(alpha = 0.25f))
+                )
+            }
             Text(
                 text = mark.note,
                 color = palette.settings.primaryText,
@@ -1219,7 +1239,7 @@ private fun TocMarkRow(
                 fontFamily = palette.settings.bodyFontFamily,
                 maxLines = 3,
                 overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.padding(top = 4.dp)
+                modifier = Modifier.padding(top = if (isIdea) 0.dp else 3.dp)
             )
         }
     }

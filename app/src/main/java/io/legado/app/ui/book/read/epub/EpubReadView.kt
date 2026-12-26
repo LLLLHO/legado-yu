@@ -51,6 +51,7 @@ class EpubReadView @JvmOverloads constructor(
         fun onDirectFootnoteClicked(url: String) = Unit
         fun onDirectImageClicked(url: String) = Unit
         fun onDirectSourceImageAction(request: TextReaderImageActionRequest) = Unit
+        fun onReadMarkClicked(markId: String) = Unit
         fun onDirectRenderError(message: String, throwable: Throwable?) = Unit
         fun onLoadingPresentationChanged() = Unit
     }
@@ -184,13 +185,7 @@ class EpubReadView @JvmOverloads constructor(
             }
 
             override fun onReadMarkClicked(markId: String) {
-                val book = io.legado.app.model.ReadBook.book ?: return
-                val mark = io.legado.app.help.book.highlight.ReadMarkStore.all(book.bookUrl)
-                    .firstOrNull { it.id == markId } ?: return
-                val activity = context as? androidx.appcompat.app.AppCompatActivity ?: return
-                io.legado.app.ui.widget.compose.ReadMarkComposeDialog.open(activity, mark) {
-                    (context as? io.legado.app.ui.book.read.ReadBookActivity)?.refreshContent()
-                }
+                listener?.onReadMarkClicked(markId)
             }
 
             override fun onImageClicked(url: String) {
