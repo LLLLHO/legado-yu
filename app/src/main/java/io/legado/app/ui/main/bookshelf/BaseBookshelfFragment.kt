@@ -20,6 +20,7 @@ import io.legado.app.data.entities.BookGroup
 import io.legado.app.help.DirectLinkUpload
 import io.legado.app.help.book.BookTagHelper
 import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ShelfHeaderCollectionManager
 import io.legado.app.ui.about.AppLogDialog
 import io.legado.app.ui.book.cache.CacheActivity
 import io.legado.app.ui.book.group.GroupManageDialog
@@ -294,7 +295,9 @@ abstract class BaseBookshelfFragment(layoutId: Int) : VMBaseFragment<BookshelfVi
                     showBookname = showBookname,
                     listItemStyle = listItemStyle,
                     listIntroLines = listIntroLines,
-                    margin = AppConfig.bookshelfMargin
+                    margin = AppConfig.bookshelfMargin,
+                    shelfHeaderMaxHeightDp = ShelfHeaderCollectionManager.maxHeightDp(),
+                    shelfHeaderWidthPercent = ShelfHeaderCollectionManager.widthPercent()
                 ),
                 onPreviewMarginChange = ::previewBookshelfMargin,
                 onApply = { values ->
@@ -335,6 +338,25 @@ abstract class BaseBookshelfFragment(layoutId: Int) : VMBaseFragment<BookshelfVi
         val listItemStyle = values.listItemStyle.coerceIn(0, 2)
         val listIntroLines = values.listIntroLines.coerceIn(0, 3)
         val margin = values.margin.coerceIn(0, 60)
+        val shelfHeaderMaxHeightDp = values.shelfHeaderMaxHeightDp.coerceIn(
+            ShelfHeaderCollectionManager.MIN_MAX_HEIGHT_DP,
+            ShelfHeaderCollectionManager.MAX_MAX_HEIGHT_DP
+        )
+        val shelfHeaderWidthPercent = values.shelfHeaderWidthPercent.coerceIn(
+            ShelfHeaderCollectionManager.MIN_WIDTH_PERCENT,
+            ShelfHeaderCollectionManager.MAX_WIDTH_PERCENT
+        )
+        if (ShelfHeaderCollectionManager.maxHeightDp() != shelfHeaderMaxHeightDp) {
+            ShelfHeaderCollectionManager.setMaxHeightDp(shelfHeaderMaxHeightDp)
+            refreshBookshelf = true
+        }
+        if (ShelfHeaderCollectionManager.widthPercent() != shelfHeaderWidthPercent) {
+            ShelfHeaderCollectionManager.setWidthPercent(shelfHeaderWidthPercent)
+            refreshBookshelf = true
+        }
+        ShelfHeaderDisplayState.previewMaxHeightDp = 0
+        ShelfHeaderDisplayState.previewWidthPercent = 0
+        ShelfHeaderDisplayState.notifyChanged()
         if (AppConfig.bookGroupStyle != groupStyle) {
             AppConfig.bookGroupStyle = groupStyle
             notifyMain = true

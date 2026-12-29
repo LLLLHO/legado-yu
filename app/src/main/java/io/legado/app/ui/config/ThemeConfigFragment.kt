@@ -131,6 +131,13 @@ class ThemeConfigFragment : ComposeSettingFragment(), MenuProvider {
                                     putExtra("configTag", ConfigTag.COVER_CONFIG)
                                 }
                             }
+                        ),
+                        SettingActionSpec(
+                            key = "shelf_header_collection_manage",
+                            title = "书架头图设置",
+                            summary = "管理书架头图的日间和夜间样式",
+                            searchKeys = listOf("书架头图", "头图", "图集", "横幅"),
+                            onClick = { startActivity<ShelfHeaderManageActivity>() }
                         )
                     )
                 )

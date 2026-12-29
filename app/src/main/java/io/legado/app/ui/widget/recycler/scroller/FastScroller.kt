@@ -6,6 +6,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Color
 import android.graphics.drawable.Drawable
+import android.graphics.drawable.GradientDrawable
 import android.util.AttributeSet
 import android.util.TypedValue
 import android.view.MotionEvent
@@ -30,6 +31,7 @@ import io.legado.app.R
 import io.legado.app.help.config.AppConfig
 import io.legado.app.lib.theme.accentColor
 import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.dpToPx
 import io.legado.app.utils.getCompatColor
 import kotlin.math.max
 import kotlin.math.min
@@ -48,6 +50,7 @@ class FastScroller : LinearLayout {
     private var mViewHeight: Int = 0
     private var mFadeScrollbar: Boolean = false
     private var mShowBubble: Boolean = false
+    private var mEdgeAlignedHandle: Boolean = false
     private var mSectionIndexer: SectionIndexer? = null
     private var mScrollbarAnimator: ViewPropertyAnimator? = null
     private var mBubbleAnimator: ViewPropertyAnimator? = null
@@ -216,6 +219,30 @@ class FastScroller : LinearLayout {
      */
     fun setTrackVisible(visible: Boolean) {
         mTrackView.visibility = if (visible) View.VISIBLE else View.INVISIBLE
+    }
+
+    /**
+     * 将滑块贴到右侧边缘（与书源管理等 Compose 管理页的滚动条一致：距右 4dp），
+     * 同时保留完整的触摸目标宽度。
+     */
+    fun setEdgeAlignedHandle(edgeAligned: Boolean) {
+        mEdgeAlignedHandle = edgeAligned
+        applyTouchTargetWidth()
+    }
+
+    /**
+     * 将滑块改为与书源管理相同的灰色椭圆长条：6dp 宽、40dp 高、两端半圆。
+     */
+    fun setHandleCapsule(@ColorInt color: Int) {
+        val height = resources.getDimensionPixelSize(R.dimen.fastscroll_handle_height)
+        val capsule = GradientDrawable().apply {
+            shape = GradientDrawable.RECTANGLE
+            cornerRadius = height / 2f
+            setSize(6.dpToPx(), height)
+        }
+        mHandleImage = DrawableCompat.wrap(capsule)
+        setHandleColor(color)
+        applyTouchTargetWidth()
     }
 
     /**
@@ -546,13 +573,20 @@ class FastScroller : LinearLayout {
             AppConfig.fastScrollerTouchTargetDp.toFloat(),
             resources.displayMetrics
         ).roundToInt()
-        val handleWidth = resources.getDimensionPixelSize(R.dimen.fastscroll_handle_width)
-        val sidePadding = max(0, (targetWidth - handleWidth) / 2)
+        val handleWidth = mHandleImage?.intrinsicWidth?.takeIf { it > 0 }
+            ?: resources.getDimensionPixelSize(R.dimen.fastscroll_handle_width)
+        val edgePadding = 4.dpToPx()
+        val startPadding = if (mEdgeAlignedHandle) {
+            max(edgePadding, targetWidth - handleWidth - edgePadding)
+        } else {
+            max(0, (targetWidth - handleWidth) / 2)
+        }
+        val endPadding = if (mEdgeAlignedHandle) edgePadding else startPadding
         ViewCompat.setPaddingRelative(
             mHandleView,
-            sidePadding,
+            startPadding,
             mHandleView.paddingTop,
-            sidePadding,
+            endPadding,
             mHandleView.paddingBottom
         )
         mScrollbar.minimumWidth = targetWidth

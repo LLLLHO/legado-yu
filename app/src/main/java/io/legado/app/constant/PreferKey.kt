@@ -270,6 +270,13 @@ object PreferKey {
     const val coverCollectionNight = "coverCollectionNight"
     const val coverCollectionModeDay = "coverCollectionModeDay"
     const val coverCollectionModeNight = "coverCollectionModeNight"
+    // 阅读YU：书架头图图集（日/夜独立选择）与最大高度
+    const val shelfHeaderCollectionDay = "shelfHeaderCollectionDay"
+    const val shelfHeaderCollectionNight = "shelfHeaderCollectionNight"
+    const val shelfHeaderMaxHeightDp = "shelfHeaderMaxHeightDp"
+    const val shelfHeaderWidthPercent = "shelfHeaderWidthPercent"
+    const val shelfHeaderImageIndexDay = "shelfHeaderImageIndexDay"
+    const val shelfHeaderImageIndexNight = "shelfHeaderImageIndexNight"
     const val replaceEnableDefault = "replaceEnableDefault"
     const val showBrightnessView = "showBrightnessView"
     const val autoClearExpired = "autoClearExpired"

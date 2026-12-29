@@ -5,8 +5,10 @@ import android.view.ViewGroup
 import io.legado.app.base.adapter.ItemViewHolder
 import io.legado.app.base.adapter.RecyclerAdapter
 import io.legado.app.databinding.ItemSearchListBinding
+import io.legado.app.lib.theme.UiCorner
 import io.legado.app.lib.theme.accentColor
 import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.themeCardColorOrDefault
 import io.legado.app.utils.hexString
 
 
@@ -29,6 +31,12 @@ class SearchContentAdapter(context: Context, val callback: Callback) :
         binding.run {
             val isDur = callback.durChapterIndex() == item.chapterIndex
             if (payloads.isEmpty()) {
+                // 跟随界面设置中的卡片样式、圆角、透明度与面板背景
+                root.background = UiCorner.panelRounded(
+                    context,
+                    context.themeCardColorOrDefault(),
+                    UiCorner.panelRadius(context)
+                )
                 tvSearchResult.text = item.getHtmlCompat(textColor, accentColor)
                 tvSearchResult.paint.isFakeBoldText = isDur
             }

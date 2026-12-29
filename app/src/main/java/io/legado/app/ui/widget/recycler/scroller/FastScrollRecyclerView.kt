@@ -2,6 +2,7 @@ package io.legado.app.ui.widget.recycler.scroller
 
 import android.content.Context
 import android.util.AttributeSet
+import android.view.View
 import android.view.ViewGroup
 import android.widget.FrameLayout
 import android.widget.RelativeLayout
@@ -88,6 +89,16 @@ class FastScrollRecyclerView : RecyclerView {
      */
     fun setTrackVisible(visible: Boolean) {
         mFastScroller.setTrackVisible(visible)
+    }
+
+    /** 将滑块贴到右侧边缘，保留触摸目标宽度（与书源管理滚动条一致）。 */
+    fun setEdgeAlignedHandle(edgeAligned: Boolean) {
+        mFastScroller.setEdgeAlignedHandle(edgeAligned)
+    }
+
+    /** 将滑块改为灰色椭圆长条（与书源管理滚动条一致）。 */
+    fun setHandleCapsule(@ColorInt color: Int) {
+        mFastScroller.setHandleCapsule(color)
     }
 
     /**

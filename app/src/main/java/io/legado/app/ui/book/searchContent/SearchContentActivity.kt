@@ -22,6 +22,7 @@ import io.legado.app.help.IntentData
 import io.legado.app.help.book.BookHelp
 import io.legado.app.help.book.isLocal
 import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.ui.widget.compose.legadoScrollbarThumbColor
 import io.legado.app.ui.widget.recycler.UpLinearLayoutManager
 import io.legado.app.ui.widget.recycler.VerticalDivider
 import io.legado.app.utils.applyNavigationBarMargin
@@ -128,6 +129,14 @@ class SearchContentActivity :
         binding.recyclerView.layoutManager = mLayoutManager
         binding.recyclerView.addItemDecoration(VerticalDivider(this))
         binding.recyclerView.adapter = adapter
+        // 与书源管理一致：滑动时才显示、贴右 4dp 的细滑块，卡片保持左右各 12dp 对称边距
+        binding.recyclerView.setFastScrollEnabled(true)
+        binding.recyclerView.setHideScrollbar(true)
+        binding.recyclerView.setTrackVisible(false)
+        binding.recyclerView.setBubbleVisible(false)
+        binding.recyclerView.setEdgeAlignedHandle(true)
+        // 与书源管理 ComposeLazyListFastScroller 共用同一颜色与胶囊形状
+        binding.recyclerView.setHandleCapsule(legadoScrollbarThumbColor(this))
     }
 
     private fun initView() {

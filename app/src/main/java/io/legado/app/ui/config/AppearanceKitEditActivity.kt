@@ -46,6 +46,7 @@ import io.legado.app.ui.widget.compose.AppSettingSectionTitle
 import io.legado.app.ui.widget.compose.rememberAppSettingPalette
 import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
 import io.legado.app.ui.widget.compose.showComposeConfirmDialog
+import io.legado.app.utils.startActivity
 import io.legado.app.utils.toastOnUi
 import kotlinx.coroutines.launch
 
@@ -78,7 +79,8 @@ class AppearanceKitEditActivity : BaseActivity<ActivityThemeManageBinding>() {
                         onSave = ::saveKit,
                         onDelete = ::confirmDeleteKit,
                         onSelectPreset = ::showPresetSelector,
-                        onSelect = ::showSelector
+                        onSelect = ::showSelector,
+                        onManageShelfHeaders = { startActivity<ShelfHeaderManageActivity>() }
                     )
                 }
             }
@@ -201,7 +203,8 @@ private fun AppearanceKitEditScreen(
         options: List<ComponentRef>,
         defaultLabel: String,
         onSelected: (ComponentRef?) -> Unit
-    ) -> Unit
+    ) -> Unit,
+    onManageShelfHeaders: () -> Unit
 ) {
     val palette = rememberAppSettingPalette()
     var name by remember(kit.id) { mutableStateOf(kit.name) }
@@ -256,6 +259,16 @@ private fun AppearanceKitEditScreen(
             BindingSection("夜间", kit.binding, true, nightOptions, palette, {
                 onKitChange(kit.copy(binding = it))
             }, onSelect)
+            Spacer(Modifier.height(14.dp))
+            AppSettingSectionTitle(title = "头图资源", palette = palette)
+            SettingPanel(palette = palette) {
+                SettingChoiceRow(
+                    title = "书架头图设置",
+                    value = "管理书架头图的日间和夜间样式",
+                    palette = palette,
+                    onClick = onManageShelfHeaders
+                )
+            }
             Spacer(Modifier.height(18.dp))
             SaveButton(palette, onSave)
             Spacer(Modifier.height(10.dp))
@@ -370,6 +383,19 @@ private fun BindingSection(
         BindingRow("封面图集", if (isNight) binding.nightCoverCollection else binding.dayCoverCollection, options.coverCollections, "使用默认封面图集", palette, {
             onBindingChange(binding.copy().apply { if (isNight) nightCoverCollection = it else dayCoverCollection = it })
         }, onSelect)
+        BindingRow(
+            "书架头图",
+            if (isNight) binding.nightShelfHeaderCollection else binding.dayShelfHeaderCollection,
+            options.shelfHeaderCollections,
+            "不绑定（保持当前）",
+            palette,
+            {
+                onBindingChange(binding.copy().apply {
+                    if (isNight) nightShelfHeaderCollection = it else dayShelfHeaderCollection = it
+                })
+            },
+            onSelect
+        )
     }
 }
 

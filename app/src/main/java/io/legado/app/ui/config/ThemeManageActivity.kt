@@ -127,6 +127,7 @@ import io.legado.app.utils.getFile
 import io.legado.app.utils.getPrefBoolean
 import io.legado.app.utils.getPrefInt
 import io.legado.app.utils.getPrefString
+import io.legado.app.utils.hideSoftInput
 import io.legado.app.utils.hexString
 import io.legado.app.utils.putPrefString
 import io.legado.app.utils.removePref
@@ -159,6 +160,7 @@ class ThemeManageActivity : BaseActivity<ActivityThemeManageBinding>(),
     private var summaryTextState by mutableStateOf("")
     private var isNightTheme by mutableStateOf(false)
     private var editDialogBinding: DialogThemePackageEditBinding? = null
+    private var composeFocusAnchor: View? = null
     private var editingEntry: ThemePackageManager.Entry? = null
     private var pendingBlur = 0
     private var pendingMainBackgroundPath: String? = null
@@ -272,6 +274,9 @@ class ThemeManageActivity : BaseActivity<ActivityThemeManageBinding>(),
         container.removeView(binding.btnAdd)
         val cv = ComposeView(this).apply {
             setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            isFocusable = true
+            isFocusableInTouchMode = true
+            composeFocusAnchor = this
             layoutParams = LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 0,
@@ -461,6 +466,8 @@ class ThemeManageActivity : BaseActivity<ActivityThemeManageBinding>(),
                     onDismiss {
                         editDialogBinding = null
                         editingEntry = null
+                        // 编辑主题保存/关闭后不要让焦点落到搜索框并弹出输入法
+                        clearFocusAfterThemeEdit()
                     }
                 }.build()
                 dialog.setOnShowListener {
@@ -568,6 +575,14 @@ class ThemeManageActivity : BaseActivity<ActivityThemeManageBinding>(),
             setupInterfaceRows(this)
             setupEditGroups(this)
             etName.isEnabled = entry?.source != ThemePackageManager.Source.REMOTE
+        }
+    }
+
+    private fun clearFocusAfterThemeEdit() {
+        binding.root.post {
+            binding.root.findFocus()?.clearFocus()
+            composeFocusAnchor?.requestFocus()
+            binding.root.hideSoftInput()
         }
     }
 

@@ -13,6 +13,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.rememberLazyGridState
@@ -50,6 +51,7 @@ import io.legado.app.ui.book.group.GroupEditDialog
 import io.legado.app.ui.book.info.BookInfoNavigator
 import io.legado.app.ui.book.search.SearchActivity
 import io.legado.app.ui.main.bookshelf.BaseBookshelfFragment
+import io.legado.app.ui.main.bookshelf.ShelfHeaderBanner
 import io.legado.app.ui.main.bookshelf.compose.BookshelfBookItemUi
 import io.legado.app.ui.main.bookshelf.compose.BookshelfFolderItemUi
 import io.legado.app.ui.main.bookshelf.compose.BookshelfGridItem
@@ -231,6 +233,9 @@ class BookshelfFragment2() : BaseBookshelfFragment(R.layout.fragment_bookshelf2)
                     bottom = marginDp + bottomBarPadding + 12.dp
                 )
             ) {
+                item(key = "shelf_header", span = { GridItemSpan(maxLineSpan) }) {
+                    ShelfHeaderBanner()
+                }
                 items(
                     items = composeItems,
                     key = { it.key },
@@ -318,6 +323,9 @@ class BookshelfFragment2() : BaseBookshelfFragment(R.layout.fragment_bookshelf2)
                     bottom = marginDp + bottomBarPadding + 12.dp
                 )
             ) {
+                item(key = "shelf_header") {
+                    ShelfHeaderBanner()
+                }
                 items(
                     items = composeItems,
                     key = { it.key },

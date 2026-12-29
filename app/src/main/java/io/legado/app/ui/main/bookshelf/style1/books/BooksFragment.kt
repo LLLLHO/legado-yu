@@ -13,6 +13,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.rememberLazyGridState
@@ -55,6 +56,8 @@ import io.legado.app.lib.theme.accentColor
 import io.legado.app.lib.theme.primaryColor
 import io.legado.app.ui.book.info.BookInfoNavigator
 import io.legado.app.ui.main.MainViewModel
+import io.legado.app.ui.main.bookshelf.ShelfHeaderBanner
+import io.legado.app.ui.main.bookshelf.ShelfHeaderDisplayState
 import io.legado.app.ui.main.bookshelf.compose.BookshelfBookItemUi
 import io.legado.app.ui.main.bookshelf.compose.BookshelfGridItem
 import io.legado.app.ui.main.bookshelf.compose.BookshelfItemUi
@@ -149,6 +152,8 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
 
     override fun onResume() {
         super.onResume()
+        // 从图集管理/应用主题等页面返回时，强制头图重读当前选中的日/夜套与图片
+        ShelfHeaderDisplayState.notifyChanged()
         if (scrollToTopWhenReturnFromRead) {
             scrollToTopWhenReturnFromRead = false
             binding.root.post {
@@ -339,6 +344,9 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
                     bottom = marginDp + bottomBarPadding + 12.dp
                 )
             ) {
+                item(key = "shelf_header", span = { GridItemSpan(maxLineSpan) }) {
+                    ShelfHeaderBanner(horizontalMarginDp = marginDp.coerceAtLeast(2.dp))
+                }
                 items(
                     items = composeItems,
                     key = { it.key },
@@ -425,6 +433,9 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
                     bottom = marginDp + bottomBarPadding + 12.dp
                 )
             ) {
+                item(key = "shelf_header") {
+                    ShelfHeaderBanner()
+                }
                 items(
                     items = composeItems,
                     key = { it.key },

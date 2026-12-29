@@ -1,5 +1,6 @@
 package io.legado.app.ui.widget.compose
 
+import android.content.Context
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyListState
@@ -7,10 +8,14 @@ import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.toThemeTextColorOrNull
 import my.nanihadesuka.compose.InternalLazyColumnScrollbar
 import my.nanihadesuka.compose.InternalLazyVerticalGridScrollbar
 import my.nanihadesuka.compose.ScrollbarLayoutSide
@@ -68,12 +73,19 @@ fun ComposeLazyGridFastScroller(
     )
 }
 
+/** 书源管理等管理页快速滚动条滑块的 ARGB 颜色（日/夜与自定义字体色同源）。 */
+fun legadoScrollbarThumbColor(context: Context): Int {
+    val base = AppConfig.uiFontColor.toThemeTextColorOrNull() ?: context.secondaryTextColor
+    return androidx.compose.ui.graphics.Color(base).copy(alpha = 0.54f).toArgb()
+}
+
 @Composable
 private fun rememberLegadoScrollbarSettings(
     minThumbHeight: Dp,
     viewportMainAxisPx: Int
 ): ScrollbarSettings {
-    val palette = rememberAppManagementPalette()
+    val context = LocalContext.current
+    val thumbColor = androidx.compose.ui.graphics.Color(legadoScrollbarThumbColor(context))
     val minThumbPx = with(LocalDensity.current) { minThumbHeight.toPx() }
     val minThumbFraction = if (viewportMainAxisPx > 0) {
         (minThumbPx / viewportMainAxisPx).coerceIn(0.045f, 0.12f)
@@ -90,8 +102,8 @@ private fun rememberLegadoScrollbarSettings(
         thumbShape = CircleShape,
         thumbMinLength = minThumbFraction,
         thumbMaxLength = maxThumbFraction,
-        thumbUnselectedColor = palette.settings.secondaryText.copy(alpha = 0.54f),
-        thumbSelectedColor = palette.settings.secondaryText.copy(alpha = 0.82f),
+        thumbUnselectedColor = thumbColor,
+        thumbSelectedColor = thumbColor.copy(alpha = 0.82f),
         selectionMode = ScrollbarSelectionMode.Thumb,
         selectionActionable = ScrollbarSelectionActionable.WhenVisible,
         hideDelayMillis = 900,

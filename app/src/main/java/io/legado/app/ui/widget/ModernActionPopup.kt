@@ -60,6 +60,7 @@ import io.legado.app.ui.widget.compose.rememberAppDialogStyle
 import io.legado.app.ui.widget.compose.toMiuixPalette
 import io.legado.app.utils.activity
 import io.legado.app.utils.dpToPx
+import io.legado.app.utils.hideSoftInput
 
 object ModernActionPopup {
 
@@ -97,10 +98,22 @@ object ModernActionPopup {
             backCallback?.remove()
             anchor.removeOnAttachStateChangeListener(anchorDetachListener)
             host.removeOnAttachStateChangeListener(hostDetachListener)
+            // 弹窗覆盖层移除后，Android 会把焦点恢复到之前的可聚焦控件，
+            // 若页面带搜索框就会自动弹输入法；这里先把焦点交给不可编辑的锚点并收起输入法。
+            runCatching {
+                val decor = anchor.activity?.window?.decorView
+                decor?.findFocus()?.clearFocus()
+                if (anchor.isAttachedToWindow) anchor.requestFocus() else host.requestFocus()
+                decor?.hideSoftInput()
+                overlay.post { decor?.hideSoftInput() }
+            }
             val delay = if (AppConfig.isEInkMode) 0L else 170L
             overlay.postDelayed({
                 if (overlay.parent === host) {
                     host.removeView(overlay)
+                }
+                runCatching {
+                    anchor.activity?.window?.decorView?.hideSoftInput()
                 }
             }, delay)
         }

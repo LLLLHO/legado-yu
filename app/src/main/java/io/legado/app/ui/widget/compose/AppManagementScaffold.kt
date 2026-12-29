@@ -157,12 +157,11 @@ private fun AppManagementTopBar(
             }
         }
         if (onSearchChange != null) {
-            AppManagementSearchField(
+            AppManagementSearchBar(
                 query = searchQuery.orEmpty(),
-                hint = searchHint.orEmpty(),
+                hint = searchHint.orEmpty().ifBlank { stringResource(R.string.search) },
                 palette = palette,
-                onQueryChange = onSearchChange,
-                modifier = Modifier.padding(start = 12.dp, end = 12.dp, bottom = 8.dp)
+                onQueryChange = onSearchChange
             )
         }
     }
@@ -191,72 +190,6 @@ private fun AppManagementTopAction(
             tint = if (action.danger) palette.settings.danger else contentColor,
             onClick = action.onClick
         )
-    }
-}
-
-@Composable
-private fun AppManagementSearchField(
-    query: String,
-    hint: String,
-    palette: AppManagementPalette,
-    onQueryChange: (String) -> Unit,
-    modifier: Modifier = Modifier
-) {
-    LegadoMiuixCard(
-        modifier = modifier.fillMaxWidth(),
-        color = Color(palette.settings.row),
-        contentColor = palette.settings.primaryText,
-        cornerRadius = palette.miuix.actionRadius ?: 12.dp,
-        insidePadding = PaddingValues(horizontal = 12.dp, vertical = 7.dp)
-    ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Icon(
-                painter = painterResource(id = R.drawable.ic_search),
-                contentDescription = null,
-                tint = palette.settings.secondaryText,
-                modifier = Modifier.size(18.dp)
-            )
-            Spacer(modifier = Modifier.width(8.dp))
-            BasicTextField(
-                value = query,
-                onValueChange = onQueryChange,
-                singleLine = true,
-                textStyle = TextStyle(
-                    color = palette.settings.primaryText,
-                    fontSize = 14.sp,
-                    fontFamily = palette.settings.bodyFontFamily
-                ),
-                cursorBrush = SolidColor(palette.settings.accent),
-                modifier = Modifier.weight(1f),
-                decorationBox = { innerTextField ->
-                    Box {
-                        if (query.isBlank()) {
-                            Text(
-                                text = hint,
-                                color = palette.settings.secondaryText,
-                                fontSize = 14.sp,
-                                fontFamily = palette.settings.bodyFontFamily,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
-                            )
-                        }
-                        innerTextField()
-                    }
-                }
-            )
-            if (query.isNotEmpty()) {
-                AppManagementIconAction(
-                    iconRes = R.drawable.ic_baseline_close,
-                    contentDescription = null,
-                    tint = palette.settings.secondaryText,
-                    onClick = { onQueryChange("") },
-                    modifier = Modifier.size(32.dp)
-                )
-            }
-        }
     }
 }
 

@@ -1,5 +1,6 @@
 package io.legado.app.ui.widget.compose
 
+import android.content.DialogInterface
 import android.os.Bundle
 import android.view.Gravity
 import android.view.KeyEvent
@@ -13,6 +14,7 @@ import io.legado.app.R
 import io.legado.app.help.config.AppConfig
 import io.legado.app.utils.dpToPx
 import io.legado.app.utils.LogUtils
+import io.legado.app.utils.hideSoftInput
 import io.legado.app.utils.setBackgroundKeepPadding
 import io.legado.app.utils.setLayout
 import io.legado.app.utils.windowSize
@@ -84,6 +86,22 @@ abstract class ComposeDialogFragment : DialogFragment() {
         } else {
             setLayout(dialogWidth, dialogHeight)
         }
+    }
+
+    override fun onDismiss(dialog: DialogInterface) {
+        // 弹窗（含新建/重命名输入框）关闭时统一收起输入法并清焦点，
+        // 避免焦点回落到底层页面的搜索框并自动弹出键盘
+        runCatching {
+            this.dialog?.window?.decorView?.let { decor ->
+                decor.findFocus()?.clearFocus()
+                decor.hideSoftInput()
+            }
+            activity?.window?.decorView?.let { decor ->
+                decor.findFocus()?.clearFocus()
+                decor.hideSoftInput()
+            }
+        }
+        super.onDismiss(dialog)
     }
 
     private fun handleDialogBack(): Boolean {

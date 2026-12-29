@@ -60,6 +60,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import io.legado.app.R
+import io.legado.app.help.config.ShelfHeaderCollectionManager
 import io.legado.app.ui.widget.compose.AppDialogStyle
 import io.legado.app.ui.widget.compose.ComposeDialogFragment
 import io.legado.app.ui.widget.compose.AppDialogSize
@@ -88,7 +89,9 @@ data class BookshelfConfigValues(
     val showBookname: Int,
     val listItemStyle: Int,
     val listIntroLines: Int,
-    val margin: Int
+    val margin: Int,
+    val shelfHeaderMaxHeightDp: Int = ShelfHeaderCollectionManager.DEFAULT_MAX_HEIGHT_DP,
+    val shelfHeaderWidthPercent: Int = ShelfHeaderCollectionManager.DEFAULT_WIDTH_PERCENT
 )
 
 private data class BookshelfConfigOption(
@@ -117,6 +120,11 @@ private data class BookshelfConfigTexts(
     val listIntroLinesLabel: String,
     val marginTitle: String,
     val marginLabel: String,
+    val shelfHeaderHeightTitle: String,
+    val shelfHeaderHeightLabel: String,
+    val shelfHeaderHeightCaption: String,
+    val shelfHeaderWidthLabel: String,
+    val shelfHeaderWidthCaption: String,
     val cancelLabel: String,
     val applyLabel: String
 )
@@ -170,7 +178,9 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
         showBookname = 0,
         listItemStyle = 0,
         listIntroLines = 2,
-        margin = 12
+        margin = 12,
+        shelfHeaderMaxHeightDp = ShelfHeaderCollectionManager.DEFAULT_MAX_HEIGHT_DP,
+        shelfHeaderWidthPercent = ShelfHeaderCollectionManager.DEFAULT_WIDTH_PERCENT
     )
     private var onApply: ((BookshelfConfigValues) -> Unit)? = null
     private var onPreviewMarginChange: ((Int) -> Unit)? = null
@@ -205,6 +215,16 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
                                     previewMarginChanged = true
                                     onPreviewMarginChange?.invoke(nextValues.margin.coerceIn(0, 60))
                                 }
+                                if (nextValues.shelfHeaderMaxHeightDp != previousValues.shelfHeaderMaxHeightDp) {
+                                    ShelfHeaderDisplayState.previewMaxHeightDp =
+                                        nextValues.shelfHeaderMaxHeightDp
+                                    ShelfHeaderDisplayState.notifyChanged()
+                                }
+                                if (nextValues.shelfHeaderWidthPercent != previousValues.shelfHeaderWidthPercent) {
+                                    ShelfHeaderDisplayState.previewWidthPercent =
+                                        nextValues.shelfHeaderWidthPercent
+                                    ShelfHeaderDisplayState.notifyChanged()
+                                }
                             }
                         )
                     },
@@ -230,6 +250,13 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
         super.onDismiss(dialog)
         if (!applied && previewMarginChanged) {
             onPreviewMarginChange?.invoke(initialValues.margin.coerceIn(0, 60))
+        }
+        if (!applied || ShelfHeaderDisplayState.previewMaxHeightDp > 0 ||
+            ShelfHeaderDisplayState.previewWidthPercent > 0
+        ) {
+            ShelfHeaderDisplayState.previewMaxHeightDp = 0
+            ShelfHeaderDisplayState.previewWidthPercent = 0
+            ShelfHeaderDisplayState.notifyChanged()
         }
     }
 
@@ -285,6 +312,11 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
             listIntroLinesLabel = getString(R.string.bookshelf_list_intro_lines),
             marginTitle = getString(R.string.margin),
             marginLabel = getString(R.string.margin),
+            shelfHeaderHeightTitle = "书架头图",
+            shelfHeaderHeightLabel = "头图高度 (dp)",
+            shelfHeaderHeightCaption = "100% 宽度时与书架卡片外框同宽；图片裁切填满，圆角跟随书架卡片",
+            shelfHeaderWidthLabel = "头图宽度 (%)",
+            shelfHeaderWidthCaption = "100% 与书架卡片外框同宽（含卡片边框色），可调小",
             cancelLabel = getString(android.R.string.cancel),
             applyLabel = getString(android.R.string.ok)
         )
@@ -449,8 +481,34 @@ private fun BookshelfConfigContent(
             title = texts.marginLabel,
             value = values.margin,
             range = 0..60,
+            step = 1,
             style = style,
             onValueChange = { onValuesChange(values.copy(margin = it)) }
+        )
+    }
+    ConfigSection(
+        title = texts.shelfHeaderHeightTitle,
+        style = style,
+        spec = spec
+    ) {
+        BookshelfSliderRow(
+            title = texts.shelfHeaderHeightLabel,
+            value = values.shelfHeaderMaxHeightDp,
+            range = ShelfHeaderCollectionManager.MIN_MAX_HEIGHT_DP..ShelfHeaderCollectionManager.MAX_MAX_HEIGHT_DP,
+            step = 1,
+            style = style,
+            caption = texts.shelfHeaderHeightCaption,
+            onValueChange = { onValuesChange(values.copy(shelfHeaderMaxHeightDp = it)) }
+        )
+        Spacer(modifier = Modifier.height(6.dp))
+        BookshelfSliderRow(
+            title = texts.shelfHeaderWidthLabel,
+            value = values.shelfHeaderWidthPercent,
+            range = ShelfHeaderCollectionManager.MIN_WIDTH_PERCENT..ShelfHeaderCollectionManager.MAX_WIDTH_PERCENT,
+            step = 1,
+            style = style,
+            caption = texts.shelfHeaderWidthCaption,
+            onValueChange = { onValuesChange(values.copy(shelfHeaderWidthPercent = it)) }
         )
     }
 }
@@ -1051,9 +1109,12 @@ private fun BookshelfSliderRow(
     value: Int,
     range: IntRange,
     style: AppDialogStyle,
+    step: Int = 1,
+    caption: String? = null,
     onValueChange: (Int) -> Unit
 ) {
     val palette = style.toMiuixPalette()
+    val safeStep = step.coerceAtLeast(1)
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(style.actionRadius),
@@ -1094,15 +1155,75 @@ private fun BookshelfSliderRow(
                     )
                 }
             }
-            LegadoMiuixSlider(
-                value = value.toFloat(),
-                onValueChange = {
-                    onValueChange(it.roundToInt().coerceIn(range.first, range.last))
-                },
-                palette = palette,
-                modifier = Modifier.height(28.dp),
-                valueRange = range.first.toFloat()..range.last.toFloat(),
-                steps = (range.last - range.first - 1).coerceAtLeast(0)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                BookshelfStepButton(
+                    text = "−",
+                    enabled = value > range.first,
+                    style = style,
+                    onClick = { onValueChange((value - safeStep).coerceIn(range.first, range.last)) }
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                LegadoMiuixSlider(
+                    value = value.toFloat(),
+                    onValueChange = {
+                        onValueChange(it.roundToInt().coerceIn(range.first, range.last))
+                    },
+                    palette = palette,
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(28.dp),
+                    valueRange = range.first.toFloat()..range.last.toFloat(),
+                    steps = (range.last - range.first - 1).coerceAtLeast(0)
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                BookshelfStepButton(
+                    text = "+",
+                    enabled = value < range.last,
+                    style = style,
+                    onClick = { onValueChange((value + safeStep).coerceIn(range.first, range.last)) }
+                )
+            }
+            if (!caption.isNullOrBlank()) {
+                Text(
+                    text = caption,
+                    color = style.secondaryText,
+                    fontSize = 11.sp,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(top = 2.dp, bottom = 2.dp)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun BookshelfStepButton(
+    text: String,
+    enabled: Boolean,
+    style: AppDialogStyle,
+    onClick: () -> Unit
+) {
+    Surface(
+        modifier = Modifier
+            .size(30.dp)
+            .clip(CircleShape)
+            .clickable(enabled = enabled, onClick = onClick),
+        shape = CircleShape,
+        color = if (enabled) style.fieldSurface else style.fieldSurface.copy(alpha = 0.45f),
+        contentColor = if (enabled) style.primaryText else style.secondaryText.copy(alpha = 0.45f),
+        tonalElevation = 0.dp,
+        shadowElevation = 0.dp
+    ) {
+        Box(contentAlignment = Alignment.Center) {
+            Text(
+                text = text,
+                color = if (enabled) style.primaryText else style.secondaryText.copy(alpha = 0.45f),
+                fontSize = 18.sp,
+                fontWeight = FontWeight.Medium
             )
         }
     }
