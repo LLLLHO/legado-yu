@@ -48,7 +48,6 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 <!-- LATEST_RELEASE_START -->
 > **v3.26.122614** · 2026-12-29 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122614/legado_app_3.26.122614_326122614.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
 
-**作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！**
 ### 新增
 「书架头图设置」：应用主题新增第 5 项「书架头图」，与封面图集一样管理，支持创建图集、导入/导出 ZIP、重命名、删除、按名称搜索；日间/夜间主题独立选择与切换。应用主题包完整携带书架头图：日/夜绑定的头图套与「无书架头图」随主题包导出、导入，切换主题包自动应用。
 「书架布局」：书架头图展示，网格/列表书架以默认已第一张图为当前头图，圆角跟随面板圆角；同一套内多图在书架页点一下即可切换下一张，书架布局新增头图高度与宽度调节滑杆，100% 宽度与书架卡片外框同宽；
