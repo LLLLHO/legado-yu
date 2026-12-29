@@ -4,13 +4,13 @@
 
 # 阅读YU
 
-**【作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！】**
+**作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！**
 
 forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；上游依次为 [Luoyacheng/legado-E](https://github.com/Luoyacheng/legado-E) → [gedoor/legado](https://github.com/gedoor/legado)）
 
 **雨落书页，安静阅读。**
 
-[![版本](https://img.shields.io/badge/version-3.26.122613-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
+[![版本](https://img.shields.io/badge/version-3.26.122614-3E8FD6?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
 [![平台](https://img.shields.io/badge/platform-Android%208%2B-34A853?style=flat-square)](https://github.com/LLLLHO/legado-yu/releases)
 [![许可证](https://img.shields.io/badge/license-GPL--3.0-orange?style=flat-square)](LICENSE)
 [![上游](https://img.shields.io/badge/forked%20from-rimvoid%2Flegado-blue?style=flat-square)](https://github.com/rimvoid/legado)
@@ -29,52 +29,37 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 ## 📥 下载与更新
 
 - [GitHub Releases](https://github.com/LLLLHO/legado-yu/releases) — 安装包与更新说明（应用内「检查更新」也读取这里）
-- 当前版本：`3.26.122613`，arm64-v8a 与 armeabi-v7a 双架构（包名 `io.legado.app.debug`）
+- 当前版本：`3.26.122614`，arm64-v8a 与 armeabi-v7a 双架构（包名 `io.legado.app.debug`）
 - ⚠️ 本分支签名与原版不同，无法直接覆盖安装；请先导出书架/书源/进度备份，卸载原版后安装。已装 `3.26.122400` 及以上可直接覆盖升级。
 
 ## ✨ 本分支改动
 
 | 类别 | 说明 |
 | --- | --- |
-| 🚫 默认隐藏 AI | AI 入口默认全部隐藏，「外观与 AI」改名「外观」；「关于 → 阅读YU → 显示 AI 功能」重启可一键恢复AI功能 |
-| 🔍 主题搜索 | 应用主题、界面主题、顶栏、底栏、封面图集均可**搜索**， 修改：导入应用主题后**无需改名**，夜间模式下改名的字色问题|
-| ✏️ 划线与想法 | 新增划线与想法，与书签并列，可自选颜色、JSON/MD 导出与备份恢复（原生渲染下划线不可见） |
-| 🖌️ 高亮规则 | 新增日/夜启用开关、正则预选，**可绑定模板，导出模板时可选是否导出高亮** |
-| 📖 书架与 EPUB阅读页 | 书架新增**全书进度条**；EPUB渲染下新增**全文搜索、编辑内容、单章/整书换源** |
+| 🚫 默认隐藏 AI | AI 入口默认全部隐藏，「外观与 AI」改名「外观」；「关于 → 阅读YU → 显示 AI 功能」重启可一键恢复 |
+| 🔍 五处主题搜索 | 顶栏、底栏、封面图集、界面主题、应用主题各自实时过滤、一键清空、日夜记忆关键词 |
+| ✏️ 划线与想法 | 两套独立记录、四标签目录、自选颜色与「无色」、JSON/MD 导出与备份恢复 |
+| 🖌️ 高亮规则 | 保留 ARC 完整样式与九宫格气泡；日/夜独立开关、正则预选、高级编辑页可绑定模板、兼容 `.red` |
+| 📖 书架与 EPUB | 全书进度条常显（未读 0%）；EPUB 全文搜索与命中定位、⋮ 编辑内容、单章/整书换源 |
 | 🆕 独立更新源与图标 | 检查更新只认本仓库 Release；换上「雨落书页」图标 |
 
 ## 📝 最新版本更新内容
 
 <!-- LATEST_RELEASE_START -->
-> **v3.26.122613** · 2026-12-27 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122613/legado_app_3.26.122613_326122613.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
+> **v3.26.122614** · 2026-12-29 · [下载 APK](https://github.com/LLLLHO/legado-yu/releases/download/v3.26.122614/legado_app_3.26.122614_326122614.apk) · [全部版本](https://github.com/LLLLHO/legado-yu/releases)
 
-阅读YU 3.26.122613，基于 rimvoid/legado（阅读 Archive v3.26.09242230）。以下为相对原版的全部改动。
-
-**【作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！】**
-
+**作者肘击AI跟随自己喜好做着玩的，可能bug很多！！！**
 ### 新增
-- 「雨落书页」新图标，应用名改为阅读YU。
-- 五处主题搜索：顶栏、底栏、封面图集、界面主题、应用主题各自独立搜索，实时过滤、一键清空、日夜标签各自记忆关键词。
-- 划线与想法两套独立记录与四标签目录，支持 EPUB 与原生渲染下显示、点击编辑、长按分享、JSON/MD 导出及备份恢复。
-- 划线与想法自选颜色，含「无色」与自定义吸管取色；想法底色整段铺色并覆盖高亮规则，不改行距；卡片布局紧凑。
-- 高亮规则日间/夜间独立开关、常用正则预选，高级编辑页可绑定阅读模板，兼容 `.red` 规则包。
-- 书架「显示阅读进度」开关，全书进度条常显、未读显示 0%，与阅读页全书进度同口径。
-- EPUB 渲染模式新增全文搜索与命中定位。
-- EPUB 渲染模式右上角 ⋮ 菜单新增「编辑内容」，可打开、保存刷新与重置还原。
-- 「关于 → 阅读YU → 显示 AI 功能」一键开关，重启可恢复全部 AI 入口。
-- 独立更新源，检查更新只认本仓库正式 Release。
-
-### 优化
-- AI 入口默认全部隐藏，「外观与 AI」改名为「外观」。
-- 高亮规则列表改为紧凑行，仅保留日间/夜间两个开关。
-- 长按换源改为「单章换源 / 整书换源」二选一。
-- 发布构建仅含 arm64-v8a 与 armeabi-v7a 双架构，安装包约 44.8 MB。
-
+「书架头图设置」：应用主题新增第 5 项「书架头图」，与封面图集一样管理，支持创建图集、导入/导出 ZIP、重命名、删除、按名称搜索；日间/夜间主题独立选择与切换。应用主题包完整携带书架头图：日/夜绑定的头图套与「无书架头图」随主题包导出、导入，切换主题包自动应用。
+「书架布局」：书架头图展示，网格/列表书架以默认已第一张图为当前头图，圆角跟随面板圆角；同一套内多图在书架页点一下即可切换下一张，书架布局新增头图高度与宽度调节滑杆，100% 宽度与书架卡片外框同宽；
+### 优化 / 调整
+调整主题搜索框统一复用「我的」设置页搜索框样式；
+优化全文搜索结果界面；
+去除书籍详情页打开后整体发灰的半透明遮罩。
 ### 修复
-- 主题包导入不再覆盖旧主题、编辑页名称夜间字色、首页封面偶尔残缺。
-- 数据库升级兼容旧书与旧备份。
+修复编辑主题保存后焦点自动落到搜索框并弹出输入法的问题。
 
-> ⚠️ 安装提醒：签名与原版不同，无法直接覆盖安装；请先导出书架/书源/进度备份，卸载原版后安装本包，已装 3.26.122400 及以上可直接覆盖升级。
+> ⚠️ 安装提醒：签名与原版不同，无法直接覆盖安装。请先导出书架/书源/进度备份，卸载原版后安装本包；已装 3.26.122400 及以上可直接覆盖升级。
 <!-- LATEST_RELEASE_END -->
 
 ---
