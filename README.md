@@ -29,7 +29,7 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 
 ## ✨ 本分支相较于ARC改动
 
-# 新增：
+### 新增：
 
 | 类别 | 说明 |
 | --- | --- |
@@ -39,7 +39,7 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 | 更新图标 | 检查更新认本仓库 Release；换上「雨落书页」图标 |
 | AI | 我的→关于 可一键关闭AI相关设置（个人喜好） |
 
-修复：
+### 修复：
 
 - 修复EPUB渲染下无法**全文搜索**与**内容编辑**的问题
 - 阅读页换源长按可选“整本换源”或“单章换源”
