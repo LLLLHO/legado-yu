@@ -20,7 +20,8 @@ fun BookshelfComposeCover(
     fragment: Fragment? = null,
     lifecycle: Lifecycle? = null,
     fillBounds: Boolean = false,
-    style: CoverImageView.CoverStyle = CoverImageView.CoverStyle.GRID
+    style: CoverImageView.CoverStyle = CoverImageView.CoverStyle.GRID,
+    cornerRadiusDp: Float? = null
 ) {
     val coverRequest = remember(item.coverIdentityKey()) {
         item.toCoverRequest()
@@ -37,7 +38,8 @@ fun BookshelfComposeCover(
         preferThumb = coverRequest.preferThumb,
         forcePath = coverRequest.forcePath,
         allowNameOverlay = coverRequest.allowNameOverlay,
-        fillBounds = fillBounds
+        fillBounds = fillBounds,
+        cornerRadiusDp = cornerRadiusDp
     )
 }
 

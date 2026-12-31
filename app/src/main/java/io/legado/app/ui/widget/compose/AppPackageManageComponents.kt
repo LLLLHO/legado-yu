@@ -347,7 +347,7 @@ private fun AppPackageManageMoreButton(
 }
 
 @Composable
-private fun AppPackageManageTabs(
+fun AppPackageManageTabs(
     isNightMode: Boolean,
     palette: AppManagementPalette,
     onSwitch: (Boolean) -> Unit

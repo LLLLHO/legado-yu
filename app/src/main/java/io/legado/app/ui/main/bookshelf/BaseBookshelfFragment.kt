@@ -296,8 +296,12 @@ abstract class BaseBookshelfFragment(layoutId: Int) : VMBaseFragment<BookshelfVi
                     listItemStyle = listItemStyle,
                     listIntroLines = listIntroLines,
                     margin = AppConfig.bookshelfMargin,
+                    shelfTopLayout = AppConfig.shelfTopLayout,
                     shelfHeaderMaxHeightDp = ShelfHeaderCollectionManager.maxHeightDp(),
-                    shelfHeaderWidthPercent = ShelfHeaderCollectionManager.widthPercent()
+                    shelfHeaderWidthPercent = ShelfHeaderCollectionManager.widthPercent(),
+                    shelfHeaderFitRatio = ShelfHeaderCollectionManager.fitRatio(),
+                    shelfTopTrayColor = AppConfig.shelfTopTrayColor,
+                    shelfTopHeightDp = ShelfHeaderCollectionManager.topHeightDp()
                 ),
                 onPreviewMarginChange = ::previewBookshelfMargin,
                 onApply = { values ->
@@ -354,8 +358,35 @@ abstract class BaseBookshelfFragment(layoutId: Int) : VMBaseFragment<BookshelfVi
             ShelfHeaderCollectionManager.setWidthPercent(shelfHeaderWidthPercent)
             refreshBookshelf = true
         }
+        if (ShelfHeaderCollectionManager.fitRatio() != values.shelfHeaderFitRatio) {
+            ShelfHeaderCollectionManager.setFitRatio(values.shelfHeaderFitRatio)
+            refreshBookshelf = true
+        }
+        if (AppConfig.shelfTopTrayColor != values.shelfTopTrayColor) {
+            AppConfig.shelfTopTrayColor = values.shelfTopTrayColor
+            refreshBookshelf = true
+        }
+        val shelfTopHeightDp = values.shelfTopHeightDp.coerceIn(
+            ShelfHeaderCollectionManager.MIN_TOP_HEIGHT_DP,
+            ShelfHeaderCollectionManager.MAX_TOP_HEIGHT_DP
+        )
+        if (ShelfHeaderCollectionManager.topHeightDp() != shelfTopHeightDp) {
+            ShelfHeaderCollectionManager.setTopHeightDp(shelfTopHeightDp)
+            refreshBookshelf = true
+        }
+        val shelfTopLayout = values.shelfTopLayout.coerceIn(
+            SHELF_TOP_LAYOUT_NONE,
+            SHELF_TOP_LAYOUT_CAROUSEL
+        )
+        if (AppConfig.shelfTopLayout != shelfTopLayout) {
+            AppConfig.shelfTopLayout = shelfTopLayout
+            refreshBookshelf = true
+        }
         ShelfHeaderDisplayState.previewMaxHeightDp = 0
         ShelfHeaderDisplayState.previewWidthPercent = 0
+        ShelfHeaderDisplayState.previewFitRatio = null
+        ShelfHeaderDisplayState.previewTrayColor = null
+        ShelfHeaderDisplayState.previewTopHeightDp = 0
         ShelfHeaderDisplayState.notifyChanged()
         if (AppConfig.bookGroupStyle != groupStyle) {
             AppConfig.bookGroupStyle = groupStyle

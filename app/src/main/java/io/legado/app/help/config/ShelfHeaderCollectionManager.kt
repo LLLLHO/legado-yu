@@ -12,9 +12,11 @@ import io.legado.app.utils.compress.ZipUtils
 import io.legado.app.utils.externalFiles
 import io.legado.app.utils.fromJsonObject
 import io.legado.app.utils.getFile
+import io.legado.app.utils.getPrefBoolean
 import io.legado.app.utils.getPrefInt
 import io.legado.app.utils.getPrefString
 import io.legado.app.utils.normalizeFileName
+import io.legado.app.utils.putPrefBoolean
 import io.legado.app.utils.putPrefInt
 import io.legado.app.utils.putPrefString
 import kotlinx.coroutines.Dispatchers.IO
@@ -26,7 +28,7 @@ import java.util.UUID
 import kotlin.math.roundToInt
 
 /**
- * 阅读YU：书架头图图集。与封面图集一样按「一套一套」管理，
+ * 阅读YU：书架轮播图图集。与封面图集一样按「一套一套」管理，
  * 日/夜各自独立选一套；一套可含多张图片，默认显示该套第一张有效图片。
  */
 object ShelfHeaderCollectionManager {
@@ -38,10 +40,16 @@ object ShelfHeaderCollectionManager {
     const val DEFAULT_WIDTH_PERCENT = 100
     const val MIN_WIDTH_PERCENT = 40
     const val MAX_WIDTH_PERCENT = 100
+    const val MAX_FIT_HEIGHT_DP = 420
+    // 阅读YU：书架顶部「书封 / 书脊」高度（控制封面/书脊尺寸，托盘宽度不变）
+    const val DEFAULT_TOP_HEIGHT_DP = 150
+    const val MIN_TOP_HEIGHT_DP = 96
+    const val MAX_TOP_HEIGHT_DP = 280
+    const val DEFAULT_TRAY_CUSTOM_COLOR = 0xFF8A6A45.toInt()
 
     private const val indexFileName = "collections.json"
     private const val packageFileName = "collection.json"
-    private val imageExtensions = setOf("jpg", "jpeg", "png", "webp", "bmp")
+    private val imageExtensions = setOf("jpg", "jpeg", "png", "webp", "bmp", "img")
 
     val rootDir: File
         get() = appCtx.externalFiles.getFile("shelfHeaderCollections").apply { mkdirs() }
@@ -100,14 +108,14 @@ object ShelfHeaderCollectionManager {
         return get(isNight, id)?.images?.filter { File(it).isFile }.orEmpty()
     }
 
-    /** 当前日/夜模式下应当显示的头图路径；无绑定或明确关闭时返回 null。 */
+    /** 当前日/夜模式下应当显示的轮播图路径；无绑定或明确关闭时返回 null。 */
     fun currentImage(isNight: Boolean): String? {
         val images = availableImages(isNight)
         if (images.isEmpty()) return null
         return images[currentImageIndex(isNight) % images.size]
     }
 
-    /** 书架页点击头图时切换到本套的下一张，并记住当前位置。 */
+    /** 书架页点击轮播图时切换到本套的下一张，并记住当前位置。 */
     fun nextImage(isNight: Boolean): String? {
         val images = availableImages(isNight)
         if (images.isEmpty()) return null
@@ -122,6 +130,28 @@ object ShelfHeaderCollectionManager {
 
     fun collectionDir(collection: Collection): File {
         return typeDir(collection.isNight).getFile(collection.dirName)
+    }
+
+    /** 书架顶部「书封 / 书脊」高度（dp）：调小后书籍变小、能多显示几本，托盘宽度不变。 */
+    fun topHeightDp(): Int {
+        return appCtx.getPrefInt(PreferKey.shelfTopHeightDp, DEFAULT_TOP_HEIGHT_DP)
+            .coerceIn(MIN_TOP_HEIGHT_DP, MAX_TOP_HEIGHT_DP)
+    }
+
+    fun setTopHeightDp(value: Int) {
+        appCtx.putPrefInt(
+            PreferKey.shelfTopHeightDp,
+            value.coerceIn(MIN_TOP_HEIGHT_DP, MAX_TOP_HEIGHT_DP)
+        )
+    }
+
+    /** 托盘自定义色（记住上次选的自定义颜色，方便再次打开取色器）。 */
+    fun trayCustomColor(): Int {
+        return appCtx.getPrefInt(PreferKey.shelfTopTrayCustomColor, DEFAULT_TRAY_CUSTOM_COLOR)
+    }
+
+    fun setTrayCustomColor(value: Int) {
+        appCtx.putPrefInt(PreferKey.shelfTopTrayCustomColor, value)
     }
 
     fun maxHeightDp(): Int {
@@ -148,6 +178,25 @@ object ShelfHeaderCollectionManager {
         )
     }
 
+    /** 按原图比例显示：宽度由宽度百分比决定，高度按当前图片自身比例计算（日夜各用各的图）。 */
+    fun fitRatio(): Boolean {
+        return appCtx.getPrefBoolean(PreferKey.shelfHeaderFitRatio, true)
+    }
+
+    fun setFitRatio(value: Boolean) {
+        appCtx.putPrefBoolean(PreferKey.shelfHeaderFitRatio, value)
+    }
+
+    /** 读取原图宽高比（高 / 宽），失败返回 null。 */
+    fun imageAspect(path: String): Float? {
+        val options = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        runCatching { BitmapFactory.decodeFile(path, options) }.getOrNull()
+        val w = options.outWidth
+        val h = options.outHeight
+        if (w <= 0 || h <= 0) return null
+        return h.toFloat() / w.toFloat()
+    }
+
     fun maxHeightPx(context: Context): Int {
         val density = context.resources.displayMetrics.density
         return (maxHeightDp() * density).roundToInt()
@@ -171,7 +220,7 @@ object ShelfHeaderCollectionManager {
     }
 
     suspend fun create(name: String, isNight: Boolean): Collection = withContext(IO) {
-        val cleanName = name.trim().ifBlank { if (isNight) "夜间书架头图" else "日间书架头图" }
+        val cleanName = name.trim().ifBlank { if (isNight) "夜间书架轮播图" else "日间书架轮播图" }
         val collection = Collection(
             id = UUID.randomUUID().toString(),
             name = cleanName,
@@ -282,12 +331,12 @@ object ShelfHeaderCollectionManager {
             val raw = packageFile
                 ?.let { GSON.fromJsonObject<Collection>(it.readText()).getOrNull() }
                 ?: Collection(
-                    name = zipFile.nameWithoutExtension.ifBlank { "书架头图" },
+                    name = zipFile.nameWithoutExtension.ifBlank { "书架轮播图" },
                     isNight = fallbackIsNight,
                     updatedAt = System.currentTimeMillis()
                 )
             val isNight = raw.isNight.takeIf { packageFile != null } ?: fallbackIsNight
-            val baseName = raw.name.ifBlank { zipFile.nameWithoutExtension.ifBlank { "书架头图" } }
+            val baseName = raw.name.ifBlank { zipFile.nameWithoutExtension.ifBlank { "书架轮播图" } }
             val baseDirName = raw.dirName.ifBlank { baseName.normalizeFileName() }
                 .ifBlank { "shelf_header_${System.currentTimeMillis()}" }
             val dirName = uniqueDirName(isNight, baseDirName)

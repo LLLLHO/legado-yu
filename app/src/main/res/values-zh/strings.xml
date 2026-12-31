@@ -2104,7 +2104,7 @@ bookUrl：%7$s
     <string name="invalid_file_path">&#25991;&#20214;&#36335;&#24452;&#26080;&#25928;</string>
     <string name="is_system_tts_no_export">&#26080;&#27861;&#23548;&#20986;&#31995;&#32479;tts</string>
     <string name="click_image_way">&#28857;&#20987;&#22270;&#29255;&#26041;&#24335;</string>
-    <string name="auto_update_summary">&#27599;&#22825;&#33258;&#21160;&#26816;&#26597;&#36719;&#20214;&#26159;&#21542;&#26356;&#26032;</string>
+    <string name="auto_update_summary">有新版本时自动弹出更新提示</string>
     <string name="video_source_label">&#28304;&#65306;%s</string>
     <string name="video_origin_label">&#26469;&#28304;&#65306;%s</string>
     <string name="theme_source_builtin">&#20869;&#32622;</string>

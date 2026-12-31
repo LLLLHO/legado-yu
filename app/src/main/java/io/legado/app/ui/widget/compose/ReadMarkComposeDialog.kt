@@ -61,7 +61,7 @@ import io.legado.app.utils.showDialogFragment
 
 /** 阅读YU：自定义颜色入口的吸管图标（Lucide pipette SVG 转矢量描边）。 */
 @Composable
-private fun ReadMarkPenIcon(tint: Color) {
+fun ReadMarkPenIcon(tint: Color) {
     val vector = remember(tint) {
         ImageVector.Builder(
             name = "yu_pipette",

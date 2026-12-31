@@ -764,13 +764,18 @@ object ThemePackageManager {
                 importRedCoverGallery(unzipDir, redTheme.light, false),
                 importRedCoverGallery(unzipDir, redTheme.dark, true)
             )
+            val shelfHeaderCollections = listOfNotNull(
+                importRedShelfCarousel(unzipDir, redTheme.light, false, redTheme.name),
+                importRedShelfCarousel(unzipDir, redTheme.dark, true, redTheme.name)
+            )
             copyRedReaderSchema(unzipDir, redTheme.light)
             copyRedReaderSchema(unzipDir, redTheme.dark)
             ThemeImportResult(
                 sourceName = redTheme.name,
                 themes = entries,
                 navigationBars = navigationBars,
-                coverCollections = coverCollections
+                coverCollections = coverCollections,
+                shelfHeaderCollections = shelfHeaderCollections
             )
         } catch (e: Throwable) {
             if (e is IllegalArgumentException) throw e
@@ -860,6 +865,67 @@ object ThemePackageManager {
             File(packageDir, "collection.json").writeText(GSON.toJson(collection))
             ZipUtils.zipFile(packageDir, zipFile)
             return CoverCollectionManager.importZip(appCtx, zipFile, isNightTheme)
+        } finally {
+            zipFile.delete()
+            FileUtils.delete(packageDir, deleteRootDir = true)
+        }
+    }
+
+    /** 从 .red 主题包的 bookshelf_carousel 自动识别轮播图，按日/夜加入书架轮播图图集。 */
+    private suspend fun importRedShelfCarousel(
+        root: File,
+        colors: RedThemeColors?,
+        isNightTheme: Boolean,
+        themeName: String
+    ): ShelfHeaderCollectionManager.Collection? {
+        val modeDir = if (isNightTheme) "dark" else "light"
+        val sourceDir = File(root, "$modeDir/bookshelf_carousel").takeIf { it.isDirectory } ?: return null
+        val manifestFile = File(sourceDir, "manifest.json")
+        val manifest = if (manifestFile.isFile) {
+            GSON.fromJsonArray<RedCarouselManifestItem>(manifestFile.readText())
+                .getOrNull()
+                .orEmpty()
+        } else {
+            emptyList()
+        }
+        val wanted = colors?.bookshelfCarouselImageUrls.orEmpty().filter { it.isNotBlank() }
+        val orderedFiles = if (manifest.isNotEmpty()) {
+            manifest.filter { wanted.isEmpty() || it.url in wanted }
+                .mapNotNull { item ->
+                    item.file.takeIf { it.isNotBlank() }?.let { File(sourceDir, it) }
+                }
+        } else {
+            sourceDir.listFiles()?.filter { it.isFile && it.extension.lowercase() != "json" }
+                ?.sortedBy { it.name }.orEmpty()
+        }
+        val sources = orderedFiles.filter { it.isFile }
+        if (sources.isEmpty()) return null
+        val packageDir = tempDir.getFile("red_shelf_${System.currentTimeMillis()}").apply {
+            if (exists()) FileUtils.delete(this, deleteRootDir = true)
+            mkdirs()
+        }
+        val imagesDir = packageDir.getFile("images").apply { mkdirs() }
+        val zipFile = tempDir.getFile("red_shelf_${System.currentTimeMillis()}.zip")
+        return try {
+            val images = sources.mapIndexedNotNull { index, source ->
+                val ext = source.extension.ifBlank { "img" }.lowercase()
+                val target = File(imagesDir, "carousel_${index + 1}.$ext")
+                source.copyTo(target, overwrite = true)
+                "images/${target.name}"
+            }
+            if (images.isEmpty()) return null
+            val cleanName = themeName.ifBlank { "RED Carousel" }
+            val collection = ShelfHeaderCollectionManager.Collection(
+                id = UUID.randomUUID().toString(),
+                name = cleanName,
+                dirName = cleanName.normalizeFileName(),
+                isNight = isNightTheme,
+                images = images,
+                updatedAt = System.currentTimeMillis()
+            )
+            File(packageDir, "collection.json").writeText(GSON.toJson(collection))
+            ZipUtils.zipFile(packageDir, zipFile)
+            ShelfHeaderCollectionManager.importZip(zipFile, isNightTheme)
         } finally {
             zipFile.delete()
             FileUtils.delete(packageDir, deleteRootDir = true)
@@ -1503,7 +1569,8 @@ object ThemePackageManager {
         val sourceName: String = "",
         val themes: List<Entry> = emptyList(),
         val navigationBars: List<NavigationBarIconConfig.Entry> = emptyList(),
-        val coverCollections: List<CoverCollectionManager.Collection> = emptyList()
+        val coverCollections: List<CoverCollectionManager.Collection> = emptyList(),
+        val shelfHeaderCollections: List<ShelfHeaderCollectionManager.Collection> = emptyList()
     )
 
     @Keep
@@ -1525,6 +1592,12 @@ object ThemePackageManager {
     @Keep
     private data class RedNameMeta(
         val name: String = ""
+    )
+
+    @Keep
+    private data class RedCarouselManifestItem(
+        val url: String = "",
+        val file: String = ""
     )
 
     @Keep
@@ -1559,6 +1632,7 @@ object ThemePackageManager {
         val backgroundImageFit: String = "",
         val backgroundImageOpacity: Float? = null,
         val coverGalleryId: String = "",
+        val bookshelfCarouselImageUrls: List<String> = emptyList(),
         val navbarPackId: String = "",
         val readerColorSchemaId: String = "",
         val cardShadow: Int? = null,

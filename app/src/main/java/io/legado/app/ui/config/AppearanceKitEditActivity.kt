@@ -260,11 +260,11 @@ private fun AppearanceKitEditScreen(
                 onKitChange(kit.copy(binding = it))
             }, onSelect)
             Spacer(Modifier.height(14.dp))
-            AppSettingSectionTitle(title = "头图资源", palette = palette)
+            AppSettingSectionTitle(title = "轮播图资源", palette = palette)
             SettingPanel(palette = palette) {
                 SettingChoiceRow(
-                    title = "书架头图设置",
-                    value = "管理书架头图的日间和夜间样式",
+                    title = "书架轮播图设置",
+                    value = "管理书架轮播图的日间和夜间样式",
                     palette = palette,
                     onClick = onManageShelfHeaders
                 )
@@ -384,7 +384,7 @@ private fun BindingSection(
             onBindingChange(binding.copy().apply { if (isNight) nightCoverCollection = it else dayCoverCollection = it })
         }, onSelect)
         BindingRow(
-            "书架头图",
+            "书架轮播图",
             if (isNight) binding.nightShelfHeaderCollection else binding.dayShelfHeaderCollection,
             options.shelfHeaderCollections,
             "不绑定（保持当前）",

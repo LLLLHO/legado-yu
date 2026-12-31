@@ -56,7 +56,7 @@ import io.legado.app.lib.theme.accentColor
 import io.legado.app.lib.theme.primaryColor
 import io.legado.app.ui.book.info.BookInfoNavigator
 import io.legado.app.ui.main.MainViewModel
-import io.legado.app.ui.main.bookshelf.ShelfHeaderBanner
+import io.legado.app.ui.main.bookshelf.ShelfTopStage
 import io.legado.app.ui.main.bookshelf.ShelfHeaderDisplayState
 import io.legado.app.ui.main.bookshelf.compose.BookshelfBookItemUi
 import io.legado.app.ui.main.bookshelf.compose.BookshelfGridItem
@@ -152,7 +152,7 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
 
     override fun onResume() {
         super.onResume()
-        // 从图集管理/应用主题等页面返回时，强制头图重读当前选中的日/夜套与图片
+        // 从图集管理/应用主题等页面返回时，强制轮播图重读当前选中的日/夜套与图片
         ShelfHeaderDisplayState.notifyChanged()
         if (scrollToTopWhenReturnFromRead) {
             scrollToTopWhenReturnFromRead = false
@@ -345,7 +345,13 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
                 )
             ) {
                 item(key = "shelf_header", span = { GridItemSpan(maxLineSpan) }) {
-                    ShelfHeaderBanner(horizontalMarginDp = marginDp.coerceAtLeast(2.dp))
+                    ShelfTopStage(
+                        books = composeItems,
+                        onBookClick = ::onComposeItemClick,
+                        fragment = this@BooksFragment,
+                        lifecycle = viewLifecycleOwner.lifecycle,
+                        horizontalMarginDp = marginDp.coerceAtLeast(2.dp)
+                    )
                 }
                 items(
                     items = composeItems,
@@ -434,7 +440,12 @@ class BooksFragment() : BaseFragment(R.layout.fragment_books) {
                 )
             ) {
                 item(key = "shelf_header") {
-                    ShelfHeaderBanner()
+                    ShelfTopStage(
+                        books = composeItems,
+                        onBookClick = ::onComposeItemClick,
+                        fragment = this@BooksFragment,
+                        lifecycle = viewLifecycleOwner.lifecycle
+                    )
                 }
                 items(
                     items = composeItems,

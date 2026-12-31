@@ -298,7 +298,7 @@ object AppearanceKitManager {
     ): Boolean {
         val ref = when {
             ShelfHeaderCollectionManager.isExplicitlyDisabled(isNight) ->
-                ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架头图")
+                ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架轮播图")
             else -> collection?.let { ComponentRef(it.id, it.name) }
         }
         return updateCurrentBinding { binding ->
@@ -340,7 +340,7 @@ object AppearanceKitManager {
                 .filter { it.source != CoverCollectionManager.Source.REMOTE }
                 .map { ComponentRef(it.collection.id, it.collection.name) },
             shelfHeaderCollections = listOf(
-                ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架头图")
+                ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架轮播图")
             ) + ShelfHeaderCollectionManager.load(isNight).map {
                 ComponentRef(it.id, it.name)
             }
@@ -460,7 +460,7 @@ object AppearanceKitManager {
                     KitComponentType.SHELF_HEADER_NONE.name -> {
                         importedBinding.setShelfHeaderCollection(
                             component.isNight,
-                            ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架头图")
+                            ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架轮播图")
                         )
                     }
                 }
@@ -557,7 +557,7 @@ object AppearanceKitManager {
 
     private fun applyShelfHeaderRef(binding: KitBinding, isNight: Boolean) {
         val ref = if (isNight) binding.nightShelfHeaderCollection else binding.dayShelfHeaderCollection
-        // null = 不绑定（保持当前），NONE_ID = 明确无书架头图，其余 = 选中的头图套
+        // null = 不绑定（保持当前），NONE_ID = 明确无书架轮播图，其余 = 选中的头图套
         when (ref?.dirName) {
             null -> Unit
             ShelfHeaderCollectionManager.NONE_ID ->
@@ -648,6 +648,9 @@ object AppearanceKitManager {
         result.coverCollections.forEach {
             binding.setCoverCollection(it.isNight, ComponentRef(it.id, it.name))
         }
+        result.shelfHeaderCollections.forEach {
+            binding.setShelfHeaderCollection(it.isNight, ComponentRef(it.id, it.name))
+        }
         return saveOrReplaceKit(
             StoredAppearanceKit(
                 id = "theme_${name.normalizeFileName()}",
@@ -726,7 +729,7 @@ object AppearanceKitManager {
 
     private fun currentShelfHeaderRef(isNight: Boolean): ComponentRef? {
         if (ShelfHeaderCollectionManager.isExplicitlyDisabled(isNight)) {
-            return ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架头图")
+            return ComponentRef(ShelfHeaderCollectionManager.NONE_ID, "无书架轮播图")
         }
         val id = ShelfHeaderCollectionManager.selectedCollectionId(isNight) ?: return null
         val collection = ShelfHeaderCollectionManager.get(isNight, id) ?: return null
@@ -977,8 +980,8 @@ data class StoredAppearanceKit(
             binding.dayNavigationBar?.let { "底栏" } ?: binding.nightNavigationBar?.let { "底栏" },
             binding.dayTopBar?.let { "顶栏" } ?: binding.nightTopBar?.let { "顶栏" },
             binding.dayCoverCollection?.let { "封面" } ?: binding.nightCoverCollection?.let { "封面" },
-            binding.dayShelfHeaderCollection?.let { "书架头图" }
-                ?: binding.nightShelfHeaderCollection?.let { "书架头图" }
+            binding.dayShelfHeaderCollection?.let { "书架轮播图" }
+                ?: binding.nightShelfHeaderCollection?.let { "书架轮播图" }
         ).distinct()
         return AppearanceKit(
             id = id,

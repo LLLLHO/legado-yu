@@ -3,12 +3,16 @@ package io.legado.app.ui.config
 import android.graphics.BitmapFactory
 import android.net.Uri
 import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
 import android.view.View
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -84,7 +88,7 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
 
-/** 阅读YU：书架头图图集管理，与封面图集一样按「一套一套」导入与管理，跟随应用主题。 */
+/** 阅读YU：书架轮播图图集管理，与封面图集一样按「一套一套」导入与管理，跟随应用主题。 */
 class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
 
     companion object {
@@ -126,8 +130,25 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
         if (it.uri != null) toastOnUi(R.string.export_success)
     }
 
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        if (detailMode) {
+            menu.add(R.string.cover_collection_import_images).apply {
+                setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS)
+            }
+        }
+        return true
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        if (detailMode) {
+            addImages.launch("image/*")
+            return true
+        }
+        return super.onCompatOptionsItemSelected(item)
+    }
+
     override fun onActivityCreated(savedInstanceState: Bundle?) {
-        binding.titleBar.title = "书架头图设置"
+        binding.titleBar.title = "书架轮播图设置"
         binding.tabBar.visibility = View.GONE
         binding.tvSummary.visibility = View.GONE
         binding.recyclerView.visibility = View.GONE
@@ -186,7 +207,12 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
                     ShelfHeaderCollectionManager.get(isNight, id)
                 }
                 selectedId = ShelfHeaderCollectionManager.selectedCollectionId(isNight)
-                if (detail == null) finish()
+                val current = detail
+                if (current == null) {
+                    finish()
+                } else {
+                    binding.titleBar.title = current.name
+                }
             } else {
                 val list = withContext(Dispatchers.IO) {
                     ShelfHeaderCollectionManager.load(isNight)
@@ -195,7 +221,7 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
                 selectedId = ShelfHeaderCollectionManager.selectedCollectionId(isNight)
             }
         }
-        // 任何图集/图片/选中变化都通知书架头图重读，返回书架立即生效
+        // 任何图集/图片/选中变化都通知书架轮播图重读，返回书架立即生效
         ShelfHeaderDisplayState.notifyChanged()
     }
 
@@ -213,7 +239,7 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
 
     private fun showCreateDialog() {
         showComposeTextInputDialog(
-            title = "新建头图套",
+            title = "新建轮播图套",
             hint = "输入名称",
             onPositive = { name ->
                 lifecycleScope.launch {
@@ -262,13 +288,13 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
             }
         }
         ShelfHeaderDisplayState.notifyChanged()
-        toastOnUi("已设为当前${if (isNight) "夜间" else "日间"}书架头图")
+        toastOnUi("已设为当前${if (isNight) "夜间" else "日间"}书架轮播图")
     }
 
     private fun selectImportZip() {
         importZip.launch {
             mode = HandleFileContract.FILE
-            title = "导入书架头图套"
+            title = "导入书架轮播图套"
             allowExtensions = arrayOf("zip")
         }
     }
@@ -307,7 +333,7 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
     private fun confirmDeleteCollection(collection: ShelfHeaderCollectionManager.Collection) {
         showComposeConfirmDialog(
             title = "删除",
-            message = "删除头图套「${collection.name}」？",
+            message = "删除轮播图套「${collection.name}」？",
             positiveText = "删除",
             negativeText = "取消",
             dangerPositive = true,
@@ -346,6 +372,7 @@ class ShelfHeaderManageActivity : BaseActivity<ActivityThemeManageBinding>() {
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ShelfHeaderManageScreen(
     isNight: Boolean,
@@ -367,6 +394,42 @@ private fun ShelfHeaderManageScreen(
     val context = LocalContext.current
     val palette = rememberAppManagementPalette()
     val actionRadius = palette.miuix.actionRadius ?: context.composeActionRadius()
+    if (detailMode) {
+        // 详情页对齐封面图集详情：只展示图片网格，长按删除；导入图片在右上角菜单
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(palette.settings.page)
+                .windowInsetsPadding(WindowInsets.navigationBars)
+        ) {
+            val current = detail
+            if (current != null) {
+                LazyVerticalGrid(
+                    columns = GridCells.Fixed(3),
+                    modifier = Modifier.fillMaxSize(),
+                    contentPadding = PaddingValues(12.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    items(current.images, key = { it }) { path ->
+                        Box(
+                            modifier = Modifier
+                                .aspectRatio(0.75f)
+                                .clip(RoundedCornerShape(10.dp))
+                                .background(Color(palette.settings.row))
+                                .combinedClickable(
+                                    onClick = {},
+                                    onLongClick = { onDeleteImage(path) }
+                                )
+                        ) {
+                            HeaderThumb(path, modifier = Modifier.fillMaxSize())
+                        }
+                    }
+                }
+            }
+        }
+        return
+    }
     var dayQuery by rememberSaveable { mutableStateOf("") }
     var nightQuery by rememberSaveable { mutableStateOf("") }
     val query = if (isNight) nightQuery else dayQuery
@@ -387,9 +450,7 @@ private fun ShelfHeaderManageScreen(
             palette = palette,
             onTabChanged = onNightChange
         )
-        if (!detailMode) {
-            AppManagementSearchBar(query, onQueryChange, palette)
-        }
+        AppManagementSearchBar(query, onQueryChange, palette)
         Spacer(modifier = Modifier.height(8.dp))
         LazyColumn(
             modifier = Modifier
@@ -398,38 +459,19 @@ private fun ShelfHeaderManageScreen(
             contentPadding = PaddingValues(vertical = 4.dp),
             verticalArrangement = Arrangement.spacedBy(AppListSpacing.Normal)
         ) {
-            if (detailMode) {
-                val current = detail
-                if (current != null) {
-                    item(key = "shelf_header_detail") {
-                        Column(modifier = Modifier.padding(horizontal = 12.dp)) {
-                            DetailContent(
-                                collection = current,
-                                isSelected = current.id == selectedId,
-                                palette = palette,
-                                onSelect = { onSelect(current) },
-                                onAddImages = onAddImages,
-                                actions = itemActions(current),
-                                onDeleteImage = onDeleteImage
-                            )
-                        }
-                    }
+            if (filtered.isEmpty() && query.isNotBlank()) {
+                item(key = "shelf_header_search_empty") {
+                    AppManagementSearchEmptyHint(palette)
                 }
-            } else {
-                if (filtered.isEmpty() && query.isNotBlank()) {
-                    item(key = "shelf_header_search_empty") {
-                        AppManagementSearchEmptyHint(palette)
-                    }
-                }
-                items(filtered, key = { it.id }) { collection ->
-                    CollectionRow(
-                        collection = collection,
-                        selected = collection.id == selectedId,
-                        palette = palette,
-                        onClick = { onOpenDetail(collection) },
-                        moreActions = itemActions(collection)
-                    )
-                }
+            }
+            items(filtered, key = { it.id }) { collection ->
+                CollectionRow(
+                    collection = collection,
+                    selected = collection.id == selectedId,
+                    palette = palette,
+                    onClick = { onOpenDetail(collection) },
+                    moreActions = itemActions(collection)
+                )
             }
         }
         LegadoMiuixActionButton(
@@ -553,106 +595,6 @@ private fun CollectionRow(
                 actionsProvider = { moreActions },
                 palette = palette,
                 contentDescription = stringResource(R.string.more)
-            )
-        }
-    }
-}
-
-@Composable
-private fun DetailContent(
-    collection: ShelfHeaderCollectionManager.Collection,
-    isSelected: Boolean,
-    palette: AppManagementPalette,
-    onSelect: () -> Unit,
-    onAddImages: () -> Unit,
-    actions: List<AppManagementMenuAction>,
-    onDeleteImage: (String) -> Unit
-) {
-    val actionRadius = LocalContext.current.composeActionRadius()
-    Spacer(Modifier.height(6.dp))
-    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        OutlinedCollectionButton(
-            text = "添加图片",
-            palette = palette,
-            onClick = onAddImages,
-            cornerRadius = actionRadius,
-            modifier = Modifier.weight(1f)
-        )
-        OutlinedCollectionButton(
-            text = if (isSelected) "已设为当前" else "设为当前头图",
-            palette = palette,
-            onClick = onSelect,
-            cornerRadius = actionRadius,
-            modifier = Modifier.weight(1f)
-        )
-    }
-    Spacer(Modifier.height(8.dp))
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Text(
-            text = "点图片可删除，书架页点头图可切换本套下一张",
-            color = palette.settings.secondaryText,
-            fontSize = 12.sp,
-            modifier = Modifier.weight(1f)
-        )
-        AppManagementMoreActionButton(
-            actionsProvider = { actions },
-            palette = palette,
-            contentDescription = stringResource(R.string.more)
-        )
-    }
-    Spacer(Modifier.height(10.dp))
-    LazyVerticalGrid(
-        columns = GridCells.Fixed(3),
-        modifier = Modifier.height(360.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
-        items(collection.images, key = { it }) { path ->
-            Box(
-                modifier = Modifier
-                    .aspectRatio(1f)
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(Color(palette.settings.rowPressed))
-                    .clickable { onDeleteImage(path) }
-            ) {
-                HeaderThumb(path, modifier = Modifier.fillMaxSize())
-            }
-        }
-    }
-}
-
-@Composable
-private fun OutlinedCollectionButton(
-    text: String,
-    palette: AppManagementPalette,
-    onClick: () -> Unit,
-    cornerRadius: androidx.compose.ui.unit.Dp,
-    modifier: Modifier = Modifier
-) {
-    val shape = RoundedCornerShape(cornerRadius)
-    val borderColor = palette.settings.border?.let { Color(it) } ?: palette.settings.divider
-    androidx.compose.material3.Surface(
-        modifier = modifier
-            .height(40.dp)
-            .border(1.dp, borderColor, shape)
-            .clickable(onClick = onClick),
-        shape = shape,
-        color = Color(palette.settings.row),
-        contentColor = palette.settings.accent,
-        tonalElevation = 0.dp,
-        shadowElevation = 0.dp
-    ) {
-        Box(contentAlignment = Alignment.Center) {
-            Text(
-                text = text,
-                color = palette.settings.accent,
-                fontSize = 14.sp,
-                fontWeight = FontWeight.Medium,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
             )
         }
     }

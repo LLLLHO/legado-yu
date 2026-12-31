@@ -171,7 +171,8 @@ fun BookCoverImage(
     forcePath: Boolean = false,
     allowNameOverlay: Boolean? = null,
     fillBounds: Boolean = false,
-    onBoundsChanged: ((Rect) -> Unit)? = null
+    onBoundsChanged: ((Rect) -> Unit)? = null,
+    cornerRadiusDp: Float? = null
 ) {
     val context = LocalContext.current
     val defaultBitmap = rememberDefaultCoverBitmap()
@@ -323,7 +324,7 @@ fun BookCoverImage(
     val currentOnBoundsChanged by rememberUpdatedState(onBoundsChanged)
     val themeSignature = rememberThemeUiPalette().signature
     val coverShadowEnabled = remember(themeSignature) { AppConfig.bookCoverShadow }
-    val shape = RoundedCornerShape(style.radiusDp.dp)
+    val shape = RoundedCornerShape((cornerRadiusDp ?: style.radiusDp).dp)
     val frameModifier = modifier
         .then(if (fillBounds) Modifier else Modifier.aspectRatio(BOOK_COVER_ASPECT_RATIO))
         .then(

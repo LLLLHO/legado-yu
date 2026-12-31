@@ -6,7 +6,7 @@ import io.legado.app.utils.putPrefBoolean
 
 /**
  * 阅读YU：AI 功能总开关。
- * 默认关闭（隐藏所有 AI 入口）；在「关于 → 其他 → 显示 AI 功能」打开后重启应用即可恢复。
+ * 默认开启；可在「关于 → 阅读YU → 显示 AI 功能」关闭并重启应用后隐藏全部 AI 入口。
  * 进程启动时读取一次，因此切换后需重启应用生效，避免运行中界面状态不一致。
  */
 object AiFeatureGate {
@@ -17,7 +17,7 @@ object AiFeatureGate {
         private set
 
     fun init(context: Context) {
-        enabled = context.getPrefBoolean(PREF_KEY, false)
+        enabled = context.getPrefBoolean(PREF_KEY, true)
     }
 
     fun setEnabled(context: Context, value: Boolean) {

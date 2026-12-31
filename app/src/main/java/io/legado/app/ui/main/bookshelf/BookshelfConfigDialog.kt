@@ -1,6 +1,7 @@
 package io.legado.app.ui.main.bookshelf
 
 import android.content.DialogInterface
+import android.content.Intent
 import android.os.Bundle
 import android.view.Gravity
 import android.view.LayoutInflater
@@ -31,10 +32,12 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -49,6 +52,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.ViewCompositionStrategy
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -59,14 +63,19 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
+import com.jaredrummler.android.colorpicker.ColorPickerDialog
+import com.jaredrummler.android.colorpicker.ColorPickerDialogListener
 import io.legado.app.R
+import io.legado.app.help.config.AppConfig
 import io.legado.app.help.config.ShelfHeaderCollectionManager
+import io.legado.app.ui.config.ShelfHeaderManageActivity
 import io.legado.app.ui.widget.compose.AppDialogStyle
 import io.legado.app.ui.widget.compose.ComposeDialogFragment
 import io.legado.app.ui.widget.compose.AppDialogSize
 import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
 import io.legado.app.ui.widget.compose.LegadoMiuixCard
 import io.legado.app.ui.widget.compose.LegadoMiuixSlider
+import io.legado.app.ui.widget.compose.ReadMarkPenIcon
 import io.legado.app.ui.widget.compose.rememberAppDialogStyle
 import io.legado.app.ui.widget.compose.toMiuixPalette
 import kotlinx.coroutines.delay
@@ -90,8 +99,12 @@ data class BookshelfConfigValues(
     val listItemStyle: Int,
     val listIntroLines: Int,
     val margin: Int,
+    val shelfTopLayout: Int = SHELF_TOP_LAYOUT_CAROUSEL,
     val shelfHeaderMaxHeightDp: Int = ShelfHeaderCollectionManager.DEFAULT_MAX_HEIGHT_DP,
-    val shelfHeaderWidthPercent: Int = ShelfHeaderCollectionManager.DEFAULT_WIDTH_PERCENT
+    val shelfHeaderWidthPercent: Int = ShelfHeaderCollectionManager.DEFAULT_WIDTH_PERCENT,
+    val shelfHeaderFitRatio: Boolean = true,
+    val shelfTopTrayColor: Int = DEFAULT_SHELF_TRAY_COLOR,
+    val shelfTopHeightDp: Int = ShelfHeaderCollectionManager.DEFAULT_TOP_HEIGHT_DP
 )
 
 private data class BookshelfConfigOption(
@@ -105,7 +118,8 @@ private data class BookshelfConfigOptions(
     val sorts: List<BookshelfConfigOption>,
     val bookNameModes: List<BookshelfConfigOption>,
     val listItemStyles: List<BookshelfConfigOption>,
-    val listIntroLines: List<BookshelfConfigOption>
+    val listIntroLines: List<BookshelfConfigOption>,
+    val topLayouts: List<BookshelfConfigOption>
 )
 
 private data class BookshelfConfigTexts(
@@ -120,11 +134,20 @@ private data class BookshelfConfigTexts(
     val listIntroLinesLabel: String,
     val marginTitle: String,
     val marginLabel: String,
+    val topLayoutLabel: String,
     val shelfHeaderHeightTitle: String,
     val shelfHeaderHeightLabel: String,
     val shelfHeaderHeightCaption: String,
     val shelfHeaderWidthLabel: String,
     val shelfHeaderWidthCaption: String,
+    val shelfHeaderFitLabel: String,
+    val shelfHeaderFitCaption: String,
+    val trayTitle: String,
+    val trayLabel: String,
+    val topHeightTitle: String,
+    val topHeightLabel: String,
+    val trayFollowThemeLabel: String,
+    val trayCustomLabel: String,
     val cancelLabel: String,
     val applyLabel: String
 )
@@ -159,7 +182,7 @@ private data class BookshelfSwitchItem(
     val onCheckedChange: (Boolean) -> Unit
 )
 
-class BookshelfConfigDialog : ComposeDialogFragment() {
+class BookshelfConfigDialog : ComposeDialogFragment(), ColorPickerDialogListener {
 
     override val dialogSize: AppDialogSize = AppDialogSize.Form
     override val dialogGravity: Int = Gravity.CENTER
@@ -179,13 +202,28 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
         listItemStyle = 0,
         listIntroLines = 2,
         margin = 12,
+        shelfTopLayout = SHELF_TOP_LAYOUT_CAROUSEL,
         shelfHeaderMaxHeightDp = ShelfHeaderCollectionManager.DEFAULT_MAX_HEIGHT_DP,
-        shelfHeaderWidthPercent = ShelfHeaderCollectionManager.DEFAULT_WIDTH_PERCENT
+        shelfHeaderWidthPercent = ShelfHeaderCollectionManager.DEFAULT_WIDTH_PERCENT,
+        shelfHeaderFitRatio = true,
+        shelfTopTrayColor = DEFAULT_SHELF_TRAY_COLOR,
+        shelfTopHeightDp = ShelfHeaderCollectionManager.DEFAULT_TOP_HEIGHT_DP
     )
+    private var valuesState = mutableStateOf(initialValues)
     private var onApply: ((BookshelfConfigValues) -> Unit)? = null
     private var onPreviewMarginChange: ((Int) -> Unit)? = null
     private var previewMarginChanged = false
     private var applied = false
+
+    override fun onColorSelected(dialogId: Int, color: Int) {
+        if (dialogId != TRAY_CUSTOM_COLOR_DIALOG_ID) return
+        ShelfHeaderCollectionManager.setTrayCustomColor(color)
+        valuesState.value = valuesState.value.copy(shelfTopTrayColor = color)
+        ShelfHeaderDisplayState.previewTrayColor = color
+        ShelfHeaderDisplayState.notifyChanged()
+    }
+
+    override fun onDialogDismissed(dialogId: Int) = Unit
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -196,21 +234,44 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
             setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
             setContent {
                 val style = rememberAppDialogStyle()
+                val context = LocalContext.current
                 val options = remember { buildBookshelfConfigOptions() }
                 val texts = remember { buildBookshelfConfigTexts() }
-                var values by remember { mutableStateOf(initialValues) }
+                val currentTrayCustomColor = remember(valuesState.value.shelfTopTrayColor) {
+                    ShelfHeaderCollectionManager.trayCustomColor()
+                }
+                var showMissingCarouselTip by remember { mutableStateOf(false) }
                 BookshelfConfigPanel(
                     texts = texts,
                     style = style,
                     content = {
                         BookshelfConfigContent(
-                            values = values,
+                            values = valuesState.value,
                             options = options,
                             texts = texts,
                             style = style,
-                            onValuesChange = { nextValues ->
-                                val previousValues = values
-                                values = nextValues
+                            trayCustomColor = currentTrayCustomColor,
+                            onPickCustomTrayColor = { current ->
+                                val picker = ColorPickerDialog.newBuilder()
+                                    .setColor(current)
+                                    .setShowAlphaSlider(false)
+                                    .setDialogType(ColorPickerDialog.TYPE_CUSTOM)
+                                    .setDialogId(TRAY_CUSTOM_COLOR_DIALOG_ID)
+                                    .create()
+                                picker.setColorPickerDialogListener(this@BookshelfConfigDialog)
+                                picker.show(parentFragmentManager, "shelfTrayCustomColor")
+                            },
+                            onValuesChange = onValuesChange@{ nextValues ->
+                                val previousValues = valuesState.value
+                                // 切到轮播图顶部布局但当前主题还没设置轮播图：提示并引导去设置
+                                if (nextValues.shelfTopLayout == SHELF_TOP_LAYOUT_CAROUSEL &&
+                                    previousValues.shelfTopLayout != SHELF_TOP_LAYOUT_CAROUSEL &&
+                                    ShelfHeaderCollectionManager.currentImage(AppConfig.isNightTheme) == null
+                                ) {
+                                    showMissingCarouselTip = true
+                                    return@onValuesChange
+                                }
+                                valuesState.value = nextValues
                                 if (nextValues.margin != previousValues.margin) {
                                     previewMarginChanged = true
                                     onPreviewMarginChange?.invoke(nextValues.margin.coerceIn(0, 60))
@@ -225,6 +286,21 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
                                         nextValues.shelfHeaderWidthPercent
                                     ShelfHeaderDisplayState.notifyChanged()
                                 }
+                                if (nextValues.shelfHeaderFitRatio != previousValues.shelfHeaderFitRatio) {
+                                    ShelfHeaderDisplayState.previewFitRatio =
+                                        nextValues.shelfHeaderFitRatio
+                                    ShelfHeaderDisplayState.notifyChanged()
+                                }
+                                if (nextValues.shelfTopTrayColor != previousValues.shelfTopTrayColor) {
+                                    ShelfHeaderDisplayState.previewTrayColor =
+                                        nextValues.shelfTopTrayColor
+                                    ShelfHeaderDisplayState.notifyChanged()
+                                }
+                                if (nextValues.shelfTopHeightDp != previousValues.shelfTopHeightDp) {
+                                    ShelfHeaderDisplayState.previewTopHeightDp =
+                                        nextValues.shelfTopHeightDp
+                                    ShelfHeaderDisplayState.notifyChanged()
+                                }
                             }
                         )
                     },
@@ -237,11 +313,50 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
                             onApply = {
                                 applied = true
                                 dismissAllowingStateLoss()
-                                onApply?.invoke(values)
+                                onApply?.invoke(valuesState.value)
                             }
                         )
                     }
                 )
+                if (showMissingCarouselTip) {
+                    AlertDialog(
+                        onDismissRequest = { showMissingCarouselTip = false },
+                        containerColor = style.surface,
+                        title = {
+                            Text(
+                                text = "提示",
+                                color = style.primaryText,
+                                fontSize = 17.sp,
+                                fontWeight = FontWeight.SemiBold
+                            )
+                        },
+                        text = {
+                            Text(
+                                text = "还未设置轮播图，前往设置。",
+                                color = style.secondaryText,
+                                fontSize = 14.sp
+                            )
+                        },
+                        confirmButton = {
+                            TextButton(
+                                onClick = {
+                                    showMissingCarouselTip = false
+                                    dismissAllowingStateLoss()
+                                    context.startActivity(
+                                        Intent(context, ShelfHeaderManageActivity::class.java)
+                                    )
+                                }
+                            ) {
+                                Text("前往设置", color = style.accent, fontWeight = FontWeight.Medium)
+                            }
+                        },
+                        dismissButton = {
+                            TextButton(onClick = { showMissingCarouselTip = false }) {
+                                Text("取消", color = style.secondaryText)
+                            }
+                        }
+                    )
+                }
             }
         }
     }
@@ -252,10 +367,16 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
             onPreviewMarginChange?.invoke(initialValues.margin.coerceIn(0, 60))
         }
         if (!applied || ShelfHeaderDisplayState.previewMaxHeightDp > 0 ||
-            ShelfHeaderDisplayState.previewWidthPercent > 0
+            ShelfHeaderDisplayState.previewWidthPercent > 0 ||
+            ShelfHeaderDisplayState.previewFitRatio != null ||
+            ShelfHeaderDisplayState.previewTrayColor != null ||
+            ShelfHeaderDisplayState.previewTopHeightDp > 0
         ) {
             ShelfHeaderDisplayState.previewMaxHeightDp = 0
             ShelfHeaderDisplayState.previewWidthPercent = 0
+            ShelfHeaderDisplayState.previewFitRatio = null
+            ShelfHeaderDisplayState.previewTrayColor = null
+            ShelfHeaderDisplayState.previewTopHeightDp = 0
             ShelfHeaderDisplayState.notifyChanged()
         }
     }
@@ -295,6 +416,12 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
                 BookshelfConfigOption(getString(R.string.bookshelf_list_intro_lines_1), 1),
                 BookshelfConfigOption(getString(R.string.bookshelf_list_intro_lines_2), 2),
                 BookshelfConfigOption(getString(R.string.bookshelf_list_intro_lines_3), 3)
+            ),
+            topLayouts = listOf(
+                BookshelfConfigOption("无", SHELF_TOP_LAYOUT_NONE),
+                BookshelfConfigOption("书封", SHELF_TOP_LAYOUT_COVER),
+                BookshelfConfigOption("书脊", SHELF_TOP_LAYOUT_SPINE),
+                BookshelfConfigOption("轮播图", SHELF_TOP_LAYOUT_CAROUSEL)
             )
         )
     }
@@ -312,17 +439,28 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
             listIntroLinesLabel = getString(R.string.bookshelf_list_intro_lines),
             marginTitle = getString(R.string.margin),
             marginLabel = getString(R.string.margin),
-            shelfHeaderHeightTitle = "书架头图",
-            shelfHeaderHeightLabel = "头图高度 (dp)",
-            shelfHeaderHeightCaption = "100% 宽度时与书架卡片外框同宽；图片裁切填满，圆角跟随书架卡片",
-            shelfHeaderWidthLabel = "头图宽度 (%)",
+            topLayoutLabel = "顶部布局",
+            shelfHeaderHeightTitle = "书架轮播图",
+            shelfHeaderHeightLabel = "轮播图高度 (dp)",
+            shelfHeaderHeightCaption = "宽度决定后按高度裁切填满，圆角跟随书架卡片",
+            shelfHeaderWidthLabel = "轮播图宽度 (%)",
             shelfHeaderWidthCaption = "100% 与书架卡片外框同宽（含卡片边框色），可调小",
+            shelfHeaderFitLabel = "按原图比例显示",
+            shelfHeaderFitCaption = "开启后高度随当前图片自身比例自动计算，日夜各按各的图，不裁切",
+            trayTitle = "书架托盘",
+            trayLabel = "托盘颜色",
+            topHeightTitle = "书架顶部高度",
+            topHeightLabel = "书封 / 书脊高度 (dp)",
+            trayFollowThemeLabel = "跟随主题色",
+            trayCustomLabel = "自定义色",
             cancelLabel = getString(android.R.string.cancel),
             applyLabel = getString(android.R.string.ok)
         )
     }
 
     companion object {
+        private const val TRAY_CUSTOM_COLOR_DIALOG_ID = 0x5A1F
+
         fun create(
             initialValues: BookshelfConfigValues,
             onPreviewMarginChange: ((Int) -> Unit)? = null,
@@ -330,6 +468,7 @@ class BookshelfConfigDialog : ComposeDialogFragment() {
         ): BookshelfConfigDialog {
             return BookshelfConfigDialog().apply {
                 this.initialValues = initialValues
+                this.valuesState.value = initialValues
                 this.onPreviewMarginChange = onPreviewMarginChange
                 this.onApply = onApply
             }
@@ -343,6 +482,8 @@ private fun BookshelfConfigContent(
     options: BookshelfConfigOptions,
     texts: BookshelfConfigTexts,
     style: AppDialogStyle,
+    trayCustomColor: Int,
+    onPickCustomTrayColor: (Int) -> Unit,
     onValuesChange: (BookshelfConfigValues) -> Unit
 ) {
     val spec = BookshelfPremiumSpec()
@@ -372,6 +513,15 @@ private fun BookshelfConfigContent(
                 options = options.sorts,
                 selectedValue = values.sort,
                 onSelected = { onValuesChange(values.copy(sort = it)) }
+            )
+        )
+        add(
+            BookshelfSelectItem(
+                key = "topLayout",
+                label = texts.topLayoutLabel,
+                options = options.topLayouts,
+                selectedValue = values.shelfTopLayout,
+                onSelected = { onValuesChange(values.copy(shelfTopLayout = it)) }
             )
         )
         if (values.layout >= 2) {
@@ -486,31 +636,159 @@ private fun BookshelfConfigContent(
             onValueChange = { onValuesChange(values.copy(margin = it)) }
         )
     }
-    ConfigSection(
-        title = texts.shelfHeaderHeightTitle,
-        style = style,
-        spec = spec
-    ) {
-        BookshelfSliderRow(
-            title = texts.shelfHeaderHeightLabel,
-            value = values.shelfHeaderMaxHeightDp,
-            range = ShelfHeaderCollectionManager.MIN_MAX_HEIGHT_DP..ShelfHeaderCollectionManager.MAX_MAX_HEIGHT_DP,
-            step = 1,
+    if (values.shelfTopLayout == SHELF_TOP_LAYOUT_CAROUSEL) {
+        ConfigSection(
+            title = texts.shelfHeaderHeightTitle,
             style = style,
-            caption = texts.shelfHeaderHeightCaption,
-            onValueChange = { onValuesChange(values.copy(shelfHeaderMaxHeightDp = it)) }
-        )
-        Spacer(modifier = Modifier.height(6.dp))
-        BookshelfSliderRow(
-            title = texts.shelfHeaderWidthLabel,
-            value = values.shelfHeaderWidthPercent,
-            range = ShelfHeaderCollectionManager.MIN_WIDTH_PERCENT..ShelfHeaderCollectionManager.MAX_WIDTH_PERCENT,
-            step = 1,
-            style = style,
-            caption = texts.shelfHeaderWidthCaption,
-            onValueChange = { onValuesChange(values.copy(shelfHeaderWidthPercent = it)) }
-        )
+            spec = spec
+        ) {
+            BookshelfDisplaySwitchRow(
+                item = BookshelfSwitchItem(
+                    key = "shelfHeaderFitRatio",
+                    label = texts.shelfHeaderFitLabel,
+                    summaryLabel = "原比例",
+                    checked = values.shelfHeaderFitRatio,
+                    onCheckedChange = { onValuesChange(values.copy(shelfHeaderFitRatio = it)) }
+                ),
+                style = style
+            )
+            Text(
+                text = texts.shelfHeaderFitCaption,
+                color = style.secondaryText,
+                fontSize = 11.sp,
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 2.dp)
+            )
+            if (!values.shelfHeaderFitRatio) {
+                Spacer(modifier = Modifier.height(6.dp))
+                BookshelfSliderRow(
+                    title = texts.shelfHeaderHeightLabel,
+                    value = values.shelfHeaderMaxHeightDp,
+                    range = ShelfHeaderCollectionManager.MIN_MAX_HEIGHT_DP..ShelfHeaderCollectionManager.MAX_MAX_HEIGHT_DP,
+                    step = 1,
+                    style = style,
+                    caption = texts.shelfHeaderHeightCaption,
+                    onValueChange = { onValuesChange(values.copy(shelfHeaderMaxHeightDp = it)) }
+                )
+            }
+            Spacer(modifier = Modifier.height(6.dp))
+            BookshelfSliderRow(
+                title = texts.shelfHeaderWidthLabel,
+                value = values.shelfHeaderWidthPercent,
+                range = ShelfHeaderCollectionManager.MIN_WIDTH_PERCENT..ShelfHeaderCollectionManager.MAX_WIDTH_PERCENT,
+                step = 1,
+                style = style,
+                caption = texts.shelfHeaderWidthCaption,
+                onValueChange = { onValuesChange(values.copy(shelfHeaderWidthPercent = it)) }
+            )
+        }
     }
+    if (values.shelfTopLayout == SHELF_TOP_LAYOUT_COVER ||
+        values.shelfTopLayout == SHELF_TOP_LAYOUT_SPINE
+    ) {
+        ConfigSection(
+            title = texts.topHeightTitle,
+            style = style,
+            spec = spec
+        ) {
+            BookshelfSliderRow(
+                title = texts.topHeightLabel,
+                value = values.shelfTopHeightDp,
+                range = ShelfHeaderCollectionManager.MIN_TOP_HEIGHT_DP..ShelfHeaderCollectionManager.MAX_TOP_HEIGHT_DP,
+                step = 1,
+                style = style,
+                onValueChange = { onValuesChange(values.copy(shelfTopHeightDp = it)) }
+            )
+        }
+        ConfigSection(
+            title = texts.trayTitle,
+            style = style,
+            spec = spec
+        ) {
+            Text(
+                text = texts.trayLabel,
+                color = style.primaryText,
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Medium,
+                modifier = Modifier.padding(horizontal = 2.dp, vertical = 2.dp)
+            )
+            val dotSize = 26.dp
+            val selectedColor = values.shelfTopTrayColor
+            val isPreset = selectedColor in SHELF_TRAY_PRESET_COLORS
+            val isCustom = selectedColor != SHELF_TRAY_FOLLOW_THEME && !isPreset
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 8.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                // 跟随主题色（颜色跟随当前主题强调色）
+                ShelfTrayColorDot(
+                    color = style.accent,
+                    selected = selectedColor == SHELF_TRAY_FOLLOW_THEME,
+                    size = dotSize,
+                    style = style,
+                    onClick = {
+                        onValuesChange(values.copy(shelfTopTrayColor = SHELF_TRAY_FOLLOW_THEME))
+                    }
+                )
+                // 自定义色（点击打开取色器）：图标与阅读界面「写想法」的自定义颜色吸管一致
+                Box(
+                    modifier = Modifier
+                        .size(dotSize)
+                        .clip(CircleShape)
+                        .background(if (isCustom) Color(trayCustomColor) else style.fieldSurface)
+                        .border(
+                            width = if (isCustom) 2.dp else 1.dp,
+                            color = if (isCustom) style.primaryText else style.stroke,
+                            shape = CircleShape
+                        )
+                        .clickable { onPickCustomTrayColor(trayCustomColor) },
+                    contentAlignment = Alignment.Center
+                ) {
+                    ReadMarkPenIcon(tint = if (isCustom) Color.White else style.primaryText)
+                }
+                SHELF_TRAY_PRESET_COLORS.forEach { colorInt ->
+                    ShelfTrayColorDot(
+                        color = Color(colorInt),
+                        selected = selectedColor == colorInt,
+                        size = dotSize,
+                        style = style,
+                        onClick = {
+                            onValuesChange(values.copy(shelfTopTrayColor = colorInt))
+                        }
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ShelfTrayColorDot(
+    color: Color,
+    selected: Boolean,
+    size: Dp,
+    style: AppDialogStyle,
+    onClick: () -> Unit
+) {
+    val ringColor = when {
+        !selected -> Color(0x33000000)
+        color == style.accent -> style.primaryText
+        else -> style.accent
+    }
+    Box(
+        modifier = Modifier
+            .size(size)
+            .clip(CircleShape)
+            .background(color)
+            .border(
+                width = if (selected) 2.dp else 1.dp,
+                color = ringColor,
+                shape = CircleShape
+            )
+            .clickable(onClick = onClick)
+    )
 }
 
 @Composable

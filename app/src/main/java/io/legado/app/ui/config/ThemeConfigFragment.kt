@@ -134,9 +134,9 @@ class ThemeConfigFragment : ComposeSettingFragment(), MenuProvider {
                         ),
                         SettingActionSpec(
                             key = "shelf_header_collection_manage",
-                            title = "书架头图设置",
-                            summary = "管理书架头图的日间和夜间样式",
-                            searchKeys = listOf("书架头图", "头图", "图集", "横幅"),
+                            title = "书架轮播图设置",
+                            summary = "管理书架轮播图的日间和夜间样式",
+                            searchKeys = listOf("书架轮播图", "轮播图", "头图", "图集", "横幅"),
                             onClick = { startActivity<ShelfHeaderManageActivity>() }
                         )
                     )

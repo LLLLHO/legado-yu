@@ -106,6 +106,7 @@ import io.legado.app.ui.font.FontSelectDialog
 import io.legado.app.ui.image.ImageCropContract
 import io.legado.app.ui.widget.ModernActionPopup
 import io.legado.app.ui.widget.compose.AppManagementCard
+import io.legado.app.ui.widget.compose.AppPackageManageTabs
 import io.legado.app.ui.widget.compose.AppManagementMenuAction
 import io.legado.app.ui.widget.compose.AppManagementPalette
 import io.legado.app.ui.widget.compose.AppManagementSearchBar
@@ -1763,7 +1764,7 @@ class ThemeManageActivity : BaseActivity<ActivityThemeManageBinding>(),
                     emptyList<ThemePackageManager.Entry>() to AppearanceKitManager.importPackage(file).total
                 } else {
                     val result = ThemePackageManager.importPackageDetailed(file)
-                    val extraCount = result.navigationBars.size + result.coverCollections.size
+                    val extraCount = result.navigationBars.size + result.coverCollections.size + result.shelfHeaderCollections.size
                     val totalCount = if (extraCount > 0) {
                         result.themes.size + extraCount
                     } else {
@@ -2246,10 +2247,10 @@ private fun ThemePackageManageScreen(
                     .fillMaxSize()
                     .navigationBarsPadding()
             ) {
-                ThemePackageTabs(
-                    isNightTheme = isNightTheme,
+                AppPackageManageTabs(
+                    isNightMode = isNightTheme,
                     palette = palette,
-                    onSwitchDayNight = onSwitchDayNight
+                    onSwitch = onSwitchDayNight
                 )
                 AppManagementSearchBar(query, onQueryChange, palette)
                 Text(
@@ -2312,75 +2313,6 @@ private fun ThemePackageManageScreen(
                     minHeight = 46.dp
                 )
             }
-        }
-    }
-}
-
-@Composable
-private fun ThemePackageTabs(
-    isNightTheme: Boolean,
-    palette: AppManagementPalette,
-    onSwitchDayNight: (Boolean) -> Unit
-) {
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = 12.dp, vertical = 6.dp)
-            .clip(RoundedCornerShape(palette.miuix.actionRadius ?: 12.dp))
-            .background(ComposeColor(palette.settings.row))
-            .padding(3.dp),
-        horizontalArrangement = Arrangement.spacedBy(4.dp)
-    ) {
-        ThemePackageTabButton(
-            text = stringResource(R.string.theme_day),
-            selected = !isNightTheme,
-            palette = palette,
-            onClick = { onSwitchDayNight(false) },
-            modifier = Modifier.weight(1f)
-        )
-        ThemePackageTabButton(
-            text = stringResource(R.string.theme_night),
-            selected = isNightTheme,
-            palette = palette,
-            onClick = { onSwitchDayNight(true) },
-            modifier = Modifier.weight(1f)
-        )
-    }
-}
-
-@Composable
-private fun ThemePackageTabButton(
-    text: String,
-    selected: Boolean,
-    palette: AppManagementPalette,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    Surface(
-        modifier = modifier
-            .height(32.dp)
-            .clip(RoundedCornerShape(palette.miuix.actionRadius ?: 12.dp))
-            .background(if (selected) ComposeColor(palette.settings.rowPressed) else ComposeColor.Transparent),
-        shape = RoundedCornerShape(palette.miuix.actionRadius ?: 12.dp),
-        color = if (selected) ComposeColor(palette.settings.rowPressed) else ComposeColor.Transparent,
-        contentColor = if (selected) palette.settings.accent else palette.settings.primaryText,
-        tonalElevation = 0.dp,
-        shadowElevation = 0.dp,
-        onClick = onClick
-    ) {
-        Row(
-            modifier = Modifier.fillMaxSize(),
-            horizontalArrangement = Arrangement.Center,
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Text(
-                text = text,
-                color = if (selected) palette.settings.accent else palette.settings.primaryText,
-                fontSize = 14.sp,
-                fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
         }
     }
 }

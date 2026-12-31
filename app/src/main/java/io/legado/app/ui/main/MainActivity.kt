@@ -2172,17 +2172,8 @@ class MainActivity : VMBaseActivity<ActivityMainBinding, MainViewModel>(),
                             showDialogFragment(
                                 UpdateDialog(it)
                             )
-                        }.onError {
-                            if (!AppUpdate.isLatestVersionError(it)) {
-                                showDialogFragment(
-                                    TextDialog(
-                                        getString(R.string.check_update),
-                                        it.localizedMessage ?: getString(R.string.check_update),
-                                        TextDialog.Mode.TEXT
-                                    )
-                                )
-                            }
                         }
+                    // 静默检查：仅在有新版本时弹出更新窗口；无新版本或检查失败都不打扰
                     LocalConfig.lastCheckUpdate = System.currentTimeMillis()
                 }
             }

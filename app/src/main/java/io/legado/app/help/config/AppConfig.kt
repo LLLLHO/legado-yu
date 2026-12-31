@@ -2398,6 +2398,20 @@ object AppConfig : SharedPreferences.OnSharedPreferenceChangeListener {
             appCtx.putPrefBoolean(PreferKey.autoRefreshMediaToc, value)
         }
 
+    // 阅读YU：书架顶部布局 0=无 1=书封 2=书脊 3=轮播图（默认）
+    var shelfTopLayout: Int
+        get() = appCtx.getPrefInt(PreferKey.shelfTopLayout, 3).coerceIn(0, 3)
+        set(value) {
+            appCtx.putPrefInt(PreferKey.shelfTopLayout, value.coerceIn(0, 3))
+        }
+
+    // 阅读YU：书架顶部「书封 / 书脊」托盘颜色（ARGB；0=跟随主题色）
+    var shelfTopTrayColor: Int
+        get() = appCtx.getPrefInt(PreferKey.shelfTopTrayColor, 0)
+        set(value) {
+            appCtx.putPrefInt(PreferKey.shelfTopTrayColor, value)
+        }
+
     var showBookshelfFastScroller: Boolean
         get() = appCtx.getPrefBoolean(PreferKey.showBookshelfFastScroller, false)
         set(value) {
