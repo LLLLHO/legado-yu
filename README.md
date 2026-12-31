@@ -19,9 +19,6 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 
 应用不内置任何书籍内容。你可以自行添加书源，也可以导入本地 TXT、EPUB 书籍。
 
-> 🧰 **配套网页工具「阅读工具箱」**：[在线使用](https://llllho.github.io/reading-toolkit/) · [GitHub 仓库](https://github.com/LLLLHO/reading-toolkit)
-> 做得比较粗糙，但能用，可改字体、制作arc能用的高亮规则、编辑与制作建议阅读模板等。
-
 ---
 
 ## 📥 下载与更新
@@ -32,7 +29,7 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 
 ## ✨ 本分支相较于ARC改动
 
-新增：
+### 新增：
 
 | 类别 | 说明 |
 | --- | --- |
@@ -51,7 +48,7 @@ forked from [rimvoid/legado](https://github.com/rimvoid/legado)（阅读 ARC；�
 
 </details>
 
-修复：
+### 修复：
 
 - 修复EPUB渲染下无法**全文搜索**与**内容编辑**的问题
 - 阅读页换源长按可选“整本换源”或“单章换源”
