@@ -83,9 +83,9 @@ git rebase upstream/main
 
 ---
 
-> 📌 以下内容同步自上游 [rimvoid/legado](https://github.com/rimvoid/legado) 的 README（自「本轮更新」起），原样保留作参考，不再删除。
+## 📌 以下内容同步自上游 [rimvoid/legado](https://github.com/rimvoid/legado) 的最新更新。
 
-## 本轮更新
+### 本轮更新
 
 第十五版新增阅读主题与加载模板，并改善分页、翻页和详情页体验：
 
