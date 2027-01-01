@@ -53,6 +53,9 @@ object HighlightDocument {
         val layouts = rules.mapNotNull { rule ->
             HighlightStyle.inlineLayout(rule, palette)?.let { rule.id to it }
         }.toMap()
+        val contentInsets = rules.mapNotNull { rule ->
+            HighlightStyle.contentBoxInset(rule)?.let { rule.id to it }
+        }.toMap()
         val lineBreaks by lazy(LazyThreadSafetyMode.NONE) { BreakIterator.getLineInstance(Locale.ROOT) }
         for (block in blocks) {
             val matches = (allMatches.filter {
@@ -68,6 +71,10 @@ object HighlightDocument {
             }
             if (matches.isEmpty() && localIdeas.isEmpty()) continue
             matches.forEach { used.add(it.rule.id) }
+            // 阅读YU：参照 Orange 的行尾预留——花纹只向右侧探出时，给命中高亮的
+            // 段落单独加右边距，把行尾空出来容纳气泡；左侧与正文起点完全不动。
+            val tailRight = matches.mapNotNull { contentInsets[it.rule.id]?.right ?: layouts[it.rule.id]?.inset }.distinct()
+            if (tailRight.isNotEmpty()) block.parent.addClass("legado-highlight-tail")
             val whole = matches.filter { it.start == 0 && it.end == block.text.length }
             // One background for a complete paragraph/title, including its nested emphasis.
             val entireParent = block.nodes == block.parent.childNodes()
@@ -199,16 +206,13 @@ object HighlightDocument {
                 }
             }
             val first = block.nodes.first()
-            val insets = matches.mapNotNull { layouts[it.rule.id]?.inset }.distinct()
-            if (insets.isEmpty()) replacement.forEach { first.before(it) }
+            val leftInsets = matches.mapNotNull { contentInsets[it.rule.id]?.left ?: layouts[it.rule.id]?.inset }.distinct()
+            val rightInsets = matches.mapNotNull { contentInsets[it.rule.id]?.right ?: layouts[it.rule.id]?.inset }.distinct()
+            if (leftInsets.isEmpty() && rightInsets.isEmpty()) replacement.forEach { first.before(it) }
             else {
-                // Artwork may use the reader's existing page margins. Reserve only
-                // the missing space in narrow-margin layouts, keeping justified text
-                // aligned with ordinary prose when the configured margins suffice.
-                val inset = "max(${insets.joinToString(",")})"
+                // 阅读YU：参照 Orange 行尾预留，flow 盒只做块级包裹；绝不用负 margin
+                // 把盒子越出分页列边界，否则 Chromium 会在列边缘把行尾花纹整块裁掉。
                 val flow = Element("span").attr("data-legado-highlight-flow", "true")
-                    .attr("style", "padding-left:max(0px,calc($inset - var(--legado-highlight-room-left,0px)))!important;" +
-                        "padding-right:max(0px,calc($inset - var(--legado-highlight-room-right,0px)))!important")
                 replacement.forEach(flow::appendChild)
                 first.before(flow)
             }
@@ -227,8 +231,15 @@ object HighlightDocument {
                         "$selector-gap-after{--legado-source-gap-right:${layout.spaceRight};}"
                 }.orEmpty()
         }
+        // 阅读YU：所有已启用规则里最大的右侧花纹探出宽度，供分页按右侧预留使用。
+        val tailRight = rules.filter { it.id in used }
+            .mapNotNull { contentInsets[it.id]?.right ?: layouts[it.id]?.inset }.distinct()
+        // 同时在正文流视口上声明，使 em 按正文流字号解析（body 字号可能更小）。
+        val tailVars = if (tailRight.isEmpty()) "" else
+            "\nbody,.reader-template-flow-viewport{--legado-highlight-tail-right:max(${tailRight.joinToString(",")});}"
         document.head().appendElement("style").attr("id", "legado-reeden-highlight-style").appendText(
-            io.legado.app.help.reader.ReaderAssetReferences.fontCss(css) + "\n" + css + if (layouts.isEmpty()) "" else
+            io.legado.app.help.reader.ReaderAssetReferences.fontCss(css) + "\n" + css + tailVars +
+                if (layouts.isEmpty() && contentInsets.isEmpty()) "" else
                 "\n[data-legado-highlight-flow]{display:block!important;box-sizing:border-box!important;" +
                     "line-height:var(--legado-highlight-line-grid,inherit)!important;" +
                     "min-width:0!important;break-inside:auto!important;page-break-inside:auto!important;}" +

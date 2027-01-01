@@ -86,14 +86,22 @@ object AppCloudStorage {
     }
 
     suspend fun restore(name: String) {
-        val location = findBackupLocation(name)
-        if (location != null && type == CloudStorageType.S3) {
-            s3Backend.downloadTo(location.containerId, name, File(Backup.zipFilePath), true)
-        } else {
-            storage(S3ContainerScope.MAIN_BACKUP).downloadTo(name, File(Backup.zipFilePath), true)
+        // 下载与解压使用独立临时文件/目录，避免与备份或其它恢复任务共用固定路径互相覆盖
+        val tempZip = File(appCtx.cacheDir, "cloud_restore_${System.nanoTime()}.zip")
+        val workDir = Restore.newRestoreWorkDir()
+        try {
+            val location = findBackupLocation(name)
+            if (location != null && type == CloudStorageType.S3) {
+                s3Backend.downloadTo(location.containerId, name, tempZip, true)
+            } else {
+                storage(S3ContainerScope.MAIN_BACKUP).downloadTo(name, tempZip, true)
+            }
+            BackupArchiveExtractor.extract(tempZip, workDir)
+            Restore.restoreLocked(workDir.absolutePath)
+        } finally {
+            tempZip.delete()
+            io.legado.app.utils.FileUtils.delete(workDir.absolutePath)
         }
-        BackupArchiveExtractor.extract(File(Backup.zipFilePath), File(Backup.backupPath))
-        Restore.restoreLocked(Backup.backupPath)
     }
 
     suspend fun hasBackup(name: String): Boolean {

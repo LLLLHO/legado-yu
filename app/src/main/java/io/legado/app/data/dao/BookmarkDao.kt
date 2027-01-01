@@ -15,6 +15,13 @@ interface BookmarkDao {
     )
     val all: List<Bookmark>
 
+    @Query(
+        """select * from bookmarks
+        order by bookName collate localized, bookAuthor collate localized, chapterIndex, chapterPos
+        limit :limit offset :offset"""
+    )
+    fun getPage(limit: Int, offset: Int): List<Bookmark>
+
     @Query("select * from bookmarks order by bookName collate localized, bookAuthor collate localized, chapterIndex, chapterPos")
     fun flowAll(): Flow<List<Bookmark>>
 

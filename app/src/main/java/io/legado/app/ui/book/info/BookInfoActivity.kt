@@ -174,6 +174,9 @@ class BookInfoActivity :
     }
 
     private val tocBatchSize = 30
+    // 目录预览只保留视口附近的条目，滑远后回收两端视图，避免长目录累积过多子视图
+    private val tocPreviewKeepAbove = 45
+    private val tocPreviewKeepBelow = 45
     private var tocPreviewChapters: List<BookChapter> = emptyList()
     private var tocPreviewStart = 0
     private var tocPreviewEnd = 0
@@ -2402,6 +2405,9 @@ class BookInfoActivity :
                 scrollY <= 48.dpToPx() -> prependTocPreviewBatch()
                 scrollY + view.height >= child.height - 48.dpToPx() -> appendTocPreviewBatch()
             }
+            if (!isUpdatingTocPreview) {
+                trimTocPreviewWindow()
+            }
         }
         tocScrollView.setOnTouchListener(childScrollTouchListener())
         showDetailPage(DetailPage.INTRO)
@@ -2490,6 +2496,54 @@ class BookInfoActivity :
         addTocPreviewRange(oldEnd, newEnd)
         tocPreviewEnd = newEnd
         llTocPreview.post { isUpdatingTocPreview = false }
+    }
+
+    private fun trimTocPreviewWindow() = binding.run {
+        val childCount = llTocPreview.childCount
+        if (childCount == 0 || tocPreviewChapters.isEmpty()) return@run
+        val viewportTop = tocScrollView.scrollY - llTocPreview.top
+        val viewportBottom = viewportTop + tocScrollView.height
+        if (viewportBottom <= viewportTop) return@run
+        var firstVisible = -1
+        var lastVisible = -1
+        for (i in 0 until childCount) {
+            val child = llTocPreview.getChildAt(i)
+            if (child.bottom > viewportTop && child.top < viewportBottom) {
+                if (firstVisible < 0) firstVisible = i
+                lastVisible = i
+            }
+        }
+        if (firstVisible < 0 || lastVisible < 0) return@run
+        var changed = false
+        if (firstVisible > tocPreviewKeepAbove) {
+            val removeCount = firstVisible - tocPreviewKeepAbove / 3
+            var removedHeight = 0
+            for (i in 0 until removeCount) {
+                removedHeight += llTocPreview.getChildAt(i).height
+            }
+            isUpdatingTocPreview = true
+            llTocPreview.removeViews(0, removeCount)
+            tocPreviewStart += removeCount
+            lastVisible -= removeCount
+            if (removedHeight > 0) {
+                tocScrollView.scrollBy(0, -removedHeight)
+            }
+            changed = true
+        }
+        val remaining = llTocPreview.childCount
+        if (remaining - 1 - lastVisible > tocPreviewKeepBelow) {
+            val removeCount = (remaining - 1 - lastVisible) - tocPreviewKeepBelow / 3
+            if (removeCount > 0) {
+                isUpdatingTocPreview = true
+                llTocPreview.removeViews(remaining - removeCount, removeCount)
+                tocPreviewEnd -= removeCount
+                changed = true
+            }
+        }
+        tocPreviewEnd = tocPreviewStart + llTocPreview.childCount
+        if (changed) {
+            tocScrollView.post { isUpdatingTocPreview = false }
+        }
     }
 
     private fun addTocPreviewRange(start: Int, end: Int, insertAt: Int? = null) = binding.run {

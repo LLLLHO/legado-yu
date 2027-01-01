@@ -7,6 +7,9 @@ import io.legado.app.data.entities.ReadRecordShow
 @Dao
 interface ReadRecordDao {
 
+    @Query("select * from readRecord order by rowid limit :limit offset :offset")
+    fun getPage(limit: Int, offset: Int): List<ReadRecord>
+
     @get:Query("select * from readRecord")
     val all: List<ReadRecord>
 

@@ -194,6 +194,9 @@ interface BookSourceDao {
     @get:Query("select * from book_sources where bookSourceGroup is null or bookSourceGroup = ''")
     val noGroup: List<BookSource>
 
+    @Query("select * from book_sources order by customOrder asc, bookSourceUrl asc limit :limit offset :offset")
+    fun getPage(limit: Int, offset: Int): List<BookSource>
+
     @get:Query("select * from book_sources order by customOrder asc")
     val all: List<BookSource>
 

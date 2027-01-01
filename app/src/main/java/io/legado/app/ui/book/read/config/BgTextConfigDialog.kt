@@ -805,75 +805,15 @@ class BgTextConfigDialog : BaseDialogFragment(0) {
     }
 
     private fun exportConfig(uri: Uri) {
-        val exportFileName = if (ReadBookConfig.config.name.isBlank()) {
-            configFileName
-        } else {
-            "${ReadBookConfig.config.name}.zip"
-        }
         execute {
-            val exportFiles = arrayListOf<File>()
-            val configDir = requireContext().externalCache.getFile("readConfig")
-            configDir.createFolderReplace()
-            val configFile = configDir.getFile("readConfig.json")
-            configFile.createFileReplace()
-            val config = ReadBookConfig.getExportConfig()
-            if (config.readerTemplateId.isNotEmpty()) {
-                val templateFile = configDir.getFile(EpubReaderTemplateStore.singleTemplateFileName)
-                templateFile.writeText(EpubReaderTemplateStore.exportJson(config.readerTemplateId), Charsets.UTF_8)
-                exportFiles.add(templateFile)
-            }
-            val fontPath = ReadBookConfig.textFont
-            if (fontPath.isNotEmpty()) {
-                val fontDoc = FileDoc.fromFile(fontPath)
-                val fontName = fontDoc.name
-                val fontInputStream = fontDoc.openInputStream().getOrNull()
-                fontInputStream?.use {
-                    val fontExportFile = FileUtils.createFileIfNotExist(configDir, fontName)
-                    fontExportFile.outputStream().use { out ->
-                        it.copyTo(out)
-                    }
-                    config.textFont = fontName
-                    exportFiles.add(fontExportFile)
-                }
-            }
-            configFile.writeText(GSON.toJson(config))
-            exportFiles.add(configFile)
-            repeat(3) {
-                val path = ReadBookConfig.durConfig.getBgPath(it) ?: return@repeat
-                val bgExportFile = copyBgImage(path, configDir) ?: return@repeat
-                exportFiles.add(bgExportFile)
-            }
-            val configZipPath = FileUtils.getPath(requireContext().externalCache, configFileName)
-            if (ZipUtils.zipFiles(exportFiles, File(configZipPath))) {
-                val exportDir = FileDoc.fromDir(uri)
-                exportDir.find(exportFileName)?.delete()
-                val exportFileDoc = exportDir.createFileIfNotExist(exportFileName)
-                exportFileDoc.openOutputStream().getOrThrow().use { out ->
-                    File(configZipPath).inputStream().use {
-                        it.copyTo(out)
-                    }
-                }
-            }
+            ReadConfigZipExporter.export(requireContext(), uri)
         }.onSuccess {
-            toastOnUi("导出成功, 文件名为 $exportFileName")
+            toastOnUi("导出成功, 文件名为 $it")
         }.onError {
             it.printOnDebug()
             AppLog.put("导出失败:${it.localizedMessage}", it)
             longToast("导出失败:${it.localizedMessage}")
         }
-    }
-
-    private fun copyBgImage(path: String, configDir: File): File? {
-        val bgName = FileUtils.getName(path)
-        val bgFile = File(path)
-        if (bgFile.exists()) {
-            val bgExportFile = File(FileUtils.getPath(configDir, bgName))
-            if (!bgExportFile.exists()) {
-                bgFile.copyTo(bgExportFile)
-                return bgExportFile
-            }
-        }
-        return null
     }
 
     private fun importNetConfigAlert() {

@@ -141,8 +141,12 @@ class ReaderAssetStore(val directory: File) {
         target.mkdirs()
         // Device-specific SAF grants are not portable. Imported files are.
         source.assets.forEach { asset ->
-            val bytes = verifiedBytes(asset.id)
-            File(target, "files/${asset.id}").apply { parentFile?.mkdirs(); writeBytes(bytes) }
+            val sourceFile = verifiedFile(asset.id)
+            val output = File(target, "files/${asset.id}")
+            output.parentFile?.mkdirs()
+            sourceFile.inputStream().use { input ->
+                output.outputStream().use { out -> input.copyTo(out, 64 * 1024) }
+            }
         }
         File(target, "library.json").writeText(gson.toJson(source.copy(folders = emptyList())), Charsets.UTF_8)
     }
@@ -156,15 +160,26 @@ class ReaderAssetStore(val directory: File) {
         val added = assets.filter { asset -> original.assets.none { it.id == asset.id } }
         require(original.assets.size + added.size <= 2048 &&
             original.assets.sumOf { it.size } + added.sumOf { it.size } <= 512L * 1024 * 1024) { "素材库空间不足" }
-        assets.forEach { incoming.verifiedBytes(it.id) }
-        assets.forEach { asset -> import(incoming.file(asset.id)!!.inputStream(), asset.name, asset.id) }
+        // 分块校验（分片读取计算 SHA-256），不把整张图片/整套字体一次读进内存
+        assets.forEach { asset -> incoming.verifiedFile(asset.id) }
+        assets.forEach { asset ->
+            val sourceFile = incoming.verifiedFile(asset.id)
+            import(sourceFile.inputStream(), asset.name, asset.id)
+        }
+    }
+
+    /** 分块校验素材文件：流式计算 SHA-256 并与素材 id 比对，返回校验通过的文件。 */
+    @Synchronized
+    fun verifiedFile(id: String): File {
+        val file = file(id) ?: error("素材已丢失，请重新导入：" + (find(id)?.name ?: id))
+        require(sha256(file) == id) { "素材已损坏，请重新导入：" + find(id)?.name }
+        return file
     }
 
     @Synchronized
     fun verifiedBytes(id: String): ByteArray {
-        val file = file(id) ?: error("素材已丢失，请重新导入：" + (find(id)?.name ?: id))
+        val file = verifiedFile(id)
         val bytes = file.readBytes()
-        require(sha256(bytes) == id) { "素材已损坏，请重新导入：" + find(id)?.name }
         val format = ReaderAssetFormat.inspect(bytes)
         val asset = requireNotNull(find(id))
         require(format.kind == asset.kind && format.mime == asset.mimeType && format.extension == asset.extension &&
@@ -197,6 +212,19 @@ class ReaderAssetStore(val directory: File) {
             "webp" to "image/webp", "ttf" to "font/ttf", "otf" to "font/otf", "ttc" to "font/collection",
             "woff" to "font/woff", "woff2" to "font/woff2")
         fun sha256(bytes: ByteArray) = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it.toInt() and 255) }
+        /** 分块读取文件计算 SHA-256，避免大素材整文件读入内存。 */
+        fun sha256(file: File): String {
+            val digest = MessageDigest.getInstance("SHA-256")
+            file.inputStream().use { input ->
+                val buffer = ByteArray(64 * 1024)
+                while (true) {
+                    val count = input.read(buffer)
+                    if (count < 0) break
+                    if (count > 0) digest.update(buffer, 0, count)
+                }
+            }
+            return digest.digest().joinToString("") { "%02x".format(it.toInt() and 255) }
+        }
         fun cleanName(name: String) = name.trim().replace(Regex("[\\p{Cntrl}/\\\\]"), "_").take(256).ifBlank { "未命名素材" }
     }
 }

@@ -15,6 +15,7 @@ import android.text.Html
 import android.util.Size
 import android.widget.TextView
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.resource.gif.GifDrawable
 import com.bumptech.glide.request.target.CustomTarget
@@ -46,11 +47,23 @@ class GlideImageGetter(
     private val contextRef = WeakReference(context)
     private val cacheDrawable = ConcurrentHashMap<String, GlideUrlDrawable>()
     private val pendingImages = mutableSetOf<String>()
+    /** 网络图片请求目标，clear 时统一取消，避免切换书籍/退出后旧任务继续占用内存。 */
+    private val runningTargets = mutableSetOf<ImageTarget>()
+    /** 加载失败的图片，等生命周期回到前台（网络可能已恢复）时重试一次。 */
+    private val failedImages = linkedSetOf<String>()
+    private var networkRequestCount = 0
+    private val retryObserver = LifecycleEventObserver { _, event ->
+        if (event == Lifecycle.Event.ON_START) retryFailedImages()
+    }
     private val emptyDrawable by lazy {
         Color.TRANSPARENT.toDrawable()
     }
     private val bookSource by lazy {
         sourceOrigin?.let { appDb.bookSourceDao.getBookSource(it) }
+    }
+
+    init {
+        runCatching { lifecycle.addObserver(retryObserver) }
     }
     override fun getDrawable(source: String?): Drawable {
         val context = contextRef.get()
@@ -90,13 +103,23 @@ class GlideImageGetter(
         cacheDrawable[source]?.let {
             return it
         }
+        // 失败后先不重复请求，等回到前台时统一重试，避免同一次重排里反复加载同一张坏图。
+        if (source in failedImages) {
+            return emptyDrawable
+        }
         val urlDrawable = GlideUrlDrawable()
         cacheDrawable[source] = urlDrawable
         pendingImages.add(source)
         val target = ImageTarget(urlDrawable, source, urlOption)
+        runningTargets.add(target)
         var options = RequestOptions()
         if (sourceOrigin != null) {
             options = options.set(OkHttpModelLoader.sourceOriginOption, sourceOrigin)
+        }
+        // 按显示宽度解码：简介图片多时后面的图逐步降低预览分辨率，控制同时驻留的位图内存。
+        val decodeWidth = progressiveImageWidth(networkRequestCount++)
+        if (decodeWidth > 0) {
+            options = options.override(decodeWidth)
         }
         // Keep the option suffix for AnalyzeUrl so source headers/decryption remain active.
         Glide.with(context).lifecycle(lifecycle)
@@ -104,6 +127,27 @@ class GlideImageGetter(
             .apply(options)
             .into(target)
         return urlDrawable
+    }
+
+    /**
+     * 前几张按正文宽度解码；后面的图逐级降低预览分辨率。
+     * 同一张图重复出现时走 [cacheDrawable] 复用，不会重复计数或重复解码。
+     */
+    private fun progressiveImageWidth(ordinal: Int): Int {
+        val width = availableWidth.takeIf { it > 0 } ?: return 0
+        return when {
+            ordinal < 6 -> width
+            ordinal < 16 -> (width * 3 / 4).coerceAtLeast(1)
+            else -> (width / 2).coerceAtLeast(1)
+        }
+    }
+
+    /** 回到前台时对失败的图片重新发起请求。 */
+    private fun retryFailedImages() {
+        if (failedImages.isEmpty()) return
+        val textView = textViewRef.get() ?: return
+        failedImages.clear()
+        runCatching { textView.text = textView.text }
     }
 
     private fun getDrawableRect(size: Size, urlOption: Map<String, String>?): Rect {
@@ -282,11 +326,22 @@ class GlideImageGetter(
         private val source: String,
         private val urlOption: Map<String, String>?
     ) : CustomTarget<Drawable>() {
+        private var active = true
+
+        fun deactivate() {
+            active = false
+        }
 
         override fun onResourceReady(
             drawable: Drawable,
             transition: Transition<in Drawable>?
         ) {
+            runningTargets.remove(this)
+            if (!active) {
+                urlDrawable.clear()
+                return
+            }
+            failedImages.remove(source)
             urlDrawable.setDrawable(drawable)
             val rect =
                 getDrawableRect(Size(drawable.intrinsicWidth, drawable.intrinsicHeight), urlOption)
@@ -295,11 +350,17 @@ class GlideImageGetter(
         }
 
         override fun onLoadCleared(placeholder: Drawable?) {
+            runningTargets.remove(this)
             urlDrawable.clear()
             cacheDrawable.remove(source)
         }
 
         override fun onLoadFailed(errorDrawable: Drawable?) {
+            runningTargets.remove(this)
+            if (!active) return
+            // 失败的结果不留在缓存里，生命周期回到前台时才能重新请求
+            cacheDrawable.remove(source)
+            failedImages.add(source)
             urlDrawable.setDrawable(errorDrawable)
             notifyImageLoaded(source)
         }
@@ -318,6 +379,16 @@ class GlideImageGetter(
     }
 
     fun clear() {
+        runCatching { lifecycle.removeObserver(retryObserver) }
+        val appContext = contextRef.get()?.applicationContext
+        runningTargets.forEach { target ->
+            target.deactivate()
+            if (appContext != null) {
+                runCatching { Glide.with(appContext).clear(target) }
+            }
+        }
+        runningTargets.clear()
+        failedImages.clear()
         cacheDrawable.values.forEach { drawable ->
             drawable.clear()
         }

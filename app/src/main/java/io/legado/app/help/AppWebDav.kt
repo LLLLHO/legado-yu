@@ -130,10 +130,17 @@ object AppWebDav {
     @Throws(WebDavException::class)
     suspend fun restoreWebDav(name: String) {
         authorization?.let {
-            val webDav = WebDav(rootWebDavUrl + name, it)
-            webDav.downloadTo(Backup.zipFilePath, true)
-            BackupArchiveExtractor.extract(File(Backup.zipFilePath), File(Backup.backupPath))
-            Restore.restoreLocked(Backup.backupPath)
+            val tempZip = File(appCtx.cacheDir, "webdav_restore_${System.nanoTime()}.zip")
+            val workDir = Restore.newRestoreWorkDir()
+            try {
+                val webDav = WebDav(rootWebDavUrl + name, it)
+                webDav.downloadTo(tempZip.absolutePath, true)
+                BackupArchiveExtractor.extract(tempZip, workDir)
+                Restore.restoreLocked(workDir.absolutePath)
+            } finally {
+                tempZip.delete()
+                io.legado.app.utils.FileUtils.delete(workDir.absolutePath)
+            }
         }
     }
 

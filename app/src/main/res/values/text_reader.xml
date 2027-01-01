@@ -5,6 +5,9 @@
     <string name="native_layout_profile">原生排版</string>
     <string name="epub_layout_profile">EPUB 排版</string>
     <string name="native_reader_feature_only">此功能仅支持原生正文渲染</string>
+    <string name="switch_to_native_layout">切换至原生排版</string>
+    <string name="switch_to_page_template">切换至页面模板</string>
+    <string name="export_current_layout">导出当前排版</string>
     <string-array name="text_read_engine_entries">
         <item>原生渲染</item>
         <item>EPUB 渲染</item>

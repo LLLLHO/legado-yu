@@ -55,16 +55,22 @@ import io.legado.app.R
 import io.legado.app.constant.EventBus
 import io.legado.app.constant.PageAnim
 import io.legado.app.constant.PageAnimationSpeed
+import io.legado.app.help.book.isEpub
 import io.legado.app.help.config.AppConfig
 import io.legado.app.help.config.ReadBookConfig
 import io.legado.app.help.config.ReaderFontWeight
+import io.legado.app.help.config.TextReadEnginePolicy
 import io.legado.app.lib.theme.accentColor
 import io.legado.app.lib.theme.uiTypeface
 import io.legado.app.model.ReadBook
 import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.file.HandleFileContract
 import io.legado.app.ui.font.FontSelectDialog
 import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.AppManagementMoreActionButton
 import io.legado.app.ui.widget.compose.AppThemedStepperSlider
+import io.legado.app.ui.widget.compose.rememberAppManagementPalette
 import io.legado.app.ui.widget.compose.LegadoMiuixSlider
 import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
 import io.legado.app.ui.widget.compose.toMiuixPalette
@@ -73,14 +79,44 @@ import io.legado.app.utils.ChineseUtils
 import io.legado.app.utils.dpToPx
 import io.legado.app.utils.postEvent
 import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
 import kotlin.math.roundToInt
 
 class ReadStyleDialog : ReaderBottomSheetComposeDialogFragment(),
     FontSelectDialog.CallBack {
 
-    override val maxSheetHeightFraction: Float = 0.70f
+    override val maxSheetHeightFraction: Float = 0.86f
 
     private val callBack get() = activity as? ReadBookActivity
+
+    private val selectExportDir = registerForActivityResult(HandleFileContract()) { result ->
+        val uri = result.uri ?: return@registerForActivityResult
+        runCatching { ReadConfigZipExporter.export(requireContext(), uri) }
+            .onSuccess { requireContext().toastOnUi("导出成功, 文件名为 $it") }
+            .onFailure { requireContext().toastOnUi("导出失败:${it.localizedMessage}") }
+    }
+
+    private fun layoutMenuActions(): List<AppManagementMenuAction> = buildList {
+        val ordinaryText = ReadBook.book?.isEpub == false
+        if (ordinaryText) {
+            if (AppConfig.textReadEngine == TextReadEnginePolicy.EPUB) {
+                add(AppManagementMenuAction(getString(R.string.switch_to_native_layout)) {
+                    AppConfig.textReadEngine = TextReadEnginePolicy.NATIVE
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(13))
+                    dismissAllowingStateLoss()
+                })
+            } else {
+                add(AppManagementMenuAction(getString(R.string.switch_to_page_template)) {
+                    AppConfig.textReadEngine = TextReadEnginePolicy.EPUB
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(13))
+                    dismissAllowingStateLoss()
+                })
+            }
+        }
+        add(AppManagementMenuAction(getString(R.string.export_current_layout)) {
+            selectExportDir.launch { title = getString(R.string.export_str) }
+        })
+    }
 
     override fun onDismiss(dialog: DialogInterface) {
         ReadBookConfig.save()
@@ -104,20 +140,25 @@ class ReadStyleDialog : ReaderBottomSheetComposeDialogFragment(),
     private fun ReadStyleContent() {
         var selectedAnim by rememberSaveable { mutableIntStateOf(ReadBook.pageAnim()) }
         val templateOnly = ReadBook.usesPageTemplate()
+        val palette = rememberAppManagementPalette()
         ReaderBottomSheetFrame(maxHeightFraction = maxSheetHeightFraction) { style ->
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(max = 460.dp)
+                    .heightIn(max = 620.dp)
                     .verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Text(
-                    text = stringResource(if (templateOnly) R.string.reader_template_title else if (ReadBookConfig.usingEpubLayout) R.string.epub_layout_profile else R.string.native_layout_profile),
-                    color = style.primaryText,
-                    fontSize = 15.sp,
-                    fontWeight = FontWeight.Medium,
-                    modifier = Modifier.padding(horizontal = 8.dp)
+                ReaderSheetHeader(
+                    title = stringResource(if (templateOnly) R.string.reader_template_title else if (ReadBookConfig.usingEpubLayout) R.string.epub_layout_profile else R.string.native_layout_profile),
+                    style = style,
+                    trailing = {
+                        AppManagementMoreActionButton(
+                            actionsProvider = ::layoutMenuActions,
+                            palette = palette,
+                            contentDescription = stringResource(R.string.more)
+                        )
+                    }
                 )
                 if (templateOnly) {
                     ReaderTextAction(

@@ -152,9 +152,28 @@
       if (image.getAttribute('loading') === 'lazy') image.setAttribute('loading', 'eager');
     });
   }
+  function syncHighlightRoom() {
+    // Measure the real room between the clipped flow slot and the page edge.
+    // Highlight bubbles can use this page margin first; only the shortfall
+    // beyond it needs to shrink the highlighted paragraph's right edge.
+    var page = document.querySelector('[data-reader-page]');
+    var slot = page && page.querySelector('[data-reader-flow]');
+    if (!page || !slot) return;
+    var pageRect = page.getBoundingClientRect(), slotRect = slot.getBoundingClientRect();
+    var style = getComputedStyle(slot);
+    var left = slotRect.left + (parseFloat(style.borderLeftWidth) || 0) +
+      (parseFloat(style.paddingLeft) || 0) - pageRect.left;
+    var right = pageRect.right - slotRect.right + (parseFloat(style.borderRightWidth) || 0) +
+      (parseFloat(style.paddingRight) || 0);
+    document.documentElement.style.setProperty('--legado-highlight-room-left',
+      Math.max(0, left).toFixed(2) + 'px');
+    document.documentElement.style.setProperty('--legado-highlight-room-right',
+      Math.max(0, right).toFixed(2) + 'px');
+  }
   async function installHighlights() {
     if (highlightsInstalled) return;
     highlightsInstalled = true;
+    syncHighlightRoom();
     highlightStyles.forEach(function (style) { trackStyles(style); document.head.appendChild(style); });
     if (headObserver) headObserver.takeRecords();
     await waitStyles(document.head);
@@ -1920,11 +1939,26 @@
       'body[data-reader-scroll="false"] [data-reader-runtime-stage="committed"]>.reader-template-page[data-reader-active="false"]{visibility:hidden;pointer-events:none;}'+
       '.reader-template-flow-viewport{display:flow-root;position:relative;overflow:hidden;box-sizing:content-box;min-width:0;min-height:0;}'+
       '.reader-template-flow-content{display:flow-root;box-sizing:border-box;width:100%;min-width:0;}'+
+      // End-of-line artwork first uses the template's own right page margin.
+      // Expand the clipped column by share=min(artwork, room) and give every
+      // block the same padding-right so text origin/line width never change;
+      // only paragraphs hit by a nine-slice highlight shrink by the shortfall
+      // extra=max(0, artwork-room). Left margin and unhighlighted prose stay put.
+      '[data-reader-flow]{overflow:visible!important;}'+
+      '.reader-template-flow-viewport{display:flow-root;position:relative;overflow:hidden;box-sizing:content-box;min-width:0;min-height:0;'+
+      '--legado-flow-right:min(var(--legado-highlight-tail-right,0px),var(--legado-highlight-room-right,0px));'+
+      '--legado-flow-extra:max(0px,calc(var(--legado-highlight-tail-right,0px) - var(--legado-highlight-room-right,0px)));'+
+      'width:calc(100% + var(--legado-flow-right))!important;}'+
+      '.reader-template-flow-content{display:flow-root;box-sizing:border-box;width:100%;min-width:0;padding-left:0!important;padding-right:0!important;}'+
+      '.reader-template-flow-content>*{box-sizing:border-box!important;padding-right:var(--legado-flow-right,0px)!important;}'+
+      '.legado-highlight-tail{margin-right:var(--legado-flow-extra,0px)!important;}'+
       '.reader-template-flow-content img{max-width:100%;max-height:calc(var(--reader-flow-height) - 1em);object-fit:contain;}'+
       'body[data-reader-template-type="scroll"] .reader-template-page{position:relative!important;inset:auto!important;height:auto!important;min-height:100%;overflow:visible;}'+
       'body[data-reader-template-type="scroll"] [data-reader-flow]{height:auto!important;max-height:none!important;overflow:visible;column-count:auto;column-width:auto;}'+
       'body[data-reader-template-type="scroll"] .reader-template-flow-viewport{width:100%;height:auto!important;max-height:none!important;overflow:visible;column-count:auto;column-width:auto;}'+
+      'body[data-reader-template-type="scroll"] .reader-template-flow-viewport{--legado-flow-right:0px!important;--legado-flow-extra:0px!important;}'+
       'body[data-reader-template-type="scroll"] .reader-template-flow-content{height:auto!important;max-height:none!important;column-count:auto!important;column-width:auto!important;}'+
+      'body[data-reader-template-type="scroll"] .reader-template-flow-content>*{padding-right:0!important;}'+
       'body[data-reader-template-type="scroll"] .reader-template-flow-content img{max-height:none;}'+
       'body[data-reader-template-type="scroll"] [data-reader-runtime-stage][data-reader-scroll-layout="framed"]{overflow:hidden!important;}'+
       'body[data-reader-template-type="scroll"] [data-reader-scroll-layout="framed"]>.reader-template-page{height:100%!important;min-height:0;overflow:hidden;}'+

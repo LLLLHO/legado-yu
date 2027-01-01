@@ -124,7 +124,14 @@ object HighlightPackageParser {
                 val css = obj.string("styleCssText")
                 require(keyword.length <= 16384 && css.length <= 32768) { "表达式或样式过长" }
                 var warning = ""
-                val encodedImage = obj.string("backgroundImageData")
+                // Reeden exports the background twice: inline as backgroundImageData and
+                // as an images map referenced by url("HASH") in styleCssText. Prefer the
+                // inline copy, but fall back to the map when only it is present.
+                val encodedImage = obj.string("backgroundImageData").ifBlank {
+                    val ref = Regex("""url\(\s*["']?([^"')]+)["']?\s*\)""").find(css)?.groupValues?.get(1)
+                    val images = obj.get("images")?.takeIf { it.isJsonObject }?.asJsonObject
+                    ref?.let { key -> images?.get(key)?.takeIf { it.isJsonPrimitive }?.asString }.orEmpty()
+                }
                 val image = if (encodedImage.isNotBlank()) runCatching {
                     require(encodedImage.length <= MAX_IMAGE_BYTES * 2) { "背景图片过大" }
                     val compressed = Base64.getMimeDecoder().decode(encodedImage)

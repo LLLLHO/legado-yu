@@ -43,7 +43,9 @@ import io.legado.app.help.CacheManager
 import io.legado.app.help.book.isEpub
 import io.legado.app.help.book.highlight.HighlightRule
 import io.legado.app.help.book.highlight.HighlightRules
+import io.legado.app.help.config.AppConfig
 import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.help.config.TextReadEnginePolicy
 import io.legado.app.help.reader.ReaderAssets
 import io.legado.app.help.reader.ReaderTemplateAssetStyle
 import io.legado.app.model.ReadBook
@@ -376,6 +378,13 @@ class ReaderTemplateDialog : ReaderBottomSheetComposeDialogFragment() {
     }
 
     private fun libraryActions(): List<AppManagementMenuAction> = buildList {
+        if (ReadBook.book?.isEpub == false) {
+            add(AppManagementMenuAction(getString(R.string.switch_to_native_layout), enabled = !model.busy) {
+                AppConfig.textReadEngine = TextReadEnginePolicy.NATIVE
+                postEvent(EventBus.UP_CONFIG, arrayListOf(13))
+                dismissAllowingStateLoss()
+            })
+        }
         add(AppManagementMenuAction(getString(R.string.reader_assets_title), enabled = !model.busy) { openResources(null) })
         if (model.hasHiddenBuiltIns && model.draft == null) {
             add(AppManagementMenuAction(getString(R.string.reader_template_restore_builtins), enabled = !model.busy) { restoreBuiltIns() })

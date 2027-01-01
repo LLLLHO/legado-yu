@@ -6,6 +6,7 @@ import android.view.Menu
 import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
+import android.widget.FrameLayout
 import android.widget.PopupMenu
 import androidx.activity.OnBackPressedCallback
 import androidx.annotation.MenuRes
@@ -109,8 +110,9 @@ object ModernActionPopup {
             }
             val delay = if (AppConfig.isEInkMode) 0L else 170L
             overlay.postDelayed({
-                if (overlay.parent === host) {
-                    host.removeView(overlay)
+                when (val parent = overlay.parent as? ViewGroup) {
+                    host -> host.removeView(overlay)
+                    else -> (parent?.parent as? ViewGroup)?.removeView(parent)
                 }
                 runCatching {
                     anchor.activity?.window?.decorView?.hideSoftInput()
@@ -199,13 +201,7 @@ object ModernActionPopup {
                 onDismiss = handle::dismiss
             )
         }
-        host.addView(
-            overlay,
-            ViewGroup.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.MATCH_PARENT
-            )
-        )
+        addOverlay(host, overlay)
         overlay.requestFocus()
         overlay.post {
             visibleState.value = true
@@ -324,13 +320,7 @@ object ModernActionPopup {
                 onDismiss = handle::dismiss
             )
         }
-        host.addView(
-            overlay,
-            ViewGroup.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.MATCH_PARENT
-            )
-        )
+        addOverlay(host, overlay)
         overlay.requestFocus()
         overlay.post {
             visibleState.value = true
@@ -544,6 +534,37 @@ object ModernActionPopup {
 
     private fun anchorPostAction(action: () -> Unit) {
         android.os.Handler(android.os.Looper.getMainLooper()).post(action)
+    }
+
+    /**
+     * Add a full-host click-catcher overlay without changing the host's measured size.
+     * A bottom-sheet dialog window is WRAP_CONTENT; giving it a direct MATCH_PARENT
+     * child forced the sheet to expand to full height when the 3-dot menu opened.
+     */
+    private fun addOverlay(host: ViewGroup, overlay: ComposeView) {
+        val width = host.width.takeIf { it > 0 } ?: host.rootView.width
+        val height = host.height.takeIf { it > 0 } ?: host.rootView.height
+        val container = object : FrameLayout(host.context) {
+            override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+                // Freeze to the host's current size, but still let super.onMeasure
+                // measure the child ComposeView at that exact size — skipping child
+                // measurement leaves the overlay 0x0 so no menu is drawn or tappable.
+                val fixedWidth = width.coerceAtLeast(1)
+                val fixedHeight = height.coerceAtLeast(1)
+                super.onMeasure(
+                    MeasureSpec.makeMeasureSpec(fixedWidth, MeasureSpec.EXACTLY),
+                    MeasureSpec.makeMeasureSpec(fixedHeight, MeasureSpec.EXACTLY)
+                )
+            }
+        }
+        container.addView(
+            overlay,
+            ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+        )
+        host.addView(container, ViewGroup.LayoutParams(width.coerceAtLeast(1), height.coerceAtLeast(1)))
     }
 
     private fun calculateAnchorSnapshot(

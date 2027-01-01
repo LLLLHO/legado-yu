@@ -170,3 +170,24 @@ cn.hutool.core.util.**{*;}
     public <init>(android.content.Context, android.util.AttributeSet);
     public <init>(android.content.Context, android.util.AttributeSet, int);
 }
+
+# 阅读YU：R8 混淆下的兼容规则
+# 保留 @Keep 标注的类与成员
+-keep @androidx.annotation.Keep class * {*;}
+-keepclassmembers class * {
+    @androidx.annotation.Keep <fields>;
+    @androidx.annotation.Keep <methods>;
+}
+# WebView 注入的 JS 接口方法不能被混淆
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
+# Gson 通过字段名读写 JSON 与本地配置/备份文件，保留应用内类的字段名（类名仍可混淆）
+-keepclassmembers,allowobfuscation class io.legado.app.** {
+    <fields>;
+}
+# Gson 泛型 TypeToken 子类
+-keep class com.google.gson.reflect.TypeToken { *; }
+-keep class * extends com.google.gson.reflect.TypeToken
+-keepclassmembers class kotlin.Metadata { public <methods>; }
+-keepattributes EnclosingMethod,Exceptions,RuntimeVisibleAnnotations,AnnotationDefault

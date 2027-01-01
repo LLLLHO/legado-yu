@@ -207,7 +207,13 @@ class HighlightRuleStore(val directory: File, private val sharedAssets: ReaderAs
         val restored = HighlightRuleStore(source)
         val rules = restored.all()
         rules.mapNotNull { it.asset }.distinct().forEach { id ->
-            restored.assetFile(id)?.let { saveAsset(id, it.readBytes()) }
+            val fromBackup = restored.assetFile(id)
+            if (fromBackup != null) {
+                saveAsset(id, fromBackup.readBytes())
+            } else {
+                // 备份时与素材库共用的图片只打包了一份，恢复时从素材库按引用还原
+                sharedAssets?.file(id)?.let { shared -> saveAsset(id, shared.readBytes()) }
+            }
         }
         save(rules)
     }

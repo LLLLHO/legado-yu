@@ -14,33 +14,150 @@
             <io.legado.app.ui.widget.text.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/highlight_rule_keyword">
                 <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_keyword" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLength="16384" android:inputType="textMultiLine|textNoSuggestions" android:maxLines="6" />
             </io.legado.app.ui.widget.text.TextInputLayout>
-            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
-                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="2dp" android:paddingBottom="6dp">
-                    <TextView android:id="@+id/btn_preset_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="72dp" android:minHeight="36dp" android:gravity="center" android:paddingHorizontal="10dp" android:text="@string/highlight_rule_preset_dialog" />
-                    <TextView android:id="@+id/btn_preset_book" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="72dp" android:minHeight="36dp" android:gravity="center" android:paddingHorizontal="10dp" android:layout_marginStart="6dp" android:text="@string/highlight_rule_preset_book" />
-                    <TextView android:id="@+id/btn_preset_emphasis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="72dp" android:minHeight="36dp" android:gravity="center" android:paddingHorizontal="10dp" android:layout_marginStart="6dp" android:text="@string/highlight_rule_preset_emphasis" />
-                    <TextView android:id="@+id/btn_preset_quote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="72dp" android:minHeight="36dp" android:gravity="center" android:paddingHorizontal="10dp" android:layout_marginStart="6dp" android:text="@string/highlight_rule_preset_quote" />
+            <TextView android:id="@+id/btn_preset" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_symbol_empty" />
+            <com.google.android.flexbox.FlexboxLayout android:id="@+id/flex_flags" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="4dp" android:paddingBottom="4dp"
+                app:flexDirection="row" app:flexWrap="wrap">
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_day_enabled" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_day_enabled" android:checked="true" />
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_night_enabled" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_night_enabled" android:checked="true" />
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_global" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_global" />
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_regex" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_regex" />
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_multiline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_multiline" />
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_title" />
+                <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_styled" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34dp" android:layout_marginEnd="10dp" android:text="@string/highlight_rule_styled" />
+            </com.google.android.flexbox.FlexboxLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:id="@+id/btn_type" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="44dp" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="8dp" android:text="@string/highlight_rule_type" />
+                <LinearLayout android:id="@+id/ll_color_row" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:minHeight="44dp" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="10dp" android:paddingEnd="8dp">
+                    <View android:id="@+id/color_dot" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="8dp" />
+                    <TextView android:id="@+id/btn_color" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_vertical" android:text="@string/highlight_rule_color" />
                 </LinearLayout>
-            </HorizontalScrollView>
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_day_enabled" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_day_enabled" android:checked="true" />
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_night_enabled" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_night_enabled" android:checked="true" />
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_global" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_global" />
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_regex" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_regex" />
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_multiline" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_multiline" />
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_title" />
-            <io.legado.app.lib.theme.view.ThemeCheckBox android:id="@+id/cb_styled" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/highlight_rule_styled" />
-            <TextView android:id="@+id/btn_template" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_template" />
-            <TextView android:id="@+id/btn_type" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_type" />
-            <TextView android:id="@+id/btn_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_color" />
-            <TextView android:id="@+id/btn_font" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/reader_assets_font_label" />
-            <TextView android:id="@+id/btn_image" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/reader_assets_background_label" />
-            <io.legado.app.ui.widget.text.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/highlight_rule_css">
-                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_css" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine|textNoSuggestions" android:maxLength="32768" android:maxLines="14" />
-            </io.legado.app.ui.widget.text.TextInputLayout>
+            </LinearLayout>
+            <TextView android:id="@+id/btn_image" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/reader_assets_background_label" />
+            <LinearLayout android:id="@+id/ll_canvas_wrap" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/btn_canvas_content" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:gravity="center" android:text="@string/highlight_rule_canvas_content" android:textSize="13sp" />
+                    <TextView android:id="@+id/btn_canvas_slice" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:layout_marginStart="6dp" android:gravity="center" android:text="@string/highlight_rule_canvas_slice" android:textSize="13sp" />
+                </LinearLayout>
+                <io.legado.app.ui.book.read.config.HighlightNineSliceCanvas android:id="@+id/nine_slice_canvas" android:layout_width="match_parent" android:layout_height="200dp" />
+                <TextView android:id="@+id/tv_canvas_readout" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="11sp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/highlight_rule_edge_top" android:textSize="11sp" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_canvas_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="6" android:singleLine="true" android:textSize="14sp" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/highlight_rule_edge_right" android:textSize="11sp" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_canvas_right" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="6" android:singleLine="true" android:textSize="14sp" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/highlight_rule_edge_bottom" android:textSize="11sp" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_canvas_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="6" android:singleLine="true" android:textSize="14sp" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/highlight_rule_edge_left" android:textSize="11sp" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_canvas_left" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="6" android:singleLine="true" android:textSize="14sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:id="@+id/btn_more_toggle" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_more" />
+            <LinearLayout android:id="@+id/ll_more" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:id="@+id/btn_template" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_template" />
+                <TextView android:id="@+id/btn_font" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/reader_assets_font_label" />
+                <TextView android:id="@+id/btn_css_toggle" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_css_toggle" />
+                <LinearLayout android:id="@+id/ll_advanced_css" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <io.legado.app.ui.widget.text.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/highlight_rule_css">
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_css" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine|textNoSuggestions" android:maxLength="32768" android:maxLines="14" />
+                    </io.legado.app.ui.widget.text.TextInputLayout>
+                </LinearLayout>
+                <TextView android:id="@+id/btn_tune_toggle" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center_vertical" android:padding="12dp" android:text="@string/highlight_rule_style_tune" android:visibility="gone" />
+                <LinearLayout android:id="@+id/ll_style_tune" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="6dp" android:visibility="gone">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/highlight_rule_font_size" />
+                        <TextView android:id="@+id/btn_font_minus" android:layout_width="40dp" android:layout_height="36dp" android:gravity="center" android:text="−" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_font_size" android:layout_width="64dp" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="6" android:singleLine="true" android:textSize="14sp" />
+                        <TextView android:id="@+id/btn_font_plus" android:layout_width="40dp" android:layout_height="36dp" android:gravity="center" android:text="+" />
+                        <TextView android:id="@+id/tv_font_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="em" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/highlight_rule_letter_spacing" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_letter_spacing" android:layout_width="88dp" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="8" android:singleLine="true" android:textSize="14sp" />
+                        <TextView android:id="@+id/tv_letter_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="px" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/highlight_rule_line_height" />
+                        <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_line_height" android:layout_width="88dp" android:layout_height="wrap_content" android:gravity="center" android:hint="@string/highlight_rule_auto" android:inputType="numberDecimal|numberSigned" android:maxLength="8" android:singleLine="true" android:textSize="14sp" />
+                        <TextView android:id="@+id/tv_line_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="em" />
+                    </LinearLayout>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="2dp" android:text="@string/highlight_rule_line_height_hint" android:textSize="11sp" />
+                    <LinearLayout android:id="@+id/ll_nine_slice" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:text="@string/highlight_rule_slice_title" android:textSize="12sp" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="x1" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_slice_x1" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="y1" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_slice_y1" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="x2" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_slice_x2" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="y2" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_slice_y2" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:id="@+id/ll_content_edges" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:text="@string/highlight_rule_content_title" android:textSize="12sp" />
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_left" android:textSize="11sp" />
+                                    <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_box_left" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                                </LinearLayout>
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_top" android:textSize="11sp" />
+                                    <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_box_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                                </LinearLayout>
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_right" android:textSize="11sp" />
+                                    <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_box_right" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                                </LinearLayout>
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_bottom" android:textSize="11sp" />
+                                    <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_box_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="numberDecimal|numberSigned" android:maxLength="7" android:singleLine="true" android:textSize="14sp" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/ll_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:text="@string/highlight_rule_padding_title" android:textSize="12sp" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_left" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_pad_left" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="textNoSuggestions" android:maxLength="8" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_top" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_pad_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="textNoSuggestions" android:maxLength="8" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_right" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_pad_right" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="textNoSuggestions" android:maxLength="8" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/highlight_rule_edge_bottom" android:textSize="11sp" />
+                                <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_pad_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:inputType="textNoSuggestions" android:maxLength="8" android:singleLine="true" android:textSize="14sp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
             <io.legado.app.ui.widget.text.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/highlight_rule_sample">
                 <io.legado.app.lib.theme.view.ThemeEditText android:id="@+id/et_sample" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine|textNoSuggestions" android:maxLength="4096" android:maxLines="5" />
             </io.legado.app.ui.widget.text.TextInputLayout>
-            <TextView android:id="@+id/btn_preview" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center" android:text="@string/highlight_rule_preview" />
+            <TextView android:id="@+id/btn_preview" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="@string/highlight_rule_preview" />
             <FrameLayout android:layout_width="match_parent" android:layout_height="240dp">
                 <WebView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAutofill="noExcludeDescendants" />
             </FrameLayout>

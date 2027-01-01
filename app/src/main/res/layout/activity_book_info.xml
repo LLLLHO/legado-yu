@@ -27,7 +27,7 @@
             android:id="@+id/title_bar"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            app:themeMode="dark"
+            app:themeMode="auto"
             app:title="@string/book_info"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"

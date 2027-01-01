@@ -87,8 +87,8 @@ android {
             if (project.hasProperty("abi")) {
                 abiFilters project.property("abi").toString()
             } else {
-                // 默认只打主流 ARM 架构，避免 x86/x86_64 的 so 白白撑大安装包
-                abiFilters 'arm64-v8a', 'armeabi-v7a'
+                // 阅读YU：仅保留 arm64-v8a，与上游一致并减小安装包体积
+                abiFilters 'arm64-v8a'
             }
         }
 
@@ -138,8 +138,10 @@ android {
             signingConfig signingConfigs.yuSigning
             matchingFallbacks += ['release']
             debuggable = false
+            // 阅读YU：先关闭 R8 压缩/资源裁剪（beta1 开启后真机闪退），只保留 arm64-v8a 控制体积
             minifyEnabled false
             shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro', 'cronet-proguard-rules.pro'
         }
     }
     //noinspection GrDeprecatedAPIUsage

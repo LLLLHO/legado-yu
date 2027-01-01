@@ -783,9 +783,16 @@ object EpubDirectDocumentBuilder {
             """.trimIndent()
         }
         val horizontalGap = cssPx(readerContentPaddingLeftPx + readerContentPaddingRightPx)
+        val rightRoom = cssPx(readerContentPaddingRightPx)
+        // 行尾花纹先借用页面自身右留白：列右边界外扩 share，正文块补等量右内边距
+        // 使文字起点与行宽不变；只有花纹宽超出页面留白的部分才让高亮段内缩。
+        val tailShare = "min(var(--legado-highlight-tail-right,0px),$rightRoom)"
+        val tailExtra = "max(0px,calc(var(--legado-highlight-tail-right,0px) - $rightRoom))"
         return common + """
             html{width:100vw!important;height:100vh!important;overflow:hidden!important;}
-            body{width:100vw!important;height:100vh!important;margin:0!important;padding:${cssPx(readerContentPaddingTopWithSafeInsetPx)} ${cssPx(readerContentPaddingRightPx)} ${cssPx(readerContentPaddingBottomWithSafeInsetPx)} ${cssPx(readerContentPaddingLeftPx)}!important;overflow:visible!important;column-width:$contentWidth!important;column-gap:$horizontalGap!important;column-fill:auto!important;transform-origin:left top!important;}
+            body{width:100vw!important;height:100vh!important;margin:0!important;padding:${cssPx(readerContentPaddingTopWithSafeInsetPx)} calc($rightRoom - $tailShare) ${cssPx(readerContentPaddingBottomWithSafeInsetPx)} ${cssPx(readerContentPaddingLeftPx)}!important;overflow:visible!important;column-width:calc($contentWidth + $tailShare)!important;column-gap:calc($horizontalGap - $tailShare)!important;column-fill:auto!important;transform-origin:left top!important;}
+            body>:where(p,div,section,article,blockquote,h1,h2,h3,h4,h5,h6,pre,figure,table){box-sizing:border-box!important;padding-right:$tailShare!important;}
+            .legado-highlight-tail{margin-right:$tailExtra!important;}
         """.trimIndent()
     }
 

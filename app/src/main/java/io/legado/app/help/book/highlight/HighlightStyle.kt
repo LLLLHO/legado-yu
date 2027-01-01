@@ -12,15 +12,117 @@ object HighlightStyle {
     private val allowed = setOf(
         "color", "background-color", "background-position", "background-size", "background-repeat",
         "font-size", "font-weight", "font-style", "font-family", "line-height", "letter-spacing",
-        "text-align", "text-indent", "text-decoration", "text-decoration-line", "text-decoration-style",
+        "text-align", "text-indent", "text-transform", "white-space", "text-decoration",
+        "text-decoration-line", "text-decoration-style",
         "text-decoration-color", "text-decoration-thickness", "text-underline-offset", "text-shadow",
         "border", "border-top", "border-bottom", "border-left", "border-right", "border-color",
         "border-width", "border-style", "border-radius", "padding", "padding-top", "padding-bottom",
         "padding-left", "padding-right", "margin", "margin-top", "margin-bottom", "margin-left",
-        "margin-right", "display", "vertical-align", "box-shadow"
+        "margin-right", "display", "vertical-align", "box-shadow", "opacity", "box-sizing"
     )
     private val unsafe = Regex("[<>{}@\\\\]|/\\*|\\*/|url\\s*\\(|expression\\s*\\(|javascript:",
         RegexOption.IGNORE_CASE)
+    private val alphaPlaceholder = Regex("\\{(textColor|primaryColor|accentColor|backgroundColor)\\|a:([0-9.]+)\\}")
+
+    private fun hexColor(value: String, alpha: String): String? {
+        val hex = value.removePrefix("#")
+        val rgb = when (hex.length) {
+            6 -> listOf(hex.substring(0, 2), hex.substring(2, 4), hex.substring(4, 6)).map { it.toIntOrNull(16) }
+            3 -> hex.map { ("" + it + it).toIntOrNull(16) }
+            else -> return null
+        }
+        if (rgb.any { it == null }) return null
+        val a = alpha.toDoubleOrNull()?.coerceIn(0.0, 1.0) ?: return null
+        return "rgba(" + rgb.joinToString(",") { it.toString() } + "," +
+            java.lang.String.format(java.util.Locale.ROOT, "%.3f", a) + ")"
+    }
+
+    private fun applyPlaceholders(value: String, palette: Palette): String {
+        var result = value
+            .replace("{primaryColor}", palette.text)
+            .replace("{textColor}", palette.text)
+            .replace("{accentColor}", palette.accent)
+            .replace("{backgroundColor}", palette.background)
+        if (result.contains("|a:")) {
+            result = alphaPlaceholder.replace(result) { match ->
+                val base = when (match.groupValues[1]) {
+                    "accentColor" -> palette.accent
+                    "backgroundColor" -> palette.background
+                    else -> palette.text
+                }
+                hexColor(base, match.groupValues[2]) ?: match.value
+            }
+        }
+        return result
+    }
+
+    /**
+     * Reeden v2 exports the nine-slice as three groups:
+     * stretch rect x1 y1 x2 y2 / image width height / content rect x1 y1 x2 y2.
+     * The content rect is the text box, its height is one glyph tall; the image
+     * outside it becomes the padding around the text.
+     */
+    data class ContentBox(
+        val sliceTop: Int, val sliceRight: Int, val sliceBottom: Int, val sliceLeft: Int,
+        val top: String, val right: String, val bottom: String, val left: String,
+        /** One glyph tall plus the image margins above and below; reserves the full bubble line box. */
+        val lineHeight: String
+    )
+
+    private fun em(value: Double): String =
+        java.lang.String.format(java.util.Locale.ROOT, "%.4fem", value)
+
+    private fun contentBox(raw: Map<String, String>): ContentBox? {
+        val spec = raw["reeden-background-nine-slice"] ?: raw["--reeden-background-nine-slice"] ?: return null
+        val groups = spec.split('/')
+        if (groups.size != 3) return null
+        fun numbers(text: String) = Regex("[0-9]+(?:\\.[0-9]+)?").findAll(text)
+            .map { it.value.toDouble() }.toList()
+        val stretch = numbers(groups[0])
+        val size = numbers(groups[1])
+        val content = numbers(groups[2])
+        if (stretch.size != 4 || size.size != 2 || content.size != 4) return null
+        val (width, height) = size
+        val (cl, ct, cr, cb) = content
+        if (width < 2 || height < 2 || cl < 0 || ct < 0 || cr > width || cb > height ||
+            cr - cl < 1 || cb - ct < 1) return null
+        val k = 1.0 / (cb - ct)
+        return ContentBox(
+            sliceTop = kotlin.math.round(ct).toInt(),
+            sliceRight = kotlin.math.round(width - cr).toInt(),
+            sliceBottom = kotlin.math.round(height - cb).toInt(),
+            sliceLeft = kotlin.math.round(cl).toInt(),
+            top = em(ct * k),
+            right = em((width - cr) * k),
+            bottom = em((height - cb) * k),
+            left = em(cl * k),
+            // The bubble paints a full border above and below the single glyph box.
+            // If the line box only reserves one glyph, adjacent lines' bubbles overlap
+            // and hide each other's artwork; reserve content plus both borders instead.
+            lineHeight = em(1.0 + ct * k + (height - cb) * k)
+        )
+    }
+
+    data class ContentInset(val left: String, val right: String)
+
+    /** Artwork width outside the glyph box for Reeden content-box bubbles, per side. */
+    fun contentBoxInset(rule: HighlightRule): ContentInset? {
+        if (rule.asset == null) return null
+        val box = contentBox(rawDeclarations(rule)) ?: return null
+        // box.left/right are already em strings ("0.9500em"); parse by stripping
+        // the unit before converting, otherwise toDoubleOrNull() returned null and
+        // the artwork border width was silently dropped from the flow padding.
+        fun emValue(raw: String) = raw.removeSuffix("em").toDoubleOrNull() ?: 0.0
+        // The reader's own left/right page padding is free room for the protruding
+        // border-image. Only declare the artwork width plus a small safety margin;
+        // HighlightDocument subtracts --legado-highlight-room-left/right so normal
+        // paragraphs and highlighted paragraphs keep identical text margins.
+        val safety = 0.05
+        return ContentInset(
+            left = em(emValue(box.left) + safety),
+            right = em(emValue(box.right) + safety)
+        )
+    }
 
     fun color(name: String, palette: Palette): String {
         if (name == "accent") return palette.accent
@@ -38,13 +140,16 @@ object HighlightStyle {
         return colors[name] ?: palette.accent
     }
 
-    fun declarations(rule: HighlightRule, palette: Palette, assetUrl: (String) -> String): Map<String, String> {
-        val values = linkedMapOf<String, String>()
-        val raw = rule.styleCssText.split(';').mapNotNull { entry ->
+    private fun rawDeclarations(rule: HighlightRule): Map<String, String> =
+        rule.styleCssText.split(';').mapNotNull { entry ->
             val split = entry.indexOf(':')
             if (split < 1) null else entry.substring(0, split).trim().lowercase() to
                 entry.substring(split + 1).trim()
         }.toMap()
+
+    fun declarations(rule: HighlightRule, palette: Palette, assetUrl: (String) -> String): Map<String, String> {
+        val values = linkedMapOf<String, String>()
+        val raw = rawDeclarations(rule)
         if (raw.isEmpty() || raw.keys.all { it == "font-family" }) {
             val color = color(rule.styleColorType, palette)
             when (rule.styleType) {
@@ -66,13 +171,13 @@ object HighlightStyle {
             }
         }
         raw.forEach { (property, original) ->
+            var value = applyPlaceholders(original, palette).removeSuffix("!important").trim()
+            if (property == "reeden-font-bold") {
+                // Reeden draws this as an outline-bold level (1-9); map it to real bold text.
+                if ((value.toIntOrNull() ?: 0) > 0) values.putIfAbsent("font-weight", "bold")
+                return@forEach
+            }
             if (property !in allowed) return@forEach
-            var value = original
-                .replace("{primaryColor}", palette.text)
-                .replace("{textColor}", palette.text)
-                .replace("{accentColor}", palette.accent)
-                .replace("{backgroundColor}", palette.background)
-                .removeSuffix("!important").trim()
             if (property == "font-family" && value.contains("reeden-font:", true)) value = "inherit"
             if (value.isEmpty() || value == "px" || value.length > 1024 || unsafe.containsMatchIn(value)) return@forEach
             // A hidden or out-of-flow match would remove words from selection/pagination.
@@ -83,6 +188,35 @@ object HighlightStyle {
             val url = assetUrl(id)
             // Asset URLs are generated by the reader, never taken from the package CSS.
             if (!url.contains('"') && !url.contains('<') && !url.contains('>')) {
+                val box = contentBox(raw)
+                if (box != null) {
+                    // Reeden v2: the content rect is the text box (one glyph tall).
+                    // Paint the image as a per-line nine-slice whose borders are the
+                    // image margins outside the content rect, so padding follows the
+                    // font size just like Reeden's reader.
+                    values.keys.filter { it == "padding" || it.startsWith("padding-") ||
+                        it == "margin" || it.startsWith("margin-") ||
+                        it == "background-image" || it.startsWith("background-size") ||
+                        it.startsWith("background-position") || it.startsWith("background-repeat") }.toList()
+                        .forEach(values::remove)
+                    values["padding"] = "0"
+                    values["margin"] = "0"
+                    values["display"] = "inline"
+                    // Default reserves the glyph plus both image borders so lines
+                    // do not stack, but an explicit line-height from the rule CSS
+                    // wins: making it smaller lets bubbles overlap on purpose.
+                    if (values["line-height"].isNullOrBlank()) values["line-height"] = box.lineHeight
+                    values["border-style"] = "solid"
+                    values["border-color"] = "transparent"
+                    val widths = listOf(box.top, box.right, box.bottom, box.left).joinToString(" ")
+                    values["border-width"] = widths
+                    values["border-image-source"] = "url(\"" + url + "\")"
+                    values["border-image-slice"] = listOf(box.sliceTop, box.sliceRight, box.sliceBottom, box.sliceLeft)
+                        .joinToString(" ") + " fill"
+                    values["border-image-width"] = widths
+                    values["border-image-repeat"] = "stretch"
+                    values["background-image"] = "none"
+                } else {
                 values["background-image"] = "url(\"" + url + "\")"
                 values.putIfAbsent("background-size", "100% 100%")
                 values.putIfAbsent("background-repeat", "no-repeat")
@@ -97,6 +231,7 @@ object HighlightStyle {
                     values["border-image-width"] = "auto"
                     values["border-image-repeat"] = "stretch"
                     values["background-image"] = "none"
+                }
                 }
             }
         }
@@ -167,6 +302,9 @@ object HighlightStyle {
     /** Inline padding paints outside the line box, and Chromium does not reserve its cloned end. */
     fun inlineLayout(rule: HighlightRule, palette: Palette): InlineLayout? {
         if (rule.asset == null) return null
+        // Rules with an explicit content rect are painted as border-image
+        // nine-slices; their geometry must not be rewritten by the inline hack.
+        if (contentBox(rawDeclarations(rule)) != null) return null
         val values = declarations(rule, palette) { "" }
         if (values["display"] != "inline" || values["background-size"] != "100% 100%" ||
             values["background-repeat"] != "no-repeat" || values["background-position"] != "center") return null

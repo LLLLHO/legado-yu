@@ -8,6 +8,9 @@ import com.google.gson.JsonElement
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.google.gson.stream.JsonReader
+import com.google.gson.stream.JsonToken
+import io.legado.app.data.entities.Cache
+import io.legado.app.help.CacheManager
 import io.legado.app.BuildConfig
 import io.legado.app.R
 import io.legado.app.constant.AppConst.androidId
@@ -105,32 +108,44 @@ object Restore {
         PreferKey.panelBgImageN
     )
 
+    fun newRestoreWorkDir(): File {
+        val dir = File(appCtx.filesDir, "restore_work/${UUID.randomUUID()}")
+        check(dir.mkdirs() || dir.isDirectory) { "无法创建恢复暂存目录" }
+        return dir
+    }
+
     suspend fun restore(context: Context, uri: Uri) {
         LogUtils.d(TAG, "开始恢复备份 uri:$uri")
-        kotlin.runCatching {
-            if (uri.isContentScheme()) {
-                val tempArchive = File(context.cacheDir, "restore_${UUID.randomUUID()}.zip")
-                try {
-                    DocumentFile.fromSingleUri(context, uri)!!.openInputStream()!!.use { input ->
-                        BackupArchiveExtractor.copyToTemporaryFile(input, tempArchive)
+        // 每次恢复使用独立目录，避免恢复与备份或多次恢复互相覆盖临时文件
+        val workDir = newRestoreWorkDir()
+        try {
+            kotlin.runCatching {
+                if (uri.isContentScheme()) {
+                    val tempArchive = File(context.cacheDir, "restore_${UUID.randomUUID()}.zip")
+                    try {
+                        DocumentFile.fromSingleUri(context, uri)!!.openInputStream()!!.use { input ->
+                            BackupArchiveExtractor.copyToTemporaryFile(input, tempArchive)
+                        }
+                        BackupArchiveExtractor.extract(tempArchive, workDir)
+                    } finally {
+                        tempArchive.delete()
                     }
-                    BackupArchiveExtractor.extract(tempArchive, File(Backup.backupPath))
-                } finally {
-                    tempArchive.delete()
+                } else {
+                    BackupArchiveExtractor.extract(File(uri.path!!), workDir)
                 }
-            } else {
-                BackupArchiveExtractor.extract(File(uri.path!!), File(Backup.backupPath))
+            }.onFailure {
+                AppLog.put("复制解压文件出错\n${it.localizedMessage}", it)
+                return
             }
-        }.onFailure {
-            AppLog.put("复制解压文件出错\n${it.localizedMessage}", it)
-            return
-        }
-        kotlin.runCatching {
-            restoreLocked(Backup.backupPath)
-            LocalConfig.lastBackup = System.currentTimeMillis()
-        }.onFailure {
-            appCtx.toastOnUi("恢复备份出错\n${it.localizedMessage}")
-            AppLog.put("恢复备份出错\n${it.localizedMessage}", it)
+            kotlin.runCatching {
+                restoreLocked(workDir.absolutePath)
+                LocalConfig.lastBackup = System.currentTimeMillis()
+            }.onFailure {
+                appCtx.toastOnUi("恢复备份出错\n${it.localizedMessage}")
+                AppLog.put("恢复备份出错\n${it.localizedMessage}", it)
+            }
+        } finally {
+            FileUtils.delete(workDir.absolutePath)
         }
     }
 
@@ -153,15 +168,16 @@ object Restore {
     private suspend fun restore(path: String) {
         val aes = BackupAES()
         restoreBooks(path)
-        fileToListT<Bookmark>(path, "bookmark.json")?.let {
-            insertRestored(it) { items -> appDb.bookmarkDao.insert(*items) }
+        restoreBatched<Bookmark>(path, "bookmark.json") { items ->
+            appDb.bookmarkDao.insert(*items.toTypedArray())
         }
         fileToListT<BookGroup>(path, "bookGroup.json")?.let {
             insertRestored(it) { items -> appDb.bookGroupDao.insert(*items) }
         }
-        fileToListT<BookSource>(path, "bookSource.json")?.let {
-            insertRestored(it) { items -> appDb.bookSourceDao.insert(*items) }
-        } ?: run {
+        val bookSourceRestored = restoreBatched<BookSource>(path, "bookSource.json") { items ->
+            appDb.bookSourceDao.insert(*items.toTypedArray())
+        }
+        if (!bookSourceRestored) {
             val bookSourceFile = File(path, "bookSource.json")
             if (bookSourceFile.exists()) {
                 val json = bookSourceFile.readText()
@@ -197,17 +213,15 @@ object Restore {
             insertRestored(it) { items -> appDb.keyboardAssistsDao.insert(*items) }
         }
         restoreAutoTasks(path)
-        fileToListT<ReadRecord>(path, "readRecord.json")?.let {
-            it.forEach { readRecord ->
-                //判断是不是本机记录
-                if (readRecord.deviceId != androidId) {
+        forEachBackupItem<ReadRecord>(path, "readRecord.json") { readRecord ->
+            //判断是不是本机记录
+            if (readRecord.deviceId != androidId) {
+                appDb.readRecordDao.insert(readRecord)
+            } else {
+                val time = appDb.readRecordDao
+                    .getReadTime(readRecord.deviceId, readRecord.bookName)
+                if (time == null || time < readRecord.readTime) {
                     appDb.readRecordDao.insert(readRecord)
-                } else {
-                    val time = appDb.readRecordDao
-                        .getReadTime(readRecord.deviceId, readRecord.bookName)
-                    if (time == null || time < readRecord.readTime) {
-                        appDb.readRecordDao.insert(readRecord)
-                    }
                 }
             }
         }
@@ -435,22 +449,44 @@ object Restore {
 
     private fun restoreSourceRuntime(path: String) {
         if (BackupConfig.ignoreSourceRuntime) return
-        File(path, "sourceRuntime.json").takeIf { it.exists() }?.runCatching {
-            val backup = GSON.fromJsonObject<SourceRuntimeBackup>(readText()).getOrNull()
-                ?: return@runCatching
-            backup.items.forEach { item ->
-                val source = when (item.sourceType) {
-                    "bookSource" -> appDb.bookSourceDao.getBookSource(item.sourceKey)
-                    "rssSource" -> appDb.rssSourceDao.getByKey(item.sourceKey)
-                    "httpTts" -> item.sourceKey.substringAfter("httpTts:").toLongOrNull()
-                        ?.let { appDb.httpTTSDao.get(it) }
-                    else -> null
-                } ?: return@forEach
-                restoreSourceRuntimeItem(source, item)
+        val file = File(path, "sourceRuntime.json")
+        if (!file.exists()) return
+        file.runCatching {
+            // 逐条读取书源运行期数据：单个书源保存了大量变量时不再把整份 JSON 读进内存
+            reader(Charsets.UTF_8).buffered().use { input ->
+                JsonReader(input).use { reader ->
+                    reader.beginObject()
+                    while (reader.hasNext()) {
+                        when (reader.nextName()) {
+                            "items" -> {
+                                reader.beginArray()
+                                while (reader.hasNext()) {
+                                    val element = JsonParser.parseReader(reader)
+                                    val item = GSON.fromJson(element, SourceRuntimeBackupItem::class.java)
+                                    if (item != null) restoreSourceRuntimeItemByKey(item)
+                                }
+                                reader.endArray()
+                            }
+                            else -> reader.skipValue()
+                        }
+                    }
+                    reader.endObject()
+                }
             }
-        }?.onFailure {
+        }.onFailure {
             AppLog.put("恢复源运行期数据出错\n${it.localizedMessage}", it)
         }
+    }
+
+    private fun restoreSourceRuntimeItemByKey(item: SourceRuntimeBackupItem) {
+        val source = when (item.sourceType) {
+            "bookSource" -> appDb.bookSourceDao.getBookSource(item.sourceKey)
+            "rssSource" -> appDb.rssSourceDao.getByKey(item.sourceKey)
+            "httpTts" -> item.sourceKey.substringAfter("httpTts:").toLongOrNull()
+                ?.let { appDb.httpTTSDao.get(it) }
+            else -> null
+        } ?: return
+        restoreSourceRuntimeItem(source, item)
     }
 
     private fun restoreSourceRuntimeItem(source: BaseSource, item: SourceRuntimeBackupItem) {
@@ -458,9 +494,76 @@ object Restore {
             source.putLoginInfo(GSON.toJson(it))
         }
         source.putVariable(item.sourceVariable?.takeIf { it.isNotBlank() })
+        val sourceKey = source.getKey()
         item.sourceValues.forEach { (key, value) ->
-            source.put(key, value)
+            val deadline = item.sourceValueDeadlines[key] ?: 0L
+            if (deadline == 0L) {
+                source.put(key, value)
+            } else {
+                // 原样写回过期时间，带有效期的缓存恢复后仍按原时间过期
+                val cacheKey = "v_${sourceKey}_${key}"
+                CacheManager.putMemory(cacheKey, value)
+                appDb.cacheDao.insert(Cache(cacheKey, value, deadline))
+            }
         }
+    }
+
+    /** 流式读取备份 JSON 数组，逐条回调，避免一次把整个列表解析进内存。 */
+    private inline fun <reified T> forEachBackupItem(
+        path: String,
+        fileName: String,
+        onItem: (T) -> Unit
+    ): Boolean {
+        val file = File(path, fileName)
+        if (!file.exists()) {
+            LogUtils.d(TAG, "阅读恢复备份 $fileName 文件不存在")
+            return false
+        }
+        return try {
+            LogUtils.d(TAG, "阅读恢复备份 $fileName 文件大小 ${file.length()}")
+            var count = 0
+            file.reader(Charsets.UTF_8).buffered().use { input ->
+                JsonReader(input).use { reader ->
+                    reader.beginArray()
+                    while (reader.hasNext()) {
+                        val element = JsonParser.parseReader(reader)
+                        val item = GSON.fromJson(element, T::class.java)
+                        if (item != null) {
+                            onItem(item)
+                            count++
+                        }
+                    }
+                    reader.endArray()
+                }
+            }
+            LogUtils.d(TAG, "阅读恢复备份 $fileName 列表大小 $count")
+            true
+        } catch (e: Exception) {
+            AppLog.put("$fileName\n读取解析出错\n${e.localizedMessage}", e)
+            appCtx.toastOnUi("$fileName\n读取文件出错\n${e.localizedMessage}")
+            false
+        }
+    }
+
+    /** 流式读取并按批插入数据库（书签、书源、阅读记录等大数据量表）。 */
+    private inline fun <reified T> restoreBatched(
+        path: String,
+        fileName: String,
+        insert: (List<T>) -> Unit
+    ): Boolean {
+        val batch = ArrayList<T>(RESTORE_INSERT_BATCH_SIZE)
+        val ok = forEachBackupItem<T>(path, fileName) { item ->
+            batch.add(item)
+            if (batch.size >= RESTORE_INSERT_BATCH_SIZE) {
+                insert(batch)
+                batch.clear()
+            }
+        }
+        if (batch.isNotEmpty()) {
+            insert(batch)
+            batch.clear()
+        }
+        return ok
     }
 
     private inline fun <reified T> insertRestored(
